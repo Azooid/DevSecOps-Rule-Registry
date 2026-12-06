@@ -1,0 +1,21 @@
+id: DSO-CS-0007
+name: Local variable is never used
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 2
+status: active
+tags: [maintainability, dead-code]
+summary: A local variable is declared, or assigned a value, but the value is never read.
+rationale: |
+  An unused variable is clutter that suggests the code does something it does not. It often marks a half-finished change
+  or a result that should have been checked.
+remediation: |
+  Delete the variable. If the right-hand side has a side effect you need, keep the expression and drop only the
+  assignment; if the result was meant to be used, use it.
+sources:
+  - tool: roslyn
+    ruleId: CS0219
+  - tool: roslyn
+    ruleId: CS0168
+since: 0.1.0

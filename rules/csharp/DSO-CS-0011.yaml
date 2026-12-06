@@ -1,0 +1,41 @@
+id: DSO-CS-0011
+name: Deserialisation of untrusted data into arbitrary types
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 60
+status: active
+tags: [security, deserialization]
+summary: A serialiser is allowed to create whatever type the incoming data names, which can run attacker-chosen code.
+rationale: |
+  Formatters that let the payload choose the type to instantiate can be driven to build objects whose constructors or
+  finalisers have harmful effects. Attackers use this for remote code execution, so any data that crosses a trust
+  boundary must not be deserialised this way.
+remediation: |
+  Deserialise into a fixed, known type with a serialiser that does not honour type names in the payload, such as
+  System.Text.Json with concrete types. If a polymorphic format is unavoidable, restrict the allowed types with an
+  explicit binder and never accept data from untrusted sources.
+sources:
+  - tool: roslyn
+    ruleId: CA2300
+  - tool: roslyn
+    ruleId: CA2301
+  - tool: roslyn
+    ruleId: CA2302
+  - tool: roslyn
+    ruleId: CA2305
+  - tool: roslyn
+    ruleId: CA2310
+  - tool: roslyn
+    ruleId: CA2311
+  - tool: roslyn
+    ruleId: CA2312
+  - tool: roslyn
+    ruleId: CA2315
+  - tool: roslyn
+    ruleId: CA2321
+  - tool: roslyn
+    ruleId: CA2322
+since: 0.1.0
+references:
+  - https://owasp.org/www-community/vulnerabilities/Insecure_Deserialization

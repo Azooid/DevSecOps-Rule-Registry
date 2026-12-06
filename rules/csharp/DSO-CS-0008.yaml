@@ -1,0 +1,21 @@
+id: DSO-CS-0008
+name: Private field is never used
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 2
+status: active
+tags: [maintainability, dead-code]
+summary: A private field is never read, or is assigned but its value is never used.
+rationale: |
+  Fields that nothing reads are dead state. They cost memory, mislead readers about what the class depends on, and are
+  usually left behind by a refactoring.
+remediation: |
+  Remove the field and any assignments to it. Keep it only if it is set through reflection or serialisation, and say so
+  in a comment or suppress the finding with a reason.
+sources:
+  - tool: roslyn
+    ruleId: CS0169
+  - tool: roslyn
+    ruleId: CS0414
+since: 0.1.0

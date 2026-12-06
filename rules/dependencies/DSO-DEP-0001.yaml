@@ -1,0 +1,23 @@
+id: DSO-DEP-0001
+name: Dependency has a known vulnerability
+language: any
+type: dependency
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, dependencies, supply-chain]
+summary: A package the project depends on, directly or through another package, has a published security advisory.
+rationale: |
+  Publicly known weaknesses in libraries are searched for and exploited quickly, and the project inherits them even when
+  it never wrote the vulnerable code. Transitive dependencies are easy to overlook because nobody chose them.
+remediation: |
+  Upgrade to a version the advisory lists as fixed. For a transitive dependency, upgrade the package that brings it in,
+  or add a direct reference to a fixed version. If no fix exists, check whether the vulnerable code path is reachable
+  and record the decision as accepted risk with a reason. The actual severity of a finding comes from the advisory and
+  can differ from this rule's default.
+sources:
+  - tool: nuget-audit
+    ruleId: "*"
+since: 0.1.0
+references:
+  - https://github.com/advisories

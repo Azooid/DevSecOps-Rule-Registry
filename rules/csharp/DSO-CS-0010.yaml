@@ -1,0 +1,22 @@
+id: DSO-CS-0010
+name: Weak or broken cryptographic algorithm
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 60
+status: active
+tags: [security, cryptography]
+summary: Code uses a cryptographic algorithm that is no longer considered safe, such as MD5, SHA-1, DES or triple DES.
+rationale: |
+  These algorithms have practical attacks: hashes can be forged through collisions and ciphertext can be recovered with
+  modest effort. Data protected with them offers much less protection than its authors expect.
+remediation: |
+  Use SHA-256 or stronger for hashing, AES with an authenticated mode such as GCM for encryption, and a purpose-built
+  password hash (PBKDF2, bcrypt, Argon2) for passwords. When the algorithm is only needed to interoperate with an
+  existing format or for a non-security checksum, document that and suppress the finding with a reason.
+sources:
+  - tool: roslyn
+    ruleId: CA5350
+  - tool: roslyn
+    ruleId: CA5351
+since: 0.1.0

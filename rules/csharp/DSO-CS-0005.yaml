@@ -1,0 +1,28 @@
+id: DSO-CS-0005
+name: Null used where a non-null value is required
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, nullability]
+summary: A null or possibly-null value is assigned, passed or returned where the declared type promises it is never null.
+rationale: |
+  Nullable annotations are a contract between a method and its callers. When code breaks that contract, the failure
+  moves to whoever uses the value next, far from the mistake, and the annotation stops being trustworthy.
+remediation: |
+  Make the value non-null before it crosses the boundary (a default, a guard that throws, or an early return), or change
+  the declared type to the nullable form and handle null in the callers. Prefer fixing the source of the null to
+  widening the type.
+sources:
+  - tool: roslyn
+    ruleId: CS8600
+  - tool: roslyn
+    ruleId: CS8601
+  - tool: roslyn
+    ruleId: CS8603
+  - tool: roslyn
+    ruleId: CS8604
+  - tool: roslyn
+    ruleId: CS8625
+since: 0.1.0

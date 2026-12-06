@@ -1,0 +1,19 @@
+id: DSO-CS-0002
+name: Static member declared on a generic type
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [maintainability, design]
+summary: A static member lives on a generic type, so every call must repeat the type arguments.
+rationale: |
+  Static members of Foo<T> belong to each closed type separately and are reached as Foo<int>.Create(), which is noisy
+  and easy to get wrong. The type arguments cannot be inferred, so callers spell them out even when they do not matter.
+remediation: |
+  Move the member to a non-generic static class, or turn it into a generic method so the compiler can infer the type
+  argument from its parameters. Keep it where it is only when each closed type genuinely needs its own copy of the state.
+sources:
+  - tool: roslyn
+    ruleId: CA1000
+since: 0.1.0

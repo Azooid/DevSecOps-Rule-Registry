@@ -1,0 +1,19 @@
+id: DSO-CS-0012
+name: TLS certificate validation is switched off
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, tls, cryptography]
+summary: Code accepts every server certificate, so encrypted connections can be intercepted without detection.
+rationale: |
+  Certificate validation is what proves the server is the one you meant to talk to. With it disabled, anyone on the
+  network path can impersonate the server and read or change the traffic, and the connection still looks encrypted.
+remediation: |
+  Remove the callback that always returns true and let the platform validate certificates. If a private or self-signed
+  authority is needed, add that authority to the trust store or pin its certificate rather than trusting everything.
+sources:
+  - tool: roslyn
+    ruleId: CA5359
+since: 0.1.0

@@ -1,0 +1,20 @@
+id: DSO-CS-0001
+name: Method does not use instance state
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, design]
+summary: An instance method never touches instance members, so it could be static.
+rationale: |
+  A method that ignores the object it belongs to hints at a dependency that does not exist. Marking it static says
+  plainly that it needs no instance, lets callers use it without creating one, and avoids a needless implicit
+  parameter on every call.
+remediation: |
+  Add the static modifier and update the callers to call it on the type. Leave it as an instance method if it overrides
+  or implements a member, or if you expect it to start using instance state soon.
+sources:
+  - tool: roslyn
+    ruleId: CA1822
+since: 0.1.0

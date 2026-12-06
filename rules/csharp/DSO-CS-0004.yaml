@@ -1,0 +1,20 @@
+id: DSO-CS-0004
+name: Possible null dereference
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, nullability]
+summary: A value that can be null is used as if it were not, which fails with a NullReferenceException at runtime.
+rationale: |
+  The compiler's flow analysis has found a path on which the value is null when a member is accessed. Such crashes tend
+  to appear only for unusual input, so they survive testing and show up in production.
+remediation: |
+  Check for null before the access, use the null-conditional operator when a missing value is acceptable, or change the
+  source so the value cannot be null. Do not silence the warning with the null-forgiving operator unless you can show
+  from the surrounding code that the value is never null.
+sources:
+  - tool: roslyn
+    ruleId: CS8602
+since: 0.1.0

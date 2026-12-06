@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rule",
+  "description": "One rule in the registry. The text must be original; see README.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "language", "type", "severity", "effortMinutes", "status", "tags", "summary", "rationale", "remediation", "sources", "since"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^DSO-[A-Z]{2,4}-[0-9]{4}$",
+      "description": "Stable identifier. Never reused, never renumbered. The middle part is the language or area: CS (C#), SEC (secrets), DEP (dependencies)."
+    },
+    "name": { "type": "string", "minLength": 8, "maxLength": 100 },
+    "language": { "enum": ["csharp", "any"] },
+    "type": {
+      "enum": ["bug", "code-smell", "vulnerability", "hotspot", "secret", "dependency"],
+      "description": "bug: likely wrong behaviour. code-smell: maintainability. vulnerability: exploitable weakness. hotspot: needs a human to decide. secret: credential in source. dependency: package with a known vulnerability."
+    },
+    "severity": { "enum": ["info", "low", "medium", "high", "critical"] },
+    "effortMinutes": { "type": "integer", "minimum": 1, "maximum": 480, "description": "Typical time to fix one occurrence." },
+    "status": { "enum": ["active", "deprecated"] },
+    "replacedBy": { "type": "string", "pattern": "^DSO-[A-Z]{2,4}-[0-9]{4}$", "description": "For a deprecated rule, the rule that supersedes it." },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,30}$" }
+    },
+    "summary": { "type": "string", "minLength": 20, "maxLength": 200, "description": "One sentence: what is wrong." },
+    "rationale": { "type": "string", "minLength": 40, "maxLength": 1500, "description": "Why it matters." },
+    "remediation": { "type": "string", "minLength": 20, "maxLength": 1500, "description": "How to fix it, and when not to." },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "The tool diagnostics this rule covers. A tool diagnostic maps to exactly one rule.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tool", "ruleId"],
+        "properties": {
+          "tool": { "enum": ["roslyn", "gitleaks", "nuget-audit"] },
+          "ruleId": { "type": "string", "minLength": 1, "maxLength": 100, "description": "The tool's own rule id, or * for every diagnostic of that tool." }
+        }
+      }
+    },
+    "since": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$", "description": "Registry version that introduced the rule." },
+    "references": {
+      "type": "array",
+      "items": { "type": "string", "format": "uri", "pattern": "^https://" }
+    }
+  },
+  "allOf": [
+    { "if": { "properties": { "status": { "const": "deprecated" } } }, "then": { "required": ["replacedBy"] } }
+  ]
+}

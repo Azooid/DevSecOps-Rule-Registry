@@ -1,0 +1,23 @@
+id: DSO-CS-0009
+name: SQL command built from a string
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, injection, sql]
+summary: A database command's text is assembled from values that may come from outside the program.
+rationale: |
+  When data becomes part of the SQL text, a crafted value can change what the statement does: read other rows, alter or
+  delete data, or run commands the application was never meant to allow. SQL injection is one of the most exploited
+  weaknesses in web applications.
+remediation: |
+  Keep the statement text fixed and pass every variable as a parameter on the command, or use an ORM or stored
+  procedure that parameterises for you. Identifiers such as table names cannot be parameters; choose them from a fixed
+  list in code, never from input.
+sources:
+  - tool: roslyn
+    ruleId: CA2100
+since: 0.1.0
+references:
+  - https://owasp.org/www-community/attacks/SQL_Injection

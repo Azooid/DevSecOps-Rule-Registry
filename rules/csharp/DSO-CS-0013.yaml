@@ -1,0 +1,20 @@
+id: DSO-CS-0013
+name: Public member has no documentation comment
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [documentation, maintainability]
+summary: A publicly visible type or member lacks an XML documentation comment.
+rationale: |
+  Consumers of a public API see only its signature in their editor. Without a comment they must read the source or guess
+  at units, nullability, thread-safety and error behaviour.
+remediation: |
+  Add a summary comment saying what the member does and, where it is not obvious, what it returns, which exceptions it
+  throws and what its parameters mean. If the project is internal and documentation is not wanted, disable the rule for
+  that project.
+sources:
+  - tool: roslyn
+    ruleId: CS1591
+since: 0.1.0

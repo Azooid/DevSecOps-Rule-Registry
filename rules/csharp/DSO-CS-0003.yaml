@@ -1,0 +1,20 @@
+id: DSO-CS-0003
+name: Public or protected instance field
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [maintainability, design, encapsulation]
+summary: A field is visible outside its class, so callers can change it without the class noticing.
+rationale: |
+  A visible field is part of the type's public surface forever: it cannot validate a value, raise a change
+  notification, or be replaced by a computed value without breaking every caller and every compiled dependent.
+remediation: |
+  Make the field private and expose a property instead. Properties can be changed later to add validation or lazy
+  loading without altering the calling code. Constants and static read-only values are a different case and are not
+  covered by this rule.
+sources:
+  - tool: roslyn
+    ruleId: CA1051
+since: 0.1.0

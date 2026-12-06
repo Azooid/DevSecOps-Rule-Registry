@@ -1,0 +1,19 @@
+id: DSO-CS-0006
+name: Non-nullable member is not initialised
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [reliability, nullability]
+summary: A member declared as never null is left without a value when the constructor finishes.
+rationale: |
+  The member starts out null although its type says otherwise, so the first caller to read it before it is assigned gets
+  a null the compiler had promised could not occur.
+remediation: |
+  Assign the member in every constructor, give it an initialiser, or mark it required so that creators must set it. If
+  null is a legitimate state, change the declared type to the nullable form.
+sources:
+  - tool: roslyn
+    ruleId: CS8618
+since: 0.1.0
