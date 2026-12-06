@@ -1,0 +1,17 @@
+id: DSO-CS-0133
+name: Dangerous threading API used
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [threading, reliability]
+summary: A call uses a threading API that is known to be unsafe, such as aborting or suspending a thread.
+rationale: |
+  These calls stop a thread at an arbitrary point, which can leave locks held and state half written.
+remediation: |
+  Use cooperative cancellation through a CancellationToken, and let the thread finish its own work.
+sources:
+  - tool: roslyn
+    ruleId: MA0035
+since: 0.4.0

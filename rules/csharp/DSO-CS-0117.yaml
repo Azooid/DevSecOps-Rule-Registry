@@ -1,0 +1,23 @@
+id: DSO-CS-0117
+name: Blocking call inside asynchronous code
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [async, performance, reliability]
+summary: Code that runs asynchronously waits synchronously for a task, or calls a blocking API where an asynchronous one exists.
+rationale: |
+  Blocking a thread that the awaited work needs in order to finish can deadlock, and even when it does not it ties up a thread for the whole wait, which costs throughput under load.
+remediation: |
+  Await the task, and use the asynchronous overload of the API. If a synchronous entry point cannot change, isolate the blocking in one place at the edge of the program and leave the rest asynchronous.
+sources:
+  - tool: roslyn
+    ruleId: AsyncFixer02
+  - tool: roslyn
+    ruleId: VSTHRD002
+  - tool: roslyn
+    ruleId: VSTHRD103
+  - tool: roslyn
+    ruleId: VSTHRD105
+since: 0.4.0

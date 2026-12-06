@@ -1,0 +1,23 @@
+id: DSO-CS-0116
+name: Async work started and its outcome lost
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [async, reliability]
+summary: An asynchronous call is started in a way that drops its result, its exception or the task it created.
+rationale: |
+  A task that nobody observes can fail silently, or finish after the scope that owned its resources has ended. Converting a task of a value into a plain task throws the value away, and a task nested inside a task does not wait for the inner work.
+remediation: |
+  Await the call, or return its task to the caller. Unwrap nested tasks with Task.Run or an explicit Unwrap. If the work really is fire and forget, start it somewhere that logs its failures.
+sources:
+  - tool: roslyn
+    ruleId: AsyncFixer04
+  - tool: roslyn
+    ruleId: AsyncFixer05
+  - tool: roslyn
+    ruleId: AsyncFixer06
+  - tool: roslyn
+    ruleId: VSTHRD101
+since: 0.4.0

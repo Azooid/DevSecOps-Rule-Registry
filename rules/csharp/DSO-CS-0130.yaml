@@ -1,0 +1,17 @@
+id: DSO-CS-0130
+name: Name hides another symbol
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 3
+status: active
+tags: [readability]
+summary: A local variable has the same name as a field, parameter or other symbol in scope.
+rationale: |
+  Readers cannot tell which one a name refers to, and a later edit may change the meaning without a compile error.
+remediation: |
+  Rename the local so it is distinct.
+sources:
+  - tool: roslyn
+    ruleId: MA0084
+since: 0.4.0

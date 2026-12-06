@@ -1,0 +1,25 @@
+id: DSO-CS-0134
+name: Blazor component declared incorrectly
+language: csharp
+type: bug
+severity: low
+effortMinutes: 5
+status: active
+tags: [blazor]
+summary: A component parameter, JavaScript callback or lifecycle method does not follow the component model.
+rationale: |
+  The framework finds these members by convention and attributes, so a mismatch leads to a runtime error or a silently ignored parameter.
+remediation: |
+  Mark parameters with the Parameter attribute, make invokable methods public, and keep JavaScript calls out of the initialisation methods.
+sources:
+  - tool: roslyn
+    ruleId: MA0115
+  - tool: roslyn
+    ruleId: MA0116
+  - tool: roslyn
+    ruleId: MA0117
+  - tool: roslyn
+    ruleId: MA0118
+  - tool: roslyn
+    ruleId: MA0119
+since: 0.4.0

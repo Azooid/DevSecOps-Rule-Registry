@@ -1,0 +1,17 @@
+id: DSO-CS-0127
+name: Class could be static
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [design, performance]
+summary: A class has only static members, so it should be declared static.
+rationale: |
+  A static class says that it is never instantiated or inherited, which is true of it, and lets the compiler reject uses that do not make sense.
+remediation: |
+  Add the static modifier. Leave a class non-static if something derives from it or creates it through reflection.
+sources:
+  - tool: roslyn
+    ruleId: RCS1102
+since: 0.4.0

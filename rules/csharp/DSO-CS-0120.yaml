@@ -1,0 +1,37 @@
+id: DSO-CS-0120
+name: Main-thread affinity rules not followed
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 15
+status: active
+tags: [async, threading]
+summary: Code that targets a host with a main thread and a joinable task model does not follow that model.
+rationale: |
+  These rules come from Visual Studio extension development. Outside that world they are advice about structuring code that must hop between a UI thread and the thread pool, and breaking them gives deadlocks or access from the wrong thread.
+remediation: |
+  Follow the host model: switch to the main thread before touching single-threaded types, and use its task factory instead of raw tasks. If the code is not an extension for such a host, switch these rules off for the repository.
+sources:
+  - tool: roslyn
+    ruleId: VSTHRD001
+  - tool: roslyn
+    ruleId: VSTHRD003
+  - tool: roslyn
+    ruleId: VSTHRD004
+  - tool: roslyn
+    ruleId: VSTHRD010
+  - tool: roslyn
+    ruleId: VSTHRD011
+  - tool: roslyn
+    ruleId: VSTHRD012
+  - tool: roslyn
+    ruleId: VSTHRD013
+  - tool: roslyn
+    ruleId: VSTHRD106
+  - tool: roslyn
+    ruleId: VSTHRD108
+  - tool: roslyn
+    ruleId: VSTHRD109
+  - tool: roslyn
+    ruleId: VSTHRD115
+since: 0.4.0

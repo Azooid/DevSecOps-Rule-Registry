@@ -21,4 +21,5 @@ sources:
 - {tool: roslyn, ruleId: CA1044}
 - {tool: roslyn, ruleId: CA1045}
 - {tool: roslyn, ruleId: CA1068}
+- {tool: roslyn, ruleId: MA0016}
 since: 0.3.0

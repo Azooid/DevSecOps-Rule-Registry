@@ -12,4 +12,5 @@ remediation: Catch the specific exceptions you can recover from. A general catch
   that logs and rethrows or ends the operation.
 sources:
 - {tool: roslyn, ruleId: CA1031}
+- {tool: roslyn, ruleId: RCS1075}
 since: 0.3.0

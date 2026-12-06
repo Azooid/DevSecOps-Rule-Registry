@@ -1,0 +1,27 @@
+id: DSO-CS-0135
+name: Override disagrees with its base signature
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [design]
+summary: An override changes a default value or drops params, or an attribute is not consistent with the member it decorates.
+rationale: |
+  Callers compile against the base signature, so an override that differs behaves differently depending on the static type used, which is hard to notice.
+remediation: |
+  Keep default values and the params modifier identical to the base, and make attributes agree with the members they describe.
+sources:
+  - tool: roslyn
+    ruleId: MA0061
+  - tool: roslyn
+    ruleId: MA0081
+  - tool: roslyn
+    ruleId: RCS1193
+  - tool: roslyn
+    ruleId: MA0087
+  - tool: roslyn
+    ruleId: MA0088
+  - tool: roslyn
+    ruleId: MA0068
+since: 0.4.0

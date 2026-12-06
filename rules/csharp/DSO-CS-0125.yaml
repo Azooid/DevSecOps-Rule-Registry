@@ -1,0 +1,17 @@
+id: DSO-CS-0125
+name: Mutable static state exposed
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [design, thread-safety]
+summary: A static field that is not constant is visible outside its class.
+rationale: |
+  Mutable global state can be changed by any code at any time and from any thread, which makes behaviour depend on call order and breaks tests that run in parallel.
+remediation: |
+  Make the field private, readonly or constant. If shared state is needed, put it behind a type that controls changes and is safe to use from several threads.
+sources:
+  - tool: roslyn
+    ruleId: MA0069
+since: 0.4.0

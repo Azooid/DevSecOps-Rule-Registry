@@ -1,0 +1,19 @@
+id: DSO-CS-0122
+name: Regular expression can run unbounded
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 10
+status: active
+tags: [security, denial-of-service]
+summary: A regular expression is built without a match timeout, or its groups are ambiguous.
+rationale: |
+  Some patterns take exponentially long on crafted input. Without a timeout, one request can occupy a core for as long as the attacker likes.
+remediation: |
+  Pass a match timeout to the Regex constructor or static method, and prefer the non-backtracking option where its feature set is enough. Use named groups or the explicit capture option so unnamed groups do not capture needlessly.
+sources:
+  - tool: roslyn
+    ruleId: MA0009
+  - tool: roslyn
+    ruleId: MA0023
+since: 0.4.0

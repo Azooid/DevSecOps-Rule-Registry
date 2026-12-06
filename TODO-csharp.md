@@ -296,11 +296,11 @@ These ids are already used by rules but do not appear among the 340 warnings of 
 
 Each needs two things: the pack running in the analysis pipeline (platform work), and its diagnostics mapped here. Count each pack's rules from its own catalogue before mapping, as was done for the Microsoft analyzers, and add its tool name under the `roslyn` tool (they all report through the C# compiler) so ids stay unique.
 
-- [ ] Roslynator analyzers (Apache-2.0)
-- [ ] Meziantou.Analyzer (MIT)
-- [ ] IDisposableAnalyzers (MIT)
-- [ ] AsyncFixer (Apache-2.0)
-- [ ] Microsoft.VisualStudio.Threading.Analyzers (MIT)
+- [x] Roslynator analyzers (Apache-2.0): warning-level diagnostics mapped in 0.4.0; its many Info-level suggestions are not reported by the platform and not mapped
+- [x] Meziantou.Analyzer (MIT): warning and error-level diagnostics mapped in 0.4.0; the rest are Info-level, or Blazor, logging and banned-API rules that need configuration
+- [x] IDisposableAnalyzers (MIT): mapped in 0.4.0 except IDISP014 and IDISP027 onward, which the pack lists as Info or Hidden
+- [x] AsyncFixer (Apache-2.0): all six mapped in 0.4.0
+- [x] Microsoft.VisualStudio.Threading.Analyzers (MIT): warning-level diagnostics mapped in 0.4.0
 - [ ] StyleCop.Analyzers (MIT; style only, decide whether style belongs in a quality gate at all)
 - [ ] ErrorProne.NET (MIT; confirm the package licence file first)
 

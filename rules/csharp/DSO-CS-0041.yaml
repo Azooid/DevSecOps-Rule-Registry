@@ -13,4 +13,5 @@ remediation: Call ConfigureAwait(false) in library code that does not need the o
   it out.
 sources:
 - {tool: roslyn, ruleId: CA2007}
+- {tool: roslyn, ruleId: MA0004}
 since: 0.3.0

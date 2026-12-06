@@ -11,4 +11,6 @@ rationale: The work continues in the background with no way to see its result or
 remediation: Await the call, or store the task and handle its outcome deliberately.
 sources:
 - {tool: roslyn, ruleId: CS4014}
+- {tool: roslyn, ruleId: VSTHRD110}
+- {tool: roslyn, ruleId: MA0134}
 since: 0.3.0

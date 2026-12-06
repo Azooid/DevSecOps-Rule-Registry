@@ -1,0 +1,25 @@
+id: DSO-CS-0126
+name: Type declaration breaks layout conventions
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, naming]
+summary: A type is outside any namespace, in a file that does not match its name, or named like its namespace.
+rationale: |
+  Predictable layout makes types findable and avoids name clashes between a type and its namespace.
+remediation: |
+  Put the type in a namespace and in a file named after it, and rename it if it matches its namespace. Generated and single-file programs are the usual exceptions.
+sources:
+  - tool: roslyn
+    ruleId: MA0047
+  - tool: roslyn
+    ruleId: MA0048
+  - tool: roslyn
+    ruleId: MA0049
+  - tool: roslyn
+    ruleId: MA0046
+  - tool: roslyn
+    ruleId: MA0017
+since: 0.4.0

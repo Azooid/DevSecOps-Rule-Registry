@@ -1,0 +1,19 @@
+id: DSO-CS-0123
+name: Unfinished code left in
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [maintainability]
+summary: A TODO comment or a NotImplementedException marks work that was never done.
+rationale: |
+  These are promises to come back, and they ship. A NotImplementedException turns an unfinished path into a crash in production.
+remediation: |
+  Do the work, or open a tracked issue and remove the marker. Throw NotSupportedException when the operation is genuinely unsupported.
+sources:
+  - tool: roslyn
+    ruleId: MA0025
+  - tool: roslyn
+    ruleId: MA0026
+since: 0.4.0

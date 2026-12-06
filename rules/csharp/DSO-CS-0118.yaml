@@ -1,0 +1,19 @@
+id: DSO-CS-0118
+name: Async wrapper adds nothing or is named inconsistently
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [async, maintainability]
+summary: An async method only awaits one expression, or an asynchronous method does not follow the Async naming convention.
+rationale: |
+  A method that awaits a single call at its end can return that task directly, which avoids a state machine. A missing Async suffix makes it harder to tell at a glance which calls need awaiting.
+remediation: |
+  Return the task directly when nothing happens after the await, taking care inside using and try blocks, where the await is needed. Rename the method to end in Async unless it implements an interface or an event handler shape.
+sources:
+  - tool: roslyn
+    ruleId: AsyncFixer01
+  - tool: roslyn
+    ruleId: VSTHRD200
+since: 0.4.0

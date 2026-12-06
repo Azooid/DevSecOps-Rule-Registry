@@ -1,0 +1,23 @@
+id: DSO-CS-0128
+name: Attribute declared without its metadata
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [design]
+summary: An attribute class does not say where it may be used, an obsolete marker does not explain itself, or a struct has no layout declaration.
+rationale: |
+  Without a usage declaration an attribute can be applied anywhere, and an obsolete marker with no message gives callers nothing to act on.
+remediation: |
+  Add AttributeUsage to attribute classes and give every Obsolete attribute a message that names the replacement.
+sources:
+  - tool: roslyn
+    ruleId: MA0010
+  - tool: roslyn
+    ruleId: RCS1203
+  - tool: roslyn
+    ruleId: MA0070
+  - tool: roslyn
+    ruleId: MA0008
+since: 0.4.0

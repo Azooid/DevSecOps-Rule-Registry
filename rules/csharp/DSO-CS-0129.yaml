@@ -1,0 +1,25 @@
+id: DSO-CS-0129
+name: Event raised against convention
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [design]
+summary: An event passes the wrong sender or null event arguments, or unsubscribes with an anonymous delegate.
+rationale: |
+  Handlers rely on the sender being the object that raised the event, and on EventArgs not being null. An anonymous delegate never equals the one subscribed, so the unsubscribe silently does nothing.
+remediation: |
+  Pass this (or null for a static event) as the sender and EventArgs.Empty for no data, and keep the handler in a field or a named method so it can be removed.
+sources:
+  - tool: roslyn
+    ruleId: MA0019
+  - tool: roslyn
+    ruleId: MA0091
+  - tool: roslyn
+    ruleId: MA0092
+  - tool: roslyn
+    ruleId: MA0093
+  - tool: roslyn
+    ruleId: MA0085
+since: 0.4.0

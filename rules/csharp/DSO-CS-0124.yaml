@@ -1,0 +1,23 @@
+id: DSO-CS-0124
+name: Redundant statement or identical branches
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability]
+summary: A statement does nothing, or both branches of a condition run the same code.
+rationale: |
+  Dead statements and duplicated branches usually mean an edit went wrong or a condition was never finished, and they hide the real logic.
+remediation: |
+  Delete the statement, or collapse identical branches into one. If the branches should differ, that is the actual bug to fix.
+sources:
+  - tool: roslyn
+    ruleId: MA0037
+  - tool: roslyn
+    ruleId: MA0140
+  - tool: roslyn
+    ruleId: MA0202
+  - tool: roslyn
+    ruleId: MA0030
+since: 0.4.0

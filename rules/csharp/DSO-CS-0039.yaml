@@ -11,4 +11,6 @@ rationale: Code elsewhere can take the same lock and cause a deadlock or unexpla
 remediation: Lock on a private object created for that purpose, for example a private readonly object field.
 sources:
 - {tool: roslyn, ruleId: CA2002}
+- {tool: roslyn, ruleId: RCS1059}
+- {tool: roslyn, ruleId: MA0064}
 since: 0.3.0

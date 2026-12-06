@@ -1,0 +1,21 @@
+id: DSO-CS-0115
+name: Async void method
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [async, reliability]
+summary: A method or delegate is declared async void.
+rationale: |
+  Nothing can await an async void method, and an exception thrown inside it cannot be caught by the caller. It is raised on the synchronisation context instead, which in most hosts ends the process.
+remediation: |
+  Return Task (or ValueTask) and await it. Keep async void only for event handlers, and catch exceptions inside them.
+sources:
+  - tool: roslyn
+    ruleId: VSTHRD100
+  - tool: roslyn
+    ruleId: AsyncFixer03
+  - tool: roslyn
+    ruleId: MA0147
+since: 0.4.0

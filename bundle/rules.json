@@ -2,6 +2,12 @@
   "index": {
     "gitleaks:*": "DSO-SEC-0001",
     "nuget-audit:*": "DSO-DEP-0001",
+    "roslyn:AsyncFixer01": "DSO-CS-0118",
+    "roslyn:AsyncFixer02": "DSO-CS-0117",
+    "roslyn:AsyncFixer03": "DSO-CS-0115",
+    "roslyn:AsyncFixer04": "DSO-CS-0116",
+    "roslyn:AsyncFixer05": "DSO-CS-0116",
+    "roslyn:AsyncFixer06": "DSO-CS-0116",
     "roslyn:CA1000": "DSO-CS-0002",
     "roslyn:CA1001": "DSO-CS-0037",
     "roslyn:CA1002": "DSO-CS-0069",
@@ -392,6 +398,133 @@
     "roslyn:CS8774": "DSO-CS-0098",
     "roslyn:CS8776": "DSO-CS-0098",
     "roslyn:CS8777": "DSO-CS-0098",
+    "roslyn:IDISP001": "DSO-CS-0037",
+    "roslyn:IDISP002": "DSO-CS-0037",
+    "roslyn:IDISP003": "DSO-CS-0037",
+    "roslyn:IDISP004": "DSO-CS-0037",
+    "roslyn:IDISP005": "DSO-CS-0121",
+    "roslyn:IDISP006": "DSO-CS-0038",
+    "roslyn:IDISP007": "DSO-CS-0121",
+    "roslyn:IDISP008": "DSO-CS-0121",
+    "roslyn:IDISP009": "DSO-CS-0038",
+    "roslyn:IDISP010": "DSO-CS-0038",
+    "roslyn:IDISP011": "DSO-CS-0121",
+    "roslyn:IDISP012": "DSO-CS-0121",
+    "roslyn:IDISP013": "DSO-CS-0040",
+    "roslyn:IDISP015": "DSO-CS-0121",
+    "roslyn:IDISP016": "DSO-CS-0121",
+    "roslyn:IDISP017": "DSO-CS-0121",
+    "roslyn:IDISP018": "DSO-CS-0038",
+    "roslyn:IDISP019": "DSO-CS-0038",
+    "roslyn:IDISP020": "DSO-CS-0038",
+    "roslyn:IDISP021": "DSO-CS-0038",
+    "roslyn:IDISP022": "DSO-CS-0038",
+    "roslyn:IDISP023": "DSO-CS-0038",
+    "roslyn:IDISP024": "DSO-CS-0038",
+    "roslyn:IDISP025": "DSO-CS-0038",
+    "roslyn:IDISP026": "DSO-CS-0038",
+    "roslyn:MA0002": "DSO-CS-0089",
+    "roslyn:MA0004": "DSO-CS-0041",
+    "roslyn:MA0005": "DSO-CS-0082",
+    "roslyn:MA0006": "DSO-CS-0089",
+    "roslyn:MA0008": "DSO-CS-0128",
+    "roslyn:MA0009": "DSO-CS-0122",
+    "roslyn:MA0010": "DSO-CS-0128",
+    "roslyn:MA0011": "DSO-CS-0090",
+    "roslyn:MA0012": "DSO-CS-0067",
+    "roslyn:MA0013": "DSO-CS-0067",
+    "roslyn:MA0014": "DSO-CS-0067",
+    "roslyn:MA0015": "DSO-CS-0051",
+    "roslyn:MA0016": "DSO-CS-0069",
+    "roslyn:MA0017": "DSO-CS-0126",
+    "roslyn:MA0019": "DSO-CS-0129",
+    "roslyn:MA0021": "DSO-CS-0089",
+    "roslyn:MA0022": "DSO-CS-0119",
+    "roslyn:MA0023": "DSO-CS-0122",
+    "roslyn:MA0024": "DSO-CS-0089",
+    "roslyn:MA0025": "DSO-CS-0123",
+    "roslyn:MA0026": "DSO-CS-0123",
+    "roslyn:MA0027": "DSO-CS-0051",
+    "roslyn:MA0030": "DSO-CS-0124",
+    "roslyn:MA0033": "DSO-CS-0048",
+    "roslyn:MA0035": "DSO-CS-0133",
+    "roslyn:MA0037": "DSO-CS-0124",
+    "roslyn:MA0039": "DSO-CS-0012",
+    "roslyn:MA0046": "DSO-CS-0126",
+    "roslyn:MA0047": "DSO-CS-0126",
+    "roslyn:MA0048": "DSO-CS-0126",
+    "roslyn:MA0049": "DSO-CS-0126",
+    "roslyn:MA0051": "DSO-CS-0074",
+    "roslyn:MA0054": "DSO-CS-0051",
+    "roslyn:MA0060": "DSO-CS-0047",
+    "roslyn:MA0061": "DSO-CS-0135",
+    "roslyn:MA0062": "DSO-CS-0131",
+    "roslyn:MA0064": "DSO-CS-0039",
+    "roslyn:MA0065": "DSO-CS-0107",
+    "roslyn:MA0066": "DSO-CS-0107",
+    "roslyn:MA0068": "DSO-CS-0135",
+    "roslyn:MA0069": "DSO-CS-0125",
+    "roslyn:MA0070": "DSO-CS-0128",
+    "roslyn:MA0072": "DSO-CS-0051",
+    "roslyn:MA0074": "DSO-CS-0089",
+    "roslyn:MA0077": "DSO-CS-0107",
+    "roslyn:MA0081": "DSO-CS-0135",
+    "roslyn:MA0082": "DSO-CS-0055",
+    "roslyn:MA0084": "DSO-CS-0130",
+    "roslyn:MA0085": "DSO-CS-0129",
+    "roslyn:MA0086": "DSO-CS-0051",
+    "roslyn:MA0087": "DSO-CS-0135",
+    "roslyn:MA0088": "DSO-CS-0135",
+    "roslyn:MA0091": "DSO-CS-0129",
+    "roslyn:MA0092": "DSO-CS-0129",
+    "roslyn:MA0093": "DSO-CS-0129",
+    "roslyn:MA0094": "DSO-CS-0107",
+    "roslyn:MA0095": "DSO-CS-0107",
+    "roslyn:MA0096": "DSO-CS-0107",
+    "roslyn:MA0097": "DSO-CS-0107",
+    "roslyn:MA0099": "DSO-CS-0131",
+    "roslyn:MA0100": "DSO-CS-0040",
+    "roslyn:MA0115": "DSO-CS-0134",
+    "roslyn:MA0116": "DSO-CS-0134",
+    "roslyn:MA0117": "DSO-CS-0134",
+    "roslyn:MA0118": "DSO-CS-0134",
+    "roslyn:MA0119": "DSO-CS-0134",
+    "roslyn:MA0124": "DSO-CS-0052",
+    "roslyn:MA0125": "DSO-CS-0052",
+    "roslyn:MA0126": "DSO-CS-0052",
+    "roslyn:MA0129": "DSO-CS-0040",
+    "roslyn:MA0131": "DSO-CS-0050",
+    "roslyn:MA0132": "DSO-CS-0136",
+    "roslyn:MA0134": "DSO-CS-0109",
+    "roslyn:MA0139": "DSO-CS-0052",
+    "roslyn:MA0140": "DSO-CS-0124",
+    "roslyn:MA0147": "DSO-CS-0115",
+    "roslyn:MA0150": "DSO-CS-0132",
+    "roslyn:MA0163": "DSO-CS-0050",
+    "roslyn:MA0169": "DSO-CS-0107",
+    "roslyn:MA0183": "DSO-CS-0052",
+    "roslyn:MA0196": "DSO-CS-0113",
+    "roslyn:MA0198": "DSO-CS-0113",
+    "roslyn:MA0199": "DSO-CS-0113",
+    "roslyn:MA0201": "DSO-CS-0131",
+    "roslyn:MA0202": "DSO-CS-0124",
+    "roslyn:MA0203": "DSO-CS-0113",
+    "roslyn:MA0244": "DSO-CS-0136",
+    "roslyn:RCS1044": "DSO-CS-0051",
+    "roslyn:RCS1059": "DSO-CS-0039",
+    "roslyn:RCS1075": "DSO-CS-0066",
+    "roslyn:RCS1102": "DSO-CS-0127",
+    "roslyn:RCS1138": "DSO-CS-0013",
+    "roslyn:RCS1139": "DSO-CS-0013",
+    "roslyn:RCS1155": "DSO-CS-0089",
+    "roslyn:RCS1172": "DSO-CS-0137",
+    "roslyn:RCS1193": "DSO-CS-0135",
+    "roslyn:RCS1194": "DSO-CS-0067",
+    "roslyn:RCS1203": "DSO-CS-0128",
+    "roslyn:RCS1210": "DSO-CS-0119",
+    "roslyn:RCS1215": "DSO-CS-0104",
+    "roslyn:RCS1242": "DSO-CS-0137",
+    "roslyn:RCS1263": "DSO-CS-0113",
     "roslyn:SYSLIB1045": "DSO-CS-0081",
     "roslyn:SYSLIB1054": "DSO-CS-0095",
     "roslyn:SYSLIB1055": "DSO-CS-0095",
@@ -404,10 +537,32 @@
     "roslyn:SYSLIB1097": "DSO-CS-0095",
     "roslyn:SYSLIB1098": "DSO-CS-0095",
     "roslyn:SYSLIB1099": "DSO-CS-0095",
+    "roslyn:VSTHRD001": "DSO-CS-0120",
+    "roslyn:VSTHRD002": "DSO-CS-0117",
+    "roslyn:VSTHRD003": "DSO-CS-0120",
+    "roslyn:VSTHRD004": "DSO-CS-0120",
+    "roslyn:VSTHRD010": "DSO-CS-0120",
+    "roslyn:VSTHRD011": "DSO-CS-0120",
+    "roslyn:VSTHRD012": "DSO-CS-0120",
+    "roslyn:VSTHRD013": "DSO-CS-0120",
+    "roslyn:VSTHRD100": "DSO-CS-0115",
+    "roslyn:VSTHRD101": "DSO-CS-0116",
+    "roslyn:VSTHRD103": "DSO-CS-0117",
+    "roslyn:VSTHRD105": "DSO-CS-0117",
+    "roslyn:VSTHRD106": "DSO-CS-0120",
+    "roslyn:VSTHRD107": "DSO-CS-0040",
+    "roslyn:VSTHRD108": "DSO-CS-0120",
+    "roslyn:VSTHRD109": "DSO-CS-0120",
+    "roslyn:VSTHRD110": "DSO-CS-0109",
+    "roslyn:VSTHRD114": "DSO-CS-0119",
+    "roslyn:VSTHRD115": "DSO-CS-0120",
+    "roslyn:VSTHRD116": "DSO-CS-0048",
+    "roslyn:VSTHRD117": "DSO-CS-0048",
+    "roslyn:VSTHRD200": "DSO-CS-0118",
     "trivy:*": "DSO-DEP-0001"
   },
-  "registryVersion": "0.3.0",
-  "ruleCount": 116,
+  "registryVersion": "0.4.0",
+  "ruleCount": 139,
   "rules": [
     {
       "effortMinutes": 5,
@@ -775,6 +930,10 @@
         {
           "ruleId": "CA5359",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0039",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -799,6 +958,14 @@
       "sources": [
         {
           "ruleId": "CS1591",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1138",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1139",
           "tool": "roslyn"
         }
       ],
@@ -1626,6 +1793,22 @@
         {
           "ruleId": "CA1001",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP001",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP002",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP003",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP004",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -1662,6 +1845,54 @@
         {
           "ruleId": "CA2216",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP006",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP009",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP010",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP018",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP019",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP020",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP021",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP022",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP023",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP024",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP025",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP026",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -1685,6 +1916,14 @@
       "sources": [
         {
           "ruleId": "CA2002",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1059",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0064",
           "tool": "roslyn"
         }
       ],
@@ -1726,6 +1965,22 @@
         {
           "ruleId": "CA2261",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0100",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0129",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD107",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP013",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -1749,6 +2004,10 @@
       "sources": [
         {
           "ruleId": "CA2007",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0004",
           "tool": "roslyn"
         }
       ],
@@ -1893,6 +2152,10 @@
         {
           "ruleId": "CA1806",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0060",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -1919,6 +2182,18 @@
         },
         {
           "ruleId": "CA2259",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0033",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD116",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD117",
           "tool": "roslyn"
         }
       ],
@@ -1996,6 +2271,14 @@
         {
           "ruleId": "CA2260",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0163",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0131",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -2034,6 +2317,30 @@
         },
         {
           "ruleId": "CA2250",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1044",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0027",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0054",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0072",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0086",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0015",
           "tool": "roslyn"
         }
       ],
@@ -2078,6 +2385,26 @@
         },
         {
           "ruleId": "CA1727",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0124",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0125",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0126",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0139",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0183",
           "tool": "roslyn"
         }
       ],
@@ -2169,6 +2496,10 @@
         },
         {
           "ruleId": "CA2013",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0082",
           "tool": "roslyn"
         }
       ],
@@ -2517,6 +2848,10 @@
         {
           "ruleId": "CA1031",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1075",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -2548,6 +2883,22 @@
         },
         {
           "ruleId": "CA1065",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0012",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0013",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0014",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1194",
           "tool": "roslyn"
         }
       ],
@@ -2644,6 +2995,10 @@
         },
         {
           "ruleId": "CA1068",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0016",
           "tool": "roslyn"
         }
       ],
@@ -2816,6 +3171,10 @@
         },
         {
           "ruleId": "CA1506",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0051",
           "tool": "roslyn"
         }
       ],
@@ -3149,6 +3508,10 @@
         {
           "ruleId": "CA1869",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0005",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -3402,6 +3765,30 @@
         {
           "ruleId": "CA1862",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1155",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0006",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0024",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0002",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0074",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0021",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -3437,6 +3824,10 @@
         },
         {
           "ruleId": "CA1311",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0011",
           "tool": "roslyn"
         }
       ],
@@ -3996,6 +4387,10 @@
         {
           "ruleId": "CS8073",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1215",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -4083,6 +4478,38 @@
         {
           "ruleId": "CS0661",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0065",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0066",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0077",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0094",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0095",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0096",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0097",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0169",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -4130,6 +4557,14 @@
       "sources": [
         {
           "ruleId": "CS4014",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD110",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0134",
           "tool": "roslyn"
         }
       ],
@@ -4257,6 +4692,26 @@
         {
           "ruleId": "CS1587",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1263",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0196",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0198",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0199",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0203",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -4286,6 +4741,776 @@
       "summary": "A #warning directive is present.",
       "tags": [
         "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0115",
+      "language": "csharp",
+      "name": "Async void method",
+      "rationale": "Nothing can await an async void method, and an exception thrown inside it cannot be caught by the caller. It is raised on the synchronisation context instead, which in most hosts ends the process.\n",
+      "remediation": "Return Task (or ValueTask) and await it. Keep async void only for event handlers, and catch exceptions inside them.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "VSTHRD100",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "AsyncFixer03",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0147",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method or delegate is declared async void.",
+      "tags": [
+        "async",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0116",
+      "language": "csharp",
+      "name": "Async work started and its outcome lost",
+      "rationale": "A task that nobody observes can fail silently, or finish after the scope that owned its resources has ended. Converting a task of a value into a plain task throws the value away, and a task nested inside a task does not wait for the inner work.\n",
+      "remediation": "Await the call, or return its task to the caller. Unwrap nested tasks with Task.Run or an explicit Unwrap. If the work really is fire and forget, start it somewhere that logs its failures.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "AsyncFixer04",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "AsyncFixer05",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "AsyncFixer06",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD101",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An asynchronous call is started in a way that drops its result, its exception or the task it created.",
+      "tags": [
+        "async",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0117",
+      "language": "csharp",
+      "name": "Blocking call inside asynchronous code",
+      "rationale": "Blocking a thread that the awaited work needs in order to finish can deadlock, and even when it does not it ties up a thread for the whole wait, which costs throughput under load.\n",
+      "remediation": "Await the task, and use the asynchronous overload of the API. If a synchronous entry point cannot change, isolate the blocking in one place at the edge of the program and leave the rest asynchronous.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "AsyncFixer02",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD002",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD103",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD105",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code that runs asynchronously waits synchronously for a task, or calls a blocking API where an asynchronous one exists.",
+      "tags": [
+        "async",
+        "performance",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0118",
+      "language": "csharp",
+      "name": "Async wrapper adds nothing or is named inconsistently",
+      "rationale": "A method that awaits a single call at its end can return that task directly, which avoids a state machine. A missing Async suffix makes it harder to tell at a glance which calls need awaiting.\n",
+      "remediation": "Return the task directly when nothing happens after the await, taking care inside using and try blocks, where the await is needed. Rename the method to end in Async unless it implements an interface or an event handler shape.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "AsyncFixer01",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD200",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An async method only awaits one expression, or an asynchronous method does not follow the Async naming convention.",
+      "tags": [
+        "async",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0119",
+      "language": "csharp",
+      "name": "Null returned where a task is expected",
+      "rationale": "Callers write await Method(), and awaiting null throws a NullReferenceException at the call site, far from the code that returned it.\n",
+      "remediation": "Return Task.CompletedTask, or Task.FromResult with the value. Never return null from a method whose type is a task.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0022",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1210",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD114",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method that returns a task can return null.",
+      "tags": [
+        "async",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0120",
+      "language": "csharp",
+      "name": "Main-thread affinity rules not followed",
+      "rationale": "These rules come from Visual Studio extension development. Outside that world they are advice about structuring code that must hop between a UI thread and the thread pool, and breaking them gives deadlocks or access from the wrong thread.\n",
+      "remediation": "Follow the host model: switch to the main thread before touching single-threaded types, and use its task factory instead of raw tasks. If the code is not an extension for such a host, switch these rules off for the repository.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "VSTHRD001",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD003",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD004",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD010",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD011",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD012",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD013",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD106",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD108",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD109",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "VSTHRD115",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code that targets a host with a main thread and a joinable task model does not follow that model.",
+      "tags": [
+        "async",
+        "threading"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0121",
+      "language": "csharp",
+      "name": "Disposable ownership handled wrongly",
+      "rationale": "Resource ownership has to be unambiguous. Disposing something that was handed in breaks the caller, returning something already disposed hands out a broken object, and a member holding a created disposable leaks it.\n",
+      "remediation": "Decide who creates the object and let that code dispose it. Pass injected objects around without disposing them, never return an instance that is already disposed, and wrap created disposables in using.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "IDISP005",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP007",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP008",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP011",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP012",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP015",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP016",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "IDISP017",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An object that implements IDisposable is disposed by someone who does not own it, kept by someone who should release it, or used after release.",
+      "tags": [
+        "resources",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0122",
+      "language": "csharp",
+      "name": "Regular expression can run unbounded",
+      "rationale": "Some patterns take exponentially long on crafted input. Without a timeout, one request can occupy a core for as long as the attacker likes.\n",
+      "remediation": "Pass a match timeout to the Regex constructor or static method, and prefer the non-backtracking option where its feature set is enough. Use named groups or the explicit capture option so unnamed groups do not capture needlessly.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0009",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0023",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A regular expression is built without a match timeout, or its groups are ambiguous.",
+      "tags": [
+        "security",
+        "denial-of-service"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0123",
+      "language": "csharp",
+      "name": "Unfinished code left in",
+      "rationale": "These are promises to come back, and they ship. A NotImplementedException turns an unfinished path into a crash in production.\n",
+      "remediation": "Do the work, or open a tracked issue and remove the marker. Throw NotSupportedException when the operation is genuinely unsupported.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0025",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0026",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A TODO comment or a NotImplementedException marks work that was never done.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0124",
+      "language": "csharp",
+      "name": "Redundant statement or identical branches",
+      "rationale": "Dead statements and duplicated branches usually mean an edit went wrong or a condition was never finished, and they hide the real logic.\n",
+      "remediation": "Delete the statement, or collapse identical branches into one. If the branches should differ, that is the actual bug to fix.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0037",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0140",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0202",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0030",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A statement does nothing, or both branches of a condition run the same code.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0125",
+      "language": "csharp",
+      "name": "Mutable static state exposed",
+      "rationale": "Mutable global state can be changed by any code at any time and from any thread, which makes behaviour depend on call order and breaks tests that run in parallel.\n",
+      "remediation": "Make the field private, readonly or constant. If shared state is needed, put it behind a type that controls changes and is safe to use from several threads.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0069",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A static field that is not constant is visible outside its class.",
+      "tags": [
+        "design",
+        "thread-safety"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0126",
+      "language": "csharp",
+      "name": "Type declaration breaks layout conventions",
+      "rationale": "Predictable layout makes types findable and avoids name clashes between a type and its namespace.\n",
+      "remediation": "Put the type in a namespace and in a file named after it, and rename it if it matches its namespace. Generated and single-file programs are the usual exceptions.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0047",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0048",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0049",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0046",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0017",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type is outside any namespace, in a file that does not match its name, or named like its namespace.",
+      "tags": [
+        "maintainability",
+        "naming"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 3,
+      "id": "DSO-CS-0127",
+      "language": "csharp",
+      "name": "Class could be static",
+      "rationale": "A static class says that it is never instantiated or inherited, which is true of it, and lets the compiler reject uses that do not make sense.\n",
+      "remediation": "Add the static modifier. Leave a class non-static if something derives from it or creates it through reflection.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "RCS1102",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A class has only static members, so it should be declared static.",
+      "tags": [
+        "design",
+        "performance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0128",
+      "language": "csharp",
+      "name": "Attribute declared without its metadata",
+      "rationale": "Without a usage declaration an attribute can be applied anywhere, and an obsolete marker with no message gives callers nothing to act on.\n",
+      "remediation": "Add AttributeUsage to attribute classes and give every Obsolete attribute a message that names the replacement.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0010",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1203",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0070",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0008",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An attribute class does not say where it may be used, an obsolete marker does not explain itself, or a struct has no layout declaration.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0129",
+      "language": "csharp",
+      "name": "Event raised against convention",
+      "rationale": "Handlers rely on the sender being the object that raised the event, and on EventArgs not being null. An anonymous delegate never equals the one subscribed, so the unsubscribe silently does nothing.\n",
+      "remediation": "Pass this (or null for a static event) as the sender and EventArgs.Empty for no data, and keep the handler in a field or a named method so it can be removed.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0019",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0091",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0092",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0093",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0085",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An event passes the wrong sender or null event arguments, or unsubscribes with an anonymous delegate.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 3,
+      "id": "DSO-CS-0130",
+      "language": "csharp",
+      "name": "Name hides another symbol",
+      "rationale": "Readers cannot tell which one a name refers to, and a later edit may change the meaning without a compile error.\n",
+      "remediation": "Rename the local so it is distinct.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0084",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A local variable has the same name as a field, parameter or other symbol in scope.",
+      "tags": [
+        "readability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0131",
+      "language": "csharp",
+      "name": "Enum used in a way its design does not allow",
+      "rationale": "Flags semantics promise values that combine; a zero flag can never be detected by testing a bit, and a literal zero hides which member is meant.\n",
+      "remediation": "Use the named member instead of a literal, mark an enum as flags only when values are bit masks, and test a zero flag by equality rather than by bit test.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0062",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0099",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0201",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An enum is marked as flags when it is not, a bare zero stands in for a value, or a zero-valued flag is tested.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0132",
+      "language": "csharp",
+      "name": "Default object text used",
+      "rationale": "The caller almost certainly wanted the contents, and the output looks right in a quick test while being useless in logs.\n",
+      "remediation": "Override ToString on the type, or format the members you need explicitly.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0150",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "ToString is called on a type that does not override it, so the result is only the type name.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0133",
+      "language": "csharp",
+      "name": "Dangerous threading API used",
+      "rationale": "These calls stop a thread at an arbitrary point, which can leave locks held and state half written.\n",
+      "remediation": "Use cooperative cancellation through a CancellationToken, and let the thread finish its own work.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0035",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A call uses a threading API that is known to be unsafe, such as aborting or suspending a thread.",
+      "tags": [
+        "threading",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0134",
+      "language": "csharp",
+      "name": "Blazor component declared incorrectly",
+      "rationale": "The framework finds these members by convention and attributes, so a mismatch leads to a runtime error or a silently ignored parameter.\n",
+      "remediation": "Mark parameters with the Parameter attribute, make invokable methods public, and keep JavaScript calls out of the initialisation methods.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0115",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0116",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0117",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0118",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0119",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A component parameter, JavaScript callback or lifecycle method does not follow the component model.",
+      "tags": [
+        "blazor"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0135",
+      "language": "csharp",
+      "name": "Override disagrees with its base signature",
+      "rationale": "Callers compile against the base signature, so an override that differs behaves differently depending on the static type used, which is hard to notice.\n",
+      "remediation": "Keep default values and the params modifier identical to the base, and make attributes agree with the members they describe.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0061",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0081",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1193",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0087",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0088",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0068",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An override changes a default value or drops params, or an attribute is not consistent with the member it decorates.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0136",
+      "language": "csharp",
+      "name": "Implicit conversion loses information",
+      "rationale": "Converting a DateTimeOffset to a DateTime discards the offset, and a floating-point literal assigned to a decimal is rounded first, so the stored value is not what was written.\n",
+      "remediation": "Convert explicitly and say what is intended, and use a decimal literal when a decimal is wanted.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "MA0132",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "MA0244",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A conversion silently drops precision or the time zone offset.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 3,
+      "id": "DSO-CS-0137",
+      "language": "csharp",
+      "name": "Idiom could be simpler or cheaper",
+      "rationale": "The simpler form is shorter and cannot produce the null reference the longer one invites.\n",
+      "remediation": "Use the suggested form. Skip it when the longer one is needed for the type of conversion involved.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.4.0",
+      "sources": [
+        {
+          "ruleId": "RCS1172",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "RCS1242",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A construct has a simpler or cheaper equivalent, such as the is operator in place of as plus a null test.",
+      "tags": [
+        "readability"
       ],
       "type": "code-smell"
     },

@@ -1,0 +1,19 @@
+id: DSO-CS-0137
+name: Idiom could be simpler or cheaper
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 3
+status: active
+tags: [readability]
+summary: A construct has a simpler or cheaper equivalent, such as the is operator in place of as plus a null test.
+rationale: |
+  The simpler form is shorter and cannot produce the null reference the longer one invites.
+remediation: |
+  Use the suggested form. Skip it when the longer one is needed for the type of conversion involved.
+sources:
+  - tool: roslyn
+    ruleId: RCS1172
+  - tool: roslyn
+    ruleId: RCS1242
+since: 0.4.0

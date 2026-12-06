@@ -1,0 +1,17 @@
+id: DSO-CS-0132
+name: Default object text used
+language: csharp
+type: bug
+severity: low
+effortMinutes: 5
+status: active
+tags: [correctness]
+summary: ToString is called on a type that does not override it, so the result is only the type name.
+rationale: |
+  The caller almost certainly wanted the contents, and the output looks right in a quick test while being useless in logs.
+remediation: |
+  Override ToString on the type, or format the members you need explicitly.
+sources:
+  - tool: roslyn
+    ruleId: MA0150
+since: 0.4.0

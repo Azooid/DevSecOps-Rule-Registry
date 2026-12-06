@@ -1,0 +1,21 @@
+id: DSO-CS-0131
+name: Enum used in a way its design does not allow
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [design]
+summary: An enum is marked as flags when it is not, a bare zero stands in for a value, or a zero-valued flag is tested.
+rationale: |
+  Flags semantics promise values that combine; a zero flag can never be detected by testing a bit, and a literal zero hides which member is meant.
+remediation: |
+  Use the named member instead of a literal, mark an enum as flags only when values are bit masks, and test a zero flag by equality rather than by bit test.
+sources:
+  - tool: roslyn
+    ruleId: MA0062
+  - tool: roslyn
+    ruleId: MA0099
+  - tool: roslyn
+    ruleId: MA0201
+since: 0.4.0

@@ -1,0 +1,31 @@
+id: DSO-CS-0121
+name: Disposable ownership handled wrongly
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [resources, reliability]
+summary: An object that implements IDisposable is disposed by someone who does not own it, kept by someone who should release it, or used after release.
+rationale: |
+  Resource ownership has to be unambiguous. Disposing something that was handed in breaks the caller, returning something already disposed hands out a broken object, and a member holding a created disposable leaks it.
+remediation: |
+  Decide who creates the object and let that code dispose it. Pass injected objects around without disposing them, never return an instance that is already disposed, and wrap created disposables in using.
+sources:
+  - tool: roslyn
+    ruleId: IDISP005
+  - tool: roslyn
+    ruleId: IDISP007
+  - tool: roslyn
+    ruleId: IDISP008
+  - tool: roslyn
+    ruleId: IDISP011
+  - tool: roslyn
+    ruleId: IDISP012
+  - tool: roslyn
+    ruleId: IDISP015
+  - tool: roslyn
+    ruleId: IDISP016
+  - tool: roslyn
+    ruleId: IDISP017
+since: 0.4.0

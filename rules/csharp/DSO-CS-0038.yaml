@@ -16,4 +16,16 @@ sources:
 - {tool: roslyn, ruleId: CA1816}
 - {tool: roslyn, ruleId: CA2215}
 - {tool: roslyn, ruleId: CA2216}
+- {tool: roslyn, ruleId: IDISP006}
+- {tool: roslyn, ruleId: IDISP009}
+- {tool: roslyn, ruleId: IDISP010}
+- {tool: roslyn, ruleId: IDISP018}
+- {tool: roslyn, ruleId: IDISP019}
+- {tool: roslyn, ruleId: IDISP020}
+- {tool: roslyn, ruleId: IDISP021}
+- {tool: roslyn, ruleId: IDISP022}
+- {tool: roslyn, ruleId: IDISP023}
+- {tool: roslyn, ruleId: IDISP024}
+- {tool: roslyn, ruleId: IDISP025}
+- {tool: roslyn, ruleId: IDISP026}
 since: 0.3.0

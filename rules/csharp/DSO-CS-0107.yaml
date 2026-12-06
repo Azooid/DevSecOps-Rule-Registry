@@ -13,4 +13,12 @@ sources:
 - {tool: roslyn, ruleId: CS0659}
 - {tool: roslyn, ruleId: CS0660}
 - {tool: roslyn, ruleId: CS0661}
+- {tool: roslyn, ruleId: MA0065}
+- {tool: roslyn, ruleId: MA0066}
+- {tool: roslyn, ruleId: MA0077}
+- {tool: roslyn, ruleId: MA0094}
+- {tool: roslyn, ruleId: MA0095}
+- {tool: roslyn, ruleId: MA0096}
+- {tool: roslyn, ruleId: MA0097}
+- {tool: roslyn, ruleId: MA0169}
 since: 0.3.0

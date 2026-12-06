@@ -1,0 +1,19 @@
+id: DSO-CS-0136
+name: Implicit conversion loses information
+language: csharp
+type: bug
+severity: low
+effortMinutes: 5
+status: active
+tags: [correctness]
+summary: A conversion silently drops precision or the time zone offset.
+rationale: |
+  Converting a DateTimeOffset to a DateTime discards the offset, and a floating-point literal assigned to a decimal is rounded first, so the stored value is not what was written.
+remediation: |
+  Convert explicitly and say what is intended, and use a decimal literal when a decimal is wanted.
+sources:
+  - tool: roslyn
+    ruleId: MA0132
+  - tool: roslyn
+    ruleId: MA0244
+since: 0.4.0

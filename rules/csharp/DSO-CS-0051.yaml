@@ -18,4 +18,10 @@ sources:
 - {tool: roslyn, ruleId: CA2208}
 - {tool: roslyn, ruleId: CA2219}
 - {tool: roslyn, ruleId: CA2250}
+- {tool: roslyn, ruleId: RCS1044}
+- {tool: roslyn, ruleId: MA0027}
+- {tool: roslyn, ruleId: MA0054}
+- {tool: roslyn, ruleId: MA0072}
+- {tool: roslyn, ruleId: MA0086}
+- {tool: roslyn, ruleId: MA0015}
 since: 0.3.0

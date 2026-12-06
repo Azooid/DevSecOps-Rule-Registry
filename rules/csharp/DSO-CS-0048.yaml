@@ -13,4 +13,7 @@ remediation: Initialise the field lazily on each thread and apply the attribute 
 sources:
 - {tool: roslyn, ruleId: CA2019}
 - {tool: roslyn, ruleId: CA2259}
+- {tool: roslyn, ruleId: MA0033}
+- {tool: roslyn, ruleId: VSTHRD116}
+- {tool: roslyn, ruleId: VSTHRD117}
 since: 0.3.0
