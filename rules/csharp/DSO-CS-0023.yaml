@@ -1,0 +1,18 @@
+id: DSO-CS-0023
+name: Cipher used in a risky way
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 30
+status: active
+tags: [security, cryptography]
+summary: A block cipher is used in a mode or with an initialisation vector that needs expert review.
+rationale: Modes such as ECB reveal patterns in the data, and a fixed or reused initialisation vector breaks the confidentiality
+  guarantee of modes that rely on it being unique.
+remediation: Use an authenticated mode such as AES-GCM, let the framework generate a fresh random IV for each message, and
+  store the IV with the ciphertext.
+sources:
+- {tool: roslyn, ruleId: CA5358}
+- {tool: roslyn, ruleId: CA5401}
+- {tool: roslyn, ruleId: CA5402}
+since: 0.3.0

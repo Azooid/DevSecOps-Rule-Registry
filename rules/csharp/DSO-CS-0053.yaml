@@ -1,0 +1,16 @@
+id: DSO-CS-0053
+name: Value assigned to itself
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 5
+status: active
+tags: [reliability]
+summary: A property or variable is assigned to itself, or an indexed element is initialised twice in the same initialiser.
+rationale: The statement has no effect or silently overwrites an earlier value, which is usually a typing mistake.
+remediation: Assign the intended source value, or delete the redundant statement.
+sources:
+- {tool: roslyn, ruleId: CA2244}
+- {tool: roslyn, ruleId: CA2245}
+- {tool: roslyn, ruleId: CA2246}
+since: 0.3.0

@@ -1,0 +1,19 @@
+id: DSO-CS-0055
+name: Value compared in a way that does not work
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability]
+summary: A value is compared with == to NaN, Span with null, Enum.HasFlag with the wrong enum, or ReferenceEquals is used
+  on a value type.
+rationale: NaN is never equal to itself, a Span is never null, and ReferenceEquals on a value type boxes it into two different
+  objects, so these comparisons give fixed, wrong answers.
+remediation: Use double.IsNaN, Span.IsEmpty, matching enum types, and Equals for value types.
+sources:
+- {tool: roslyn, ruleId: CA2242}
+- {tool: roslyn, ruleId: CA2265}
+- {tool: roslyn, ruleId: CA2248}
+- {tool: roslyn, ruleId: CA2013}
+since: 0.3.0

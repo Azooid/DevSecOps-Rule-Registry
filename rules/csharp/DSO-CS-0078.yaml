@@ -1,0 +1,14 @@
+id: DSO-CS-0078
+name: Code metrics configuration invalid
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 10
+status: active
+tags: [maintainability, configuration]
+summary: The file that sets the code-metrics thresholds contains an entry the analyzer cannot read.
+rationale: The thresholds are ignored, so the complexity rules do not enforce what the team intended.
+remediation: Correct the entry in the metrics configuration file.
+sources:
+- {tool: roslyn, ruleId: CA1509}
+since: 0.3.0

@@ -1,0 +1,16 @@
+id: DSO-CS-0093
+name: API used where the platform may not support it
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [interop, portability]
+summary: A call is made to an API that is only available on some operating systems or versions, without a guard.
+rationale: On an unsupported platform it throws at run time, often only in production on another operating system.
+remediation: Guard the call with OperatingSystem.IsXxx checks, or mark the calling code with the matching platform attribute.
+sources:
+- {tool: roslyn, ruleId: CA1416}
+- {tool: roslyn, ruleId: CA1418}
+- {tool: roslyn, ruleId: CA1422}
+since: 0.3.0

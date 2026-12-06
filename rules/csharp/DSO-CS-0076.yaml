@@ -1,0 +1,14 @@
+id: DSO-CS-0076
+name: Conditional code that can never change outcome
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [maintainability, dead-code]
+summary: A condition is always true or false, or tests a value that was just checked.
+rationale: Dead branches suggest a mistake in the logic and add noise for readers.
+remediation: Remove the redundant check, or fix the condition if it was meant to test something else.
+sources:
+- {tool: roslyn, ruleId: CA1508}
+since: 0.3.0

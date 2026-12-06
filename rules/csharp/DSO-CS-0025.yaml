@@ -1,0 +1,17 @@
+id: DSO-CS-0025
+name: Certificate revocation checking disabled
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 15
+status: active
+tags: [security, tls]
+summary: An HTTP client is configured not to check whether a server certificate has been revoked.
+rationale: A stolen certificate remains trusted for as long as the check is off, so a revoked server can keep impersonating
+  the real one.
+remediation: Leave revocation checking on (the default). If an environment truly cannot reach the revocation lists, handle
+  that case explicitly instead of disabling the check everywhere.
+sources:
+- {tool: roslyn, ruleId: CA5399}
+- {tool: roslyn, ruleId: CA5400}
+since: 0.3.0

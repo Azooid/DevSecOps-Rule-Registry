@@ -1,0 +1,15 @@
+id: DSO-CS-0072
+name: Public method does not validate its arguments
+language: csharp
+type: bug
+severity: low
+effortMinutes: 10
+status: active
+tags: [design, reliability]
+summary: A public method uses a reference-type argument without checking it for null.
+rationale: A null from a caller shows up later as a NullReferenceException deep inside, far from the real mistake.
+remediation: Check arguments at the start with ArgumentNullException.ThrowIfNull, or rely on non-nullable annotations if
+  the project enforces them.
+sources:
+- {tool: roslyn, ruleId: CA1062}
+since: 0.3.0

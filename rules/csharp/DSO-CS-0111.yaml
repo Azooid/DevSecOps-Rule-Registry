@@ -1,0 +1,18 @@
+id: DSO-CS-0111
+name: Statement has no effect or looks like a typo
+language: csharp
+type: bug
+severity: low
+effortMinutes: 5
+status: active
+tags: [reliability]
+summary: An empty statement follows a condition, a variable is assigned to itself, an assignment sits where a comparison
+  was intended, or a bitwise operation sign-extends a value.
+rationale: The code does something other than what it reads as.
+remediation: Remove the stray semicolon, fix the assignment or comparison, and cast operands before combining them bitwise.
+sources:
+- {tool: roslyn, ruleId: CS0642}
+- {tool: roslyn, ruleId: CS0665}
+- {tool: roslyn, ruleId: CS1717}
+- {tool: roslyn, ruleId: CS0675}
+since: 0.3.0

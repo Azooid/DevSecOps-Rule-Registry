@@ -1,0 +1,15 @@
+id: DSO-CS-0066
+name: Catch block swallows every exception
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [reliability, exceptions]
+summary: A handler catches the general Exception type.
+rationale: It also catches failures the code cannot handle, such as out-of-memory or logic errors, and hides them.
+remediation: Catch the specific exceptions you can recover from. A general catch is acceptable only at an outer boundary
+  that logs and rethrows or ends the operation.
+sources:
+- {tool: roslyn, ruleId: CA1031}
+since: 0.3.0

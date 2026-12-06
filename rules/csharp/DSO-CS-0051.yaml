@@ -1,0 +1,21 @@
+id: DSO-CS-0051
+name: Exception thrown or rethrown incorrectly
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, exceptions]
+summary: An exception is rethrown by naming it, an exception of a reserved type is raised, an argument exception names the
+  wrong parameter, or an exception is raised from a finally block.
+rationale: Rethrowing by name resets the stack trace, reserved types cannot be handled meaningfully, wrong parameter names
+  mislead the caller, and an exception in finally replaces the original one.
+remediation: Use a bare throw to rethrow, raise a specific exception type, give the real parameter name, and keep finally
+  blocks free of throws.
+sources:
+- {tool: roslyn, ruleId: CA2200}
+- {tool: roslyn, ruleId: CA2201}
+- {tool: roslyn, ruleId: CA2208}
+- {tool: roslyn, ruleId: CA2219}
+- {tool: roslyn, ruleId: CA2250}
+since: 0.3.0

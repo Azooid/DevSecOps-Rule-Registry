@@ -1,0 +1,17 @@
+id: DSO-CS-0061
+name: Address passed or exposed as a string
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [design, api]
+summary: A parameter, return value or property carries a URI as a string.
+rationale: A string accepts malformed addresses and every caller must parse and validate it again.
+remediation: Use System.Uri so invalid addresses are rejected at the boundary.
+sources:
+- {tool: roslyn, ruleId: CA2234}
+- {tool: roslyn, ruleId: CA1054}
+- {tool: roslyn, ruleId: CA1055}
+- {tool: roslyn, ruleId: CA1056}
+since: 0.3.0

@@ -1,0 +1,16 @@
+id: DSO-CS-0084
+name: Environment value read through a slower route
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [performance]
+summary: Process or thread information is obtained through an object that is created on each call.
+rationale: Newer static properties return the value directly without allocating a helper object.
+remediation: Use Environment.ProcessId, Environment.ProcessPath or Environment.CurrentManagedThreadId.
+sources:
+- {tool: roslyn, ruleId: CA1837}
+- {tool: roslyn, ruleId: CA1839}
+- {tool: roslyn, ruleId: CA1840}
+since: 0.3.0

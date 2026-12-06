@@ -1,0 +1,14 @@
+id: DSO-CS-0042
+name: Cancellation token not passed on
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [reliability, async]
+summary: A method receives a cancellation token but calls another that accepts one without passing it along.
+rationale: The cancellation request stops at that call, so work carries on after the caller has given up.
+remediation: Pass the token to every call that accepts it.
+sources:
+- {tool: roslyn, ruleId: CA2016}
+since: 0.3.0

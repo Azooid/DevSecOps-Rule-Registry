@@ -1,0 +1,23 @@
+id: DSO-CS-0094
+name: Native call declared unsafely or inefficiently
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 20
+status: active
+tags: [interop]
+summary: A native import is public, marshals strings or handles in a risky way, or uses a type that does not marshal well.
+rationale: Public imports let any caller reach native code, and unspecified string marshalling can corrupt text or leak
+  memory.
+remediation: Keep imports internal in a native-methods class, state the string encoding, use SafeHandle and avoid StringBuilder
+  parameters.
+sources:
+- {tool: roslyn, ruleId: CA1401}
+- {tool: roslyn, ruleId: CA1060}
+- {tool: roslyn, ruleId: CA1417}
+- {tool: roslyn, ruleId: CA1419}
+- {tool: roslyn, ruleId: CA1420}
+- {tool: roslyn, ruleId: CA1421}
+- {tool: roslyn, ruleId: CA1838}
+- {tool: roslyn, ruleId: CA2101}
+since: 0.3.0

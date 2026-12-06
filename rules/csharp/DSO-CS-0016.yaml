@@ -1,0 +1,25 @@
+id: DSO-CS-0016
+name: XML processed in a way that allows external entities
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, xml, xxe]
+summary: XML, schemas or stylesheets are loaded with settings that let the document pull in files or network resources.
+rationale: A crafted document can make the parser read local files, call internal services or exhaust memory. This class
+  of attack works even when the XML looks harmless.
+remediation: Prohibit DTD processing and external resolvers, pass the parser an XmlReader created with safe settings, and
+  avoid the legacy transform and validating-reader types.
+sources:
+- {tool: roslyn, ruleId: CA3061}
+- {tool: roslyn, ruleId: CA3075}
+- {tool: roslyn, ruleId: CA3076}
+- {tool: roslyn, ruleId: CA3077}
+- {tool: roslyn, ruleId: CA5366}
+- {tool: roslyn, ruleId: CA5369}
+- {tool: roslyn, ruleId: CA5370}
+- {tool: roslyn, ruleId: CA5371}
+- {tool: roslyn, ruleId: CA5372}
+- {tool: roslyn, ruleId: CA5374}
+since: 0.3.0

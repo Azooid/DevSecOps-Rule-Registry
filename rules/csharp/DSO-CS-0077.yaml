@@ -1,0 +1,20 @@
+id: DSO-CS-0077
+name: Throw helper available
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [maintainability]
+summary: An argument or disposed-state check is written out by hand where a helper method exists.
+rationale: The helper is shorter, consistent and produces the standard exception message.
+remediation: Use ArgumentNullException.ThrowIfNull, ArgumentException.ThrowIfNullOrEmpty, ArgumentOutOfRangeException and
+  ObjectDisposedException throw helpers.
+sources:
+- {tool: roslyn, ruleId: CA1510}
+- {tool: roslyn, ruleId: CA1511}
+- {tool: roslyn, ruleId: CA1512}
+- {tool: roslyn, ruleId: CA1513}
+- {tool: roslyn, ruleId: CA1871}
+- {tool: roslyn, ruleId: CA2264}
+since: 0.3.0

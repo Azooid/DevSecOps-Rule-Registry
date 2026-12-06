@@ -1,0 +1,14 @@
+id: DSO-CS-0060
+name: Mutable public static field
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [design, concurrency]
+summary: A static field is visible outside its class and not constant or read-only.
+rationale: Any code can change it at any time from any thread, which makes behaviour depend on call order.
+remediation: Make it a constant or read-only, or hide it behind a property that controls access.
+sources:
+- {tool: roslyn, ruleId: CA2211}
+since: 0.3.0

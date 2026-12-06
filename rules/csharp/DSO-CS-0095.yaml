@@ -1,0 +1,24 @@
+id: DSO-CS-0095
+name: Source-generated interop declaration problem
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 20
+status: active
+tags: [interop]
+summary: A native or COM declaration could use source generation, or uses it in a way the generator cannot support.
+rationale: Generated marshalling is faster and trim-safe, and unsupported shapes fail at compile time or at run time.
+remediation: Move to LibraryImport or GeneratedComInterface and fix any shape the generator reports as unsupported.
+sources:
+- {tool: roslyn, ruleId: SYSLIB1054}
+- {tool: roslyn, ruleId: SYSLIB1055}
+- {tool: roslyn, ruleId: SYSLIB1056}
+- {tool: roslyn, ruleId: SYSLIB1057}
+- {tool: roslyn, ruleId: SYSLIB1058}
+- {tool: roslyn, ruleId: SYSLIB1060}
+- {tool: roslyn, ruleId: SYSLIB1061}
+- {tool: roslyn, ruleId: SYSLIB1096}
+- {tool: roslyn, ruleId: SYSLIB1097}
+- {tool: roslyn, ruleId: SYSLIB1098}
+- {tool: roslyn, ruleId: SYSLIB1099}
+since: 0.3.0

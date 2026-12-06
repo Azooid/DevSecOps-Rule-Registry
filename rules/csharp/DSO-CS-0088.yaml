@@ -1,0 +1,15 @@
+id: DSO-CS-0088
+name: Waiting on a single task or in an async method
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [performance, async]
+summary: WhenAll or WaitAll is called with one task, or an async stream method lacks a memory-based override.
+rationale: The wrapper adds overhead and does nothing a direct await would not.
+remediation: Await the single task directly, and add the Memory-based override when subclassing Stream.
+sources:
+- {tool: roslyn, ruleId: CA1842}
+- {tool: roslyn, ruleId: CA1843}
+since: 0.3.0

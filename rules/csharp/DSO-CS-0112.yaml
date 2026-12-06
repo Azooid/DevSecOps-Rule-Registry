@@ -1,0 +1,15 @@
+id: DSO-CS-0112
+name: Unused local function or type parameter conflict
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [maintainability, dead-code]
+summary: A local function is declared and never called, or a type parameter shares a name with one in the enclosing type.
+rationale: Dead code and shadowed names make the code harder to read.
+remediation: Remove the unused function and rename the clashing type parameter.
+sources:
+- {tool: roslyn, ruleId: CS8321}
+- {tool: roslyn, ruleId: CS0693}
+since: 0.3.0

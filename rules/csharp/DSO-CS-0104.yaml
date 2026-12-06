@@ -1,0 +1,19 @@
+id: DSO-CS-0104
+name: Type check or comparison that is always true or false
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability]
+summary: A type test, a null comparison against a value type, or a comparison of a variable with itself always gives the
+  same result.
+rationale: The branch it controls either never runs or always runs, which hides the check the author wanted.
+remediation: Test the thing you meant to, or remove the redundant condition.
+sources:
+- {tool: roslyn, ruleId: CS0183}
+- {tool: roslyn, ruleId: CS0184}
+- {tool: roslyn, ruleId: CS0472}
+- {tool: roslyn, ruleId: CS1718}
+- {tool: roslyn, ruleId: CS8073}
+since: 0.3.0

@@ -1,0 +1,19 @@
+id: DSO-CS-0027
+name: Cross-site request forgery protection missing
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, web, csrf]
+summary: A web endpoint that changes state is not protected by an anti-forgery token, or lacks an HTTP verb restriction.
+rationale: Without a token, a malicious page can make a signed-in user's browser perform actions on the application without
+  the user knowing.
+remediation: Require anti-forgery validation on every state-changing action (a global filter is simplest) and restrict each
+  action to the verbs it needs.
+sources:
+- {tool: roslyn, ruleId: CA3147}
+- {tool: roslyn, ruleId: CA5368}
+- {tool: roslyn, ruleId: CA5391}
+- {tool: roslyn, ruleId: CA5395}
+since: 0.3.0

@@ -1,0 +1,15 @@
+id: DSO-CS-0058
+name: Serialisation attributes missing
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [design, serialization]
+summary: A type that is serialised lacks the attribute or field marking the framework needs.
+rationale: The type fails to serialise at run time, or non-serialisable members are pulled into the payload.
+remediation: Add the serialisable attribute and mark fields that cannot be serialised.
+sources:
+- {tool: roslyn, ruleId: CA2235}
+- {tool: roslyn, ruleId: CA2237}
+since: 0.3.0

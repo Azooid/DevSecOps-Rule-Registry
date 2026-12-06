@@ -1,0 +1,14 @@
+id: DSO-CS-0114
+name: Warning directive left in the code
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 2
+status: active
+tags: [maintainability]
+summary: 'A #warning directive is present.'
+rationale: It makes every build print a warning that was meant to be temporary.
+remediation: Resolve what it points at and remove it.
+sources:
+- {tool: roslyn, ruleId: CS1030}
+since: 0.3.0

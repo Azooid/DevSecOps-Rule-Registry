@@ -1,0 +1,15 @@
+id: DSO-CS-0056
+name: Operator overloads incomplete
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 20
+status: active
+tags: [design]
+summary: A type overloads an operator without the named alternative or the matching counterpart operators.
+rationale: Languages without operator support cannot use the type, and half a set of operators behaves inconsistently.
+remediation: Provide the named method (such as Add) and overload the symmetrical operators together.
+sources:
+- {tool: roslyn, ruleId: CA2225}
+- {tool: roslyn, ruleId: CA2226}
+since: 0.3.0

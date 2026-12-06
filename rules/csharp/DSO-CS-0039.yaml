@@ -1,0 +1,14 @@
+id: DSO-CS-0039
+name: Lock taken on a shared object
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [reliability, concurrency]
+summary: A lock is taken on a type, string, or other object that unrelated code can also lock on.
+rationale: Code elsewhere can take the same lock and cause a deadlock or unexplained stalls that are very hard to trace.
+remediation: Lock on a private object created for that purpose, for example a private readonly object field.
+sources:
+- {tool: roslyn, ruleId: CA2002}
+since: 0.3.0

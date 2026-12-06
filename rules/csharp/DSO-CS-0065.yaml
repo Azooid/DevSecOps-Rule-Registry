@@ -1,0 +1,23 @@
+id: DSO-CS-0065
+name: Enum declared in a misleading way
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [design, enums]
+summary: An enum is missing a zero value, a Flags attribute, uses a poor storage type, repeats a value, or has a reserved
+  or prefixed member.
+rationale: Default values, bit-flag combinations and serialisation depend on these details, and the mistakes show up in
+  callers.
+remediation: Give the enum a zero member, mark flag sets with [Flags], keep a plain integer base type, and avoid duplicate,
+  reserved or type-prefixed names.
+sources:
+- {tool: roslyn, ruleId: CA1008}
+- {tool: roslyn, ruleId: CA1027}
+- {tool: roslyn, ruleId: CA1028}
+- {tool: roslyn, ruleId: CA1069}
+- {tool: roslyn, ruleId: CA1700}
+- {tool: roslyn, ruleId: CA1712}
+- {tool: roslyn, ruleId: CA2217}
+since: 0.3.0

@@ -1,0 +1,19 @@
+id: DSO-CS-0089
+name: String compared by culture where ordinal was meant
+language: csharp
+type: bug
+severity: low
+effortMinutes: 10
+status: active
+tags: [globalization, strings]
+summary: A string comparison depends on the current culture, or the comparison type is not stated.
+rationale: The same code gives different answers on a machine with another culture, which breaks identifiers, keys and file
+  names.
+remediation: Pass StringComparison.Ordinal or OrdinalIgnoreCase for technical strings, and a culture comparison only for
+  text shown to people.
+sources:
+- {tool: roslyn, ruleId: CA1307}
+- {tool: roslyn, ruleId: CA1309}
+- {tool: roslyn, ruleId: CA1310}
+- {tool: roslyn, ruleId: CA1862}
+since: 0.3.0

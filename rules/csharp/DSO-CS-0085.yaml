@@ -1,0 +1,19 @@
+id: DSO-CS-0085
+name: Unnecessary lookup before a dictionary or set change
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [performance]
+summary: Code checks for a key or member first and then looks it up again, or removes or adds after a redundant test.
+rationale: Each extra lookup repeats the hashing and search.
+remediation: Use TryGetValue, TryAdd, or call Remove and Add directly, and Dictionary methods rather than the Keys or Values
+  collections.
+sources:
+- {tool: roslyn, ruleId: CA1841}
+- {tool: roslyn, ruleId: CA1853}
+- {tool: roslyn, ruleId: CA1854}
+- {tool: roslyn, ruleId: CA1864}
+- {tool: roslyn, ruleId: CA1868}
+since: 0.3.0

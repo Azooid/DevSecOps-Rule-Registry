@@ -1,0 +1,16 @@
+id: DSO-CS-0033
+name: Native library search path not restricted
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 20
+status: active
+tags: [security, interop]
+summary: A native import does not restrict where the library is searched for, or allows unsafe locations.
+rationale: If the search includes writable folders, an attacker can plant a library of the same name and have it loaded
+  into the process.
+remediation: Apply DefaultDllImportSearchPaths with a safe value such as the assembly directory or System32 only.
+sources:
+- {tool: roslyn, ruleId: CA5392}
+- {tool: roslyn, ruleId: CA5393}
+since: 0.3.0

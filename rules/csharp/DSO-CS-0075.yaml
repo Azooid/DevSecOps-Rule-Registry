@@ -1,0 +1,14 @@
+id: DSO-CS-0075
+name: Name written as a string literal
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [maintainability]
+summary: A parameter, property or member name is written as a text literal.
+rationale: The literal is not updated when the member is renamed, so the text silently goes out of date.
+remediation: Use nameof so the compiler keeps it in step.
+sources:
+- {tool: roslyn, ruleId: CA1507}
+since: 0.3.0

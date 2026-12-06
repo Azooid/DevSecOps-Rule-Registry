@@ -1,0 +1,17 @@
+id: DSO-CS-0064
+name: A simpler or safer framework call exists
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [maintainability]
+summary: A call can be replaced by a clearer standard method that expresses the intent directly.
+rationale: The longer form is easier to get wrong and hides the intent, for example IndexOf to test containment or Compare
+  to test equality.
+remediation: 'Use the direct method: Contains, string.Equals, the generic overload when the type is known.'
+sources:
+- {tool: roslyn, ruleId: CA2249}
+- {tool: roslyn, ruleId: CA2251}
+- {tool: roslyn, ruleId: CA2263}
+since: 0.3.0

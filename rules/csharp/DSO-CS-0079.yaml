@@ -1,0 +1,21 @@
+id: DSO-CS-0079
+name: Collection size or emptiness checked the slow way
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [performance]
+summary: An LINQ call, string comparison or count is used to test for empty or to read the size where a direct property
+  exists.
+rationale: Counting every element, or building an enumerator, costs time that a Count, Length or IsEmpty property avoids.
+remediation: Use the Length, Count or IsEmpty property, or test a string's length instead of comparing to empty.
+sources:
+- {tool: roslyn, ruleId: CA1820}
+- {tool: roslyn, ruleId: CA1826}
+- {tool: roslyn, ruleId: CA1827}
+- {tool: roslyn, ruleId: CA1828}
+- {tool: roslyn, ruleId: CA1829}
+- {tool: roslyn, ruleId: CA1836}
+- {tool: roslyn, ruleId: CA1860}
+since: 0.3.0

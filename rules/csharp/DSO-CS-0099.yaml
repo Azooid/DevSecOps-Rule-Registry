@@ -1,0 +1,16 @@
+id: DSO-CS-0099
+name: Member hides an inherited member
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [maintainability, inheritance]
+summary: A member has the same name as an inherited one without saying whether it hides or overrides it.
+rationale: Calls through the base type reach the old member and through the derived type the new one, which surprises both
+  readers and callers.
+remediation: Add override if replacing it was intended, new if hiding it was, or choose another name.
+sources:
+- {tool: roslyn, ruleId: CS0108}
+- {tool: roslyn, ruleId: CS0114}
+since: 0.3.0

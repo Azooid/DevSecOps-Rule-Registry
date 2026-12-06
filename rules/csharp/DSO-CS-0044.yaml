@@ -1,0 +1,15 @@
+id: DSO-CS-0044
+name: stackalloc inside a loop
+language: csharp
+type: bug
+severity: high
+effortMinutes: 15
+status: active
+tags: [reliability, memory]
+summary: stackalloc is used in a loop body.
+rationale: Stack memory is only released when the method returns, so every iteration adds to it and a long loop overflows
+  the stack.
+remediation: Allocate once before the loop, or use an array or pooled buffer.
+sources:
+- {tool: roslyn, ruleId: CA2014}
+since: 0.3.0

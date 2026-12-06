@@ -1,0 +1,17 @@
+id: DSO-CS-0026
+name: Certificate added to the trusted root store
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, tls]
+summary: Code installs a certificate into the machine's or user's trusted root store.
+rationale: Whoever controls that certificate can then impersonate any site to the machine, so adding one from code widens
+  the attack surface of the whole system.
+remediation: Do not modify the trust store from application code. Ship private authorities through the deployment or configuration
+  management tooling.
+sources:
+- {tool: roslyn, ruleId: CA5380}
+- {tool: roslyn, ruleId: CA5381}
+since: 0.3.0

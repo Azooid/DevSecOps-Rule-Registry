@@ -1,0 +1,14 @@
+id: DSO-CS-0046
+name: Sequence cast to an incompatible type
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, linq]
+summary: Cast or OfType is applied to a sequence whose elements can never be of that type.
+rationale: Cast throws at run time and OfType silently returns nothing, so the code does not do what it says.
+remediation: Use the element type that is really in the sequence, or convert the elements explicitly.
+sources:
+- {tool: roslyn, ruleId: CA2021}
+since: 0.3.0

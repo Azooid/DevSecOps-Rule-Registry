@@ -1,0 +1,14 @@
+id: DSO-CS-0073
+name: Public types should be internal
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 10
+status: active
+tags: [design, api]
+summary: A type is public in an assembly where it does not need to be shared.
+rationale: Every public type is a promise to callers that must be kept compatible.
+remediation: Make it internal unless it is part of the intended API.
+sources:
+- {tool: roslyn, ruleId: CA1515}
+since: 0.3.0

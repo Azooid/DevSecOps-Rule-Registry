@@ -1,0 +1,22 @@
+id: DSO-CS-0024
+name: Deprecated or hard-coded TLS protocol versions
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 20
+status: active
+tags: [security, tls]
+summary: The code selects an old SSL/TLS version, pins a specific version, or turns off the operating system's strong-crypto
+  settings.
+rationale: Old protocol versions have known attacks, and pinning one prevents the application from using newer versions
+  as the platform adopts them.
+remediation: Do not set protocol versions in code; let the operating system choose the best one it supports, and remove
+  any switch that weakens the system defaults.
+sources:
+- {tool: roslyn, ruleId: CA5361}
+- {tool: roslyn, ruleId: CA5364}
+- {tool: roslyn, ruleId: CA5378}
+- {tool: roslyn, ruleId: CA5386}
+- {tool: roslyn, ruleId: CA5397}
+- {tool: roslyn, ruleId: CA5398}
+since: 0.3.0

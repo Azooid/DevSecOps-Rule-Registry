@@ -1,0 +1,16 @@
+id: DSO-CS-0015
+name: Error details exposed to the caller
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 20
+status: active
+tags: [security, information-disclosure]
+summary: Exception details such as stack traces flow into a response that the caller can read.
+rationale: Internal paths, library versions and query text help an attacker plan the next step, and they are rarely useful
+  to a legitimate user.
+remediation: Log the full exception on the server and return a short, generic message with a correlation id the user can
+  quote.
+sources:
+- {tool: roslyn, ruleId: CA3004}
+since: 0.3.0

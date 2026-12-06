@@ -1,0 +1,16 @@
+id: DSO-CS-0048
+name: Thread-static field misused
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, concurrency]
+summary: A ThreadStatic field is initialised inline or applied to an instance field.
+rationale: The inline initialiser runs only for the first thread and every other thread sees the default value; on instance
+  fields the attribute does nothing.
+remediation: Initialise the field lazily on each thread and apply the attribute to static fields only.
+sources:
+- {tool: roslyn, ruleId: CA2019}
+- {tool: roslyn, ruleId: CA2259}
+since: 0.3.0

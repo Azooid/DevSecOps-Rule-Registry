@@ -1,0 +1,16 @@
+id: DSO-CS-0030
+name: Token validation weakened
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 20
+status: active
+tags: [security, authentication]
+summary: Token validation checks are switched off, or a validation delegate always reports success.
+rationale: If the signature, issuer, audience or lifetime is not verified, anyone can present a forged or expired token
+  and be accepted.
+remediation: Keep every validation check on, and make any custom delegate perform a real check.
+sources:
+- {tool: roslyn, ruleId: CA5404}
+- {tool: roslyn, ruleId: CA5405}
+since: 0.3.0

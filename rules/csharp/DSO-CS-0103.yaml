@@ -1,0 +1,15 @@
+id: DSO-CS-0103
+name: Duplicate using directive
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 2
+status: active
+tags: [maintainability]
+summary: The same namespace is imported twice.
+rationale: The second import does nothing the first does not, and it is usually left behind by a merge or a refactoring,
+  which makes the list of dependencies harder to read.
+remediation: Delete the duplicate.
+sources:
+- {tool: roslyn, ruleId: CS0105}
+since: 0.3.0

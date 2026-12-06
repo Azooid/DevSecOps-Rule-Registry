@@ -1,0 +1,24 @@
+id: DSO-CS-0018
+name: DataSet or DataTable read from untrusted data
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 45
+status: active
+tags: [security, deserialization, xml]
+summary: A DataSet or DataTable is filled from XML or exposed to deserialisation where the data may come from outside.
+rationale: These types can instantiate arbitrary types named in the XML, so reading untrusted input into them can lead to
+  remote code execution.
+remediation: Read untrusted data into plain, purpose-built classes. If a DataSet is unavoidable, restrict the allowed types
+  and never accept it from untrusted sources.
+sources:
+- {tool: roslyn, ruleId: CA2350}
+- {tool: roslyn, ruleId: CA2351}
+- {tool: roslyn, ruleId: CA2352}
+- {tool: roslyn, ruleId: CA2353}
+- {tool: roslyn, ruleId: CA2354}
+- {tool: roslyn, ruleId: CA2355}
+- {tool: roslyn, ruleId: CA2356}
+- {tool: roslyn, ruleId: CA2361}
+- {tool: roslyn, ruleId: CA2362}
+since: 0.3.0

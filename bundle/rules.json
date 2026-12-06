@@ -3,9 +3,230 @@
     "gitleaks:*": "DSO-SEC-0001",
     "nuget-audit:*": "DSO-DEP-0001",
     "roslyn:CA1000": "DSO-CS-0002",
+    "roslyn:CA1001": "DSO-CS-0037",
+    "roslyn:CA1002": "DSO-CS-0069",
+    "roslyn:CA1003": "DSO-CS-0069",
+    "roslyn:CA1005": "DSO-CS-0069",
+    "roslyn:CA1008": "DSO-CS-0065",
+    "roslyn:CA1010": "DSO-CS-0069",
+    "roslyn:CA1012": "DSO-CS-0070",
+    "roslyn:CA1014": "DSO-CS-0071",
+    "roslyn:CA1016": "DSO-CS-0071",
+    "roslyn:CA1017": "DSO-CS-0071",
+    "roslyn:CA1018": "DSO-CS-0071",
+    "roslyn:CA1019": "DSO-CS-0071",
+    "roslyn:CA1021": "DSO-CS-0069",
+    "roslyn:CA1024": "DSO-CS-0070",
+    "roslyn:CA1027": "DSO-CS-0065",
+    "roslyn:CA1028": "DSO-CS-0065",
+    "roslyn:CA1030": "DSO-CS-0070",
+    "roslyn:CA1031": "DSO-CS-0066",
+    "roslyn:CA1032": "DSO-CS-0067",
+    "roslyn:CA1033": "DSO-CS-0068",
+    "roslyn:CA1034": "DSO-CS-0068",
+    "roslyn:CA1036": "DSO-CS-0057",
+    "roslyn:CA1040": "DSO-CS-0070",
+    "roslyn:CA1041": "DSO-CS-0071",
+    "roslyn:CA1043": "DSO-CS-0069",
+    "roslyn:CA1044": "DSO-CS-0069",
+    "roslyn:CA1045": "DSO-CS-0069",
+    "roslyn:CA1046": "DSO-CS-0057",
+    "roslyn:CA1050": "DSO-CS-0070",
     "roslyn:CA1051": "DSO-CS-0003",
+    "roslyn:CA1052": "DSO-CS-0070",
+    "roslyn:CA1054": "DSO-CS-0061",
+    "roslyn:CA1055": "DSO-CS-0061",
+    "roslyn:CA1056": "DSO-CS-0061",
+    "roslyn:CA1058": "DSO-CS-0068",
+    "roslyn:CA1060": "DSO-CS-0094",
+    "roslyn:CA1061": "DSO-CS-0068",
+    "roslyn:CA1062": "DSO-CS-0072",
+    "roslyn:CA1063": "DSO-CS-0038",
+    "roslyn:CA1064": "DSO-CS-0067",
+    "roslyn:CA1065": "DSO-CS-0067",
+    "roslyn:CA1066": "DSO-CS-0057",
+    "roslyn:CA1067": "DSO-CS-0057",
+    "roslyn:CA1068": "DSO-CS-0069",
+    "roslyn:CA1069": "DSO-CS-0065",
+    "roslyn:CA1070": "DSO-CS-0068",
+    "roslyn:CA1200": "DSO-CS-0096",
+    "roslyn:CA1303": "DSO-CS-0091",
+    "roslyn:CA1304": "DSO-CS-0090",
+    "roslyn:CA1305": "DSO-CS-0090",
+    "roslyn:CA1307": "DSO-CS-0089",
+    "roslyn:CA1308": "DSO-CS-0090",
+    "roslyn:CA1309": "DSO-CS-0089",
+    "roslyn:CA1310": "DSO-CS-0089",
+    "roslyn:CA1311": "DSO-CS-0090",
+    "roslyn:CA1401": "DSO-CS-0094",
+    "roslyn:CA1416": "DSO-CS-0093",
+    "roslyn:CA1417": "DSO-CS-0094",
+    "roslyn:CA1418": "DSO-CS-0093",
+    "roslyn:CA1419": "DSO-CS-0094",
+    "roslyn:CA1420": "DSO-CS-0094",
+    "roslyn:CA1421": "DSO-CS-0094",
+    "roslyn:CA1422": "DSO-CS-0093",
+    "roslyn:CA1501": "DSO-CS-0074",
+    "roslyn:CA1502": "DSO-CS-0074",
+    "roslyn:CA1505": "DSO-CS-0074",
+    "roslyn:CA1506": "DSO-CS-0074",
+    "roslyn:CA1507": "DSO-CS-0075",
+    "roslyn:CA1508": "DSO-CS-0076",
+    "roslyn:CA1509": "DSO-CS-0078",
+    "roslyn:CA1510": "DSO-CS-0077",
+    "roslyn:CA1511": "DSO-CS-0077",
+    "roslyn:CA1512": "DSO-CS-0077",
+    "roslyn:CA1513": "DSO-CS-0077",
+    "roslyn:CA1514": "DSO-CS-0081",
+    "roslyn:CA1515": "DSO-CS-0073",
+    "roslyn:CA1516": "DSO-CS-0081",
+    "roslyn:CA1700": "DSO-CS-0065",
+    "roslyn:CA1707": "DSO-CS-0092",
+    "roslyn:CA1708": "DSO-CS-0092",
+    "roslyn:CA1710": "DSO-CS-0092",
+    "roslyn:CA1711": "DSO-CS-0092",
+    "roslyn:CA1712": "DSO-CS-0065",
+    "roslyn:CA1713": "DSO-CS-0092",
+    "roslyn:CA1715": "DSO-CS-0092",
+    "roslyn:CA1716": "DSO-CS-0092",
+    "roslyn:CA1720": "DSO-CS-0092",
+    "roslyn:CA1721": "DSO-CS-0092",
+    "roslyn:CA1724": "DSO-CS-0092",
+    "roslyn:CA1725": "DSO-CS-0092",
+    "roslyn:CA1727": "DSO-CS-0052",
+    "roslyn:CA1802": "DSO-CS-0086",
+    "roslyn:CA1805": "DSO-CS-0086",
+    "roslyn:CA1806": "DSO-CS-0047",
+    "roslyn:CA1810": "DSO-CS-0086",
+    "roslyn:CA1812": "DSO-CS-0086",
+    "roslyn:CA1813": "DSO-CS-0087",
+    "roslyn:CA1814": "DSO-CS-0087",
+    "roslyn:CA1815": "DSO-CS-0057",
+    "roslyn:CA1816": "DSO-CS-0038",
+    "roslyn:CA1819": "DSO-CS-0087",
+    "roslyn:CA1820": "DSO-CS-0079",
+    "roslyn:CA1821": "DSO-CS-0087",
     "roslyn:CA1822": "DSO-CS-0001",
+    "roslyn:CA1823": "DSO-CS-0086",
+    "roslyn:CA1824": "DSO-CS-0087",
+    "roslyn:CA1825": "DSO-CS-0082",
+    "roslyn:CA1826": "DSO-CS-0079",
+    "roslyn:CA1827": "DSO-CS-0079",
+    "roslyn:CA1828": "DSO-CS-0079",
+    "roslyn:CA1829": "DSO-CS-0079",
+    "roslyn:CA1830": "DSO-CS-0081",
+    "roslyn:CA1831": "DSO-CS-0081",
+    "roslyn:CA1832": "DSO-CS-0081",
+    "roslyn:CA1833": "DSO-CS-0081",
+    "roslyn:CA1834": "DSO-CS-0081",
+    "roslyn:CA1835": "DSO-CS-0081",
+    "roslyn:CA1836": "DSO-CS-0079",
+    "roslyn:CA1837": "DSO-CS-0084",
+    "roslyn:CA1838": "DSO-CS-0094",
+    "roslyn:CA1839": "DSO-CS-0084",
+    "roslyn:CA1840": "DSO-CS-0084",
+    "roslyn:CA1841": "DSO-CS-0085",
+    "roslyn:CA1842": "DSO-CS-0088",
+    "roslyn:CA1843": "DSO-CS-0088",
+    "roslyn:CA1844": "DSO-CS-0081",
+    "roslyn:CA1845": "DSO-CS-0081",
+    "roslyn:CA1846": "DSO-CS-0081",
+    "roslyn:CA1847": "DSO-CS-0081",
+    "roslyn:CA1848": "DSO-CS-0083",
+    "roslyn:CA1849": "DSO-CS-0040",
+    "roslyn:CA1850": "DSO-CS-0081",
+    "roslyn:CA1851": "DSO-CS-0080",
+    "roslyn:CA1852": "DSO-CS-0086",
+    "roslyn:CA1853": "DSO-CS-0085",
+    "roslyn:CA1854": "DSO-CS-0085",
+    "roslyn:CA1855": "DSO-CS-0081",
+    "roslyn:CA1856": "DSO-CS-0049",
+    "roslyn:CA1857": "DSO-CS-0049",
+    "roslyn:CA1858": "DSO-CS-0081",
+    "roslyn:CA1859": "DSO-CS-0086",
+    "roslyn:CA1860": "DSO-CS-0079",
+    "roslyn:CA1861": "DSO-CS-0082",
+    "roslyn:CA1862": "DSO-CS-0089",
+    "roslyn:CA1863": "DSO-CS-0082",
+    "roslyn:CA1864": "DSO-CS-0085",
+    "roslyn:CA1865": "DSO-CS-0081",
+    "roslyn:CA1866": "DSO-CS-0081",
+    "roslyn:CA1867": "DSO-CS-0081",
+    "roslyn:CA1868": "DSO-CS-0085",
+    "roslyn:CA1869": "DSO-CS-0082",
+    "roslyn:CA1870": "DSO-CS-0081",
+    "roslyn:CA1871": "DSO-CS-0077",
+    "roslyn:CA1872": "DSO-CS-0081",
+    "roslyn:CA1873": "DSO-CS-0083",
+    "roslyn:CA1874": "DSO-CS-0081",
+    "roslyn:CA1875": "DSO-CS-0081",
+    "roslyn:CA2000": "DSO-CS-0037",
+    "roslyn:CA2002": "DSO-CS-0039",
+    "roslyn:CA2007": "DSO-CS-0041",
+    "roslyn:CA2008": "DSO-CS-0040",
+    "roslyn:CA2009": "DSO-CS-0050",
+    "roslyn:CA2011": "DSO-CS-0043",
+    "roslyn:CA2012": "DSO-CS-0040",
+    "roslyn:CA2013": "DSO-CS-0055",
+    "roslyn:CA2014": "DSO-CS-0044",
+    "roslyn:CA2015": "DSO-CS-0050",
+    "roslyn:CA2016": "DSO-CS-0042",
+    "roslyn:CA2017": "DSO-CS-0052",
+    "roslyn:CA2018": "DSO-CS-0050",
+    "roslyn:CA2019": "DSO-CS-0048",
+    "roslyn:CA2020": "DSO-CS-0050",
+    "roslyn:CA2021": "DSO-CS-0046",
+    "roslyn:CA2022": "DSO-CS-0045",
+    "roslyn:CA2023": "DSO-CS-0052",
+    "roslyn:CA2024": "DSO-CS-0040",
+    "roslyn:CA2025": "DSO-CS-0037",
     "roslyn:CA2100": "DSO-CS-0009",
+    "roslyn:CA2101": "DSO-CS-0094",
+    "roslyn:CA2119": "DSO-CS-0036",
+    "roslyn:CA2153": "DSO-CS-0035",
+    "roslyn:CA2200": "DSO-CS-0051",
+    "roslyn:CA2201": "DSO-CS-0051",
+    "roslyn:CA2207": "DSO-CS-0086",
+    "roslyn:CA2208": "DSO-CS-0051",
+    "roslyn:CA2211": "DSO-CS-0060",
+    "roslyn:CA2213": "DSO-CS-0037",
+    "roslyn:CA2214": "DSO-CS-0054",
+    "roslyn:CA2215": "DSO-CS-0038",
+    "roslyn:CA2216": "DSO-CS-0038",
+    "roslyn:CA2217": "DSO-CS-0065",
+    "roslyn:CA2219": "DSO-CS-0051",
+    "roslyn:CA2225": "DSO-CS-0056",
+    "roslyn:CA2226": "DSO-CS-0056",
+    "roslyn:CA2227": "DSO-CS-0059",
+    "roslyn:CA2231": "DSO-CS-0057",
+    "roslyn:CA2234": "DSO-CS-0061",
+    "roslyn:CA2235": "DSO-CS-0058",
+    "roslyn:CA2237": "DSO-CS-0058",
+    "roslyn:CA2241": "DSO-CS-0052",
+    "roslyn:CA2242": "DSO-CS-0055",
+    "roslyn:CA2243": "DSO-CS-0062",
+    "roslyn:CA2244": "DSO-CS-0053",
+    "roslyn:CA2245": "DSO-CS-0053",
+    "roslyn:CA2246": "DSO-CS-0053",
+    "roslyn:CA2247": "DSO-CS-0050",
+    "roslyn:CA2248": "DSO-CS-0055",
+    "roslyn:CA2249": "DSO-CS-0064",
+    "roslyn:CA2250": "DSO-CS-0051",
+    "roslyn:CA2251": "DSO-CS-0064",
+    "roslyn:CA2252": "DSO-CS-0062",
+    "roslyn:CA2253": "DSO-CS-0052",
+    "roslyn:CA2254": "DSO-CS-0052",
+    "roslyn:CA2255": "DSO-CS-0062",
+    "roslyn:CA2256": "DSO-CS-0063",
+    "roslyn:CA2257": "DSO-CS-0063",
+    "roslyn:CA2258": "DSO-CS-0063",
+    "roslyn:CA2259": "DSO-CS-0048",
+    "roslyn:CA2260": "DSO-CS-0050",
+    "roslyn:CA2261": "DSO-CS-0040",
+    "roslyn:CA2262": "DSO-CS-0050",
+    "roslyn:CA2263": "DSO-CS-0064",
+    "roslyn:CA2264": "DSO-CS-0077",
+    "roslyn:CA2265": "DSO-CS-0055",
     "roslyn:CA2300": "DSO-CS-0011",
     "roslyn:CA2301": "DSO-CS-0011",
     "roslyn:CA2302": "DSO-CS-0011",
@@ -16,25 +237,177 @@
     "roslyn:CA2315": "DSO-CS-0011",
     "roslyn:CA2321": "DSO-CS-0011",
     "roslyn:CA2322": "DSO-CS-0011",
+    "roslyn:CA2326": "DSO-CS-0017",
+    "roslyn:CA2327": "DSO-CS-0017",
+    "roslyn:CA2328": "DSO-CS-0017",
+    "roslyn:CA2329": "DSO-CS-0017",
+    "roslyn:CA2330": "DSO-CS-0017",
+    "roslyn:CA2350": "DSO-CS-0018",
+    "roslyn:CA2351": "DSO-CS-0018",
+    "roslyn:CA2352": "DSO-CS-0018",
+    "roslyn:CA2353": "DSO-CS-0018",
+    "roslyn:CA2354": "DSO-CS-0018",
+    "roslyn:CA2355": "DSO-CS-0018",
+    "roslyn:CA2356": "DSO-CS-0018",
+    "roslyn:CA2361": "DSO-CS-0018",
+    "roslyn:CA2362": "DSO-CS-0018",
+    "roslyn:CA3001": "DSO-CS-0014",
+    "roslyn:CA3002": "DSO-CS-0014",
+    "roslyn:CA3003": "DSO-CS-0014",
+    "roslyn:CA3004": "DSO-CS-0015",
+    "roslyn:CA3005": "DSO-CS-0014",
+    "roslyn:CA3006": "DSO-CS-0014",
+    "roslyn:CA3007": "DSO-CS-0014",
+    "roslyn:CA3008": "DSO-CS-0014",
+    "roslyn:CA3009": "DSO-CS-0014",
+    "roslyn:CA3010": "DSO-CS-0014",
+    "roslyn:CA3011": "DSO-CS-0014",
+    "roslyn:CA3012": "DSO-CS-0014",
+    "roslyn:CA3061": "DSO-CS-0016",
+    "roslyn:CA3075": "DSO-CS-0016",
+    "roslyn:CA3076": "DSO-CS-0016",
+    "roslyn:CA3077": "DSO-CS-0016",
+    "roslyn:CA3147": "DSO-CS-0027",
     "roslyn:CA5350": "DSO-CS-0010",
     "roslyn:CA5351": "DSO-CS-0010",
+    "roslyn:CA5358": "DSO-CS-0023",
     "roslyn:CA5359": "DSO-CS-0012",
+    "roslyn:CA5360": "DSO-CS-0019",
+    "roslyn:CA5361": "DSO-CS-0024",
+    "roslyn:CA5362": "DSO-CS-0019",
+    "roslyn:CA5363": "DSO-CS-0028",
+    "roslyn:CA5364": "DSO-CS-0024",
+    "roslyn:CA5365": "DSO-CS-0028",
+    "roslyn:CA5366": "DSO-CS-0016",
+    "roslyn:CA5367": "DSO-CS-0019",
+    "roslyn:CA5368": "DSO-CS-0027",
+    "roslyn:CA5369": "DSO-CS-0016",
+    "roslyn:CA5370": "DSO-CS-0016",
+    "roslyn:CA5371": "DSO-CS-0016",
+    "roslyn:CA5372": "DSO-CS-0016",
+    "roslyn:CA5373": "DSO-CS-0020",
+    "roslyn:CA5374": "DSO-CS-0016",
+    "roslyn:CA5375": "DSO-CS-0031",
+    "roslyn:CA5376": "DSO-CS-0031",
+    "roslyn:CA5377": "DSO-CS-0031",
+    "roslyn:CA5378": "DSO-CS-0024",
+    "roslyn:CA5379": "DSO-CS-0020",
+    "roslyn:CA5380": "DSO-CS-0026",
+    "roslyn:CA5381": "DSO-CS-0026",
+    "roslyn:CA5382": "DSO-CS-0029",
+    "roslyn:CA5383": "DSO-CS-0029",
+    "roslyn:CA5384": "DSO-CS-0021",
+    "roslyn:CA5385": "DSO-CS-0021",
+    "roslyn:CA5386": "DSO-CS-0024",
+    "roslyn:CA5387": "DSO-CS-0020",
+    "roslyn:CA5388": "DSO-CS-0020",
+    "roslyn:CA5389": "DSO-CS-0032",
+    "roslyn:CA5390": "DSO-CS-0022",
+    "roslyn:CA5391": "DSO-CS-0027",
+    "roslyn:CA5392": "DSO-CS-0033",
+    "roslyn:CA5393": "DSO-CS-0033",
+    "roslyn:CA5394": "DSO-CS-0034",
+    "roslyn:CA5395": "DSO-CS-0027",
+    "roslyn:CA5396": "DSO-CS-0029",
+    "roslyn:CA5397": "DSO-CS-0024",
+    "roslyn:CA5398": "DSO-CS-0024",
+    "roslyn:CA5399": "DSO-CS-0025",
+    "roslyn:CA5400": "DSO-CS-0025",
+    "roslyn:CA5401": "DSO-CS-0023",
+    "roslyn:CA5402": "DSO-CS-0023",
+    "roslyn:CA5403": "DSO-CS-0022",
+    "roslyn:CA5404": "DSO-CS-0030",
+    "roslyn:CA5405": "DSO-CS-0030",
+    "roslyn:CS0067": "DSO-CS-0102",
+    "roslyn:CS0105": "DSO-CS-0103",
+    "roslyn:CS0108": "DSO-CS-0099",
+    "roslyn:CS0114": "DSO-CS-0099",
+    "roslyn:CS0162": "DSO-CS-0100",
+    "roslyn:CS0164": "DSO-CS-0100",
     "roslyn:CS0168": "DSO-CS-0007",
     "roslyn:CS0169": "DSO-CS-0008",
+    "roslyn:CS0183": "DSO-CS-0104",
+    "roslyn:CS0184": "DSO-CS-0104",
     "roslyn:CS0219": "DSO-CS-0007",
+    "roslyn:CS0252": "DSO-CS-0105",
+    "roslyn:CS0253": "DSO-CS-0105",
     "roslyn:CS0414": "DSO-CS-0008",
+    "roslyn:CS0472": "DSO-CS-0104",
+    "roslyn:CS0612": "DSO-CS-0106",
+    "roslyn:CS0618": "DSO-CS-0106",
+    "roslyn:CS0642": "DSO-CS-0111",
+    "roslyn:CS0649": "DSO-CS-0101",
+    "roslyn:CS0659": "DSO-CS-0107",
+    "roslyn:CS0660": "DSO-CS-0107",
+    "roslyn:CS0661": "DSO-CS-0107",
+    "roslyn:CS0665": "DSO-CS-0111",
+    "roslyn:CS0675": "DSO-CS-0111",
+    "roslyn:CS0693": "DSO-CS-0112",
+    "roslyn:CS1030": "DSO-CS-0114",
+    "roslyn:CS1572": "DSO-CS-0113",
+    "roslyn:CS1573": "DSO-CS-0113",
+    "roslyn:CS1574": "DSO-CS-0113",
+    "roslyn:CS1587": "DSO-CS-0113",
     "roslyn:CS1591": "DSO-CS-0013",
+    "roslyn:CS1717": "DSO-CS-0111",
+    "roslyn:CS1718": "DSO-CS-0104",
+    "roslyn:CS1998": "DSO-CS-0108",
+    "roslyn:CS4014": "DSO-CS-0109",
+    "roslyn:CS8073": "DSO-CS-0104",
+    "roslyn:CS8321": "DSO-CS-0112",
+    "roslyn:CS8509": "DSO-CS-0110",
+    "roslyn:CS8524": "DSO-CS-0110",
     "roslyn:CS8600": "DSO-CS-0005",
     "roslyn:CS8601": "DSO-CS-0005",
     "roslyn:CS8602": "DSO-CS-0004",
     "roslyn:CS8603": "DSO-CS-0005",
     "roslyn:CS8604": "DSO-CS-0005",
+    "roslyn:CS8605": "DSO-CS-0004",
+    "roslyn:CS8606": "DSO-CS-0005",
+    "roslyn:CS8607": "DSO-CS-0005",
+    "roslyn:CS8610": "DSO-CS-0097",
+    "roslyn:CS8611": "DSO-CS-0097",
+    "roslyn:CS8612": "DSO-CS-0097",
+    "roslyn:CS8613": "DSO-CS-0097",
+    "roslyn:CS8614": "DSO-CS-0097",
+    "roslyn:CS8615": "DSO-CS-0097",
+    "roslyn:CS8616": "DSO-CS-0097",
+    "roslyn:CS8617": "DSO-CS-0097",
     "roslyn:CS8618": "DSO-CS-0006",
+    "roslyn:CS8619": "DSO-CS-0097",
+    "roslyn:CS8620": "DSO-CS-0097",
+    "roslyn:CS8621": "DSO-CS-0097",
+    "roslyn:CS8622": "DSO-CS-0097",
     "roslyn:CS8625": "DSO-CS-0005",
+    "roslyn:CS8629": "DSO-CS-0004",
+    "roslyn:CS8714": "DSO-CS-0097",
+    "roslyn:CS8762": "DSO-CS-0098",
+    "roslyn:CS8763": "DSO-CS-0098",
+    "roslyn:CS8764": "DSO-CS-0098",
+    "roslyn:CS8765": "DSO-CS-0098",
+    "roslyn:CS8767": "DSO-CS-0097",
+    "roslyn:CS8768": "DSO-CS-0097",
+    "roslyn:CS8769": "DSO-CS-0097",
+    "roslyn:CS8770": "DSO-CS-0097",
+    "roslyn:CS8774": "DSO-CS-0098",
+    "roslyn:CS8776": "DSO-CS-0098",
+    "roslyn:CS8777": "DSO-CS-0098",
+    "roslyn:SYSLIB1045": "DSO-CS-0081",
+    "roslyn:SYSLIB1054": "DSO-CS-0095",
+    "roslyn:SYSLIB1055": "DSO-CS-0095",
+    "roslyn:SYSLIB1056": "DSO-CS-0095",
+    "roslyn:SYSLIB1057": "DSO-CS-0095",
+    "roslyn:SYSLIB1058": "DSO-CS-0095",
+    "roslyn:SYSLIB1060": "DSO-CS-0095",
+    "roslyn:SYSLIB1061": "DSO-CS-0095",
+    "roslyn:SYSLIB1096": "DSO-CS-0095",
+    "roslyn:SYSLIB1097": "DSO-CS-0095",
+    "roslyn:SYSLIB1098": "DSO-CS-0095",
+    "roslyn:SYSLIB1099": "DSO-CS-0095",
     "trivy:*": "DSO-DEP-0001"
   },
-  "registryVersion": "0.2.0",
-  "ruleCount": 15,
+  "registryVersion": "0.3.0",
+  "ruleCount": 116,
   "rules": [
     {
       "effortMinutes": 5,
@@ -123,6 +496,14 @@
         {
           "ruleId": "CS8602",
           "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8605",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8629",
+          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -162,6 +543,14 @@
         },
         {
           "ruleId": "CS8625",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8606",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8607",
           "tool": "roslyn"
         }
       ],
@@ -417,6 +806,3485 @@
       "summary": "A publicly visible type or member lacks an XML documentation comment.",
       "tags": [
         "documentation",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 45,
+      "id": "DSO-CS-0014",
+      "language": "csharp",
+      "name": "User input reaches a sensitive operation unchecked",
+      "rationale": "Anything an attacker controls can change the meaning of the operation it reaches: run other commands, read other files, redirect users, or script their browsers. These are among the most exploited weaknesses in web applications.",
+      "remediation": "Validate input against what is allowed, then use the safe API for the job: parameters for queries, encoding for output, fixed lists for paths and redirect targets. Never build the operation's text from the input.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA3001",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3002",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3003",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3005",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3006",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3007",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3008",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3009",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3010",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3011",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3012",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Data from outside the program flows into a query, command, path, redirect or similar operation without being validated or escaped.",
+      "tags": [
+        "security",
+        "injection"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0015",
+      "language": "csharp",
+      "name": "Error details exposed to the caller",
+      "rationale": "Internal paths, library versions and query text help an attacker plan the next step, and they are rarely useful to a legitimate user.",
+      "remediation": "Log the full exception on the server and return a short, generic message with a correlation id the user can quote.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA3004",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Exception details such as stack traces flow into a response that the caller can read.",
+      "tags": [
+        "security",
+        "information-disclosure"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0016",
+      "language": "csharp",
+      "name": "XML processed in a way that allows external entities",
+      "rationale": "A crafted document can make the parser read local files, call internal services or exhaust memory. This class of attack works even when the XML looks harmless.",
+      "remediation": "Prohibit DTD processing and external resolvers, pass the parser an XmlReader created with safe settings, and avoid the legacy transform and validating-reader types.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA3061",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3075",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3076",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA3077",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5366",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5369",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5370",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5371",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5372",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5374",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "XML, schemas or stylesheets are loaded with settings that let the document pull in files or network resources.",
+      "tags": [
+        "security",
+        "xml",
+        "xxe"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 45,
+      "id": "DSO-CS-0017",
+      "language": "csharp",
+      "name": "JSON deserialised with type names taken from the data",
+      "rationale": "Type-name handling lets a payload choose which class is built, which attackers use to run code through classes whose constructors or setters have side effects.",
+      "remediation": "Turn type-name handling off, or restrict it with an explicit binder that lists the allowed types. Deserialise untrusted data only into fixed, known types.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2326",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2327",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2328",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2329",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2330",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A JSON serialiser is allowed to create whatever type the incoming text names.",
+      "tags": [
+        "security",
+        "deserialization",
+        "json"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 45,
+      "id": "DSO-CS-0018",
+      "language": "csharp",
+      "name": "DataSet or DataTable read from untrusted data",
+      "rationale": "These types can instantiate arbitrary types named in the XML, so reading untrusted input into them can lead to remote code execution.",
+      "remediation": "Read untrusted data into plain, purpose-built classes. If a DataSet is unavoidable, restrict the allowed types and never accept it from untrusted sources.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2350",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2351",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2352",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2353",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2354",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2355",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2356",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2361",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2362",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A DataSet or DataTable is filled from XML or exposed to deserialisation where the data may come from outside.",
+      "tags": [
+        "security",
+        "deserialization",
+        "xml"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 40,
+      "id": "DSO-CS-0019",
+      "language": "csharp",
+      "name": "Dangerous action allowed during deserialisation",
+      "rationale": "Deserialisation runs code on data the program did not create. Callbacks that do real work, and graphs that can loop, give attackers more to build on and can crash the process.",
+      "remediation": "Keep deserialisation callbacks free of side effects, do not serialise pointers, and break reference cycles in the data model.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5360",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5362",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5367",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A deserialisation callback calls a risky method, a serialisable type holds a pointer, or the object graph can contain a reference cycle.",
+      "tags": [
+        "security",
+        "deserialization"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0020",
+      "language": "csharp",
+      "name": "Weak key derivation",
+      "rationale": "Cheap derivation lets an attacker who obtains the output try billions of guesses per second.",
+      "remediation": "Use PBKDF2 with SHA-256 or stronger and a high, current iteration count (or a purpose-built password hash), with a random salt for every secret.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5373",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5379",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5387",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5388",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A key or password hash is derived with an obsolete method, a weak algorithm or too few iterations.",
+      "tags": [
+        "security",
+        "cryptography",
+        "passwords"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0021",
+      "language": "csharp",
+      "name": "Weak asymmetric cryptography",
+      "rationale": "Short RSA keys can be factored with realistic effort and DSA has been retired by standards bodies, so signatures and encrypted data protect less than they appear to.",
+      "remediation": "Use RSA with at least a 2048-bit key (preferably 3072) or an elliptic-curve algorithm such as ECDSA.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5384",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5385",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "The code uses the DSA algorithm or an RSA key that is too short.",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 60,
+      "id": "DSO-CS-0022",
+      "language": "csharp",
+      "name": "Secret key or certificate written into the code",
+      "rationale": "Anyone who can read the code or the compiled assembly can extract it, and it cannot be rotated without a new release.",
+      "remediation": "Load keys and certificates from a secret store or protected configuration at run time, and rotate any key that has already been committed.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5390",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5403",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An encryption key or a certificate is a literal in the source.",
+      "tags": [
+        "security",
+        "cryptography",
+        "secret"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0023",
+      "language": "csharp",
+      "name": "Cipher used in a risky way",
+      "rationale": "Modes such as ECB reveal patterns in the data, and a fixed or reused initialisation vector breaks the confidentiality guarantee of modes that rely on it being unique.",
+      "remediation": "Use an authenticated mode such as AES-GCM, let the framework generate a fresh random IV for each message, and store the IV with the ciphertext.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5358",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5401",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5402",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A block cipher is used in a mode or with an initialisation vector that needs expert review.",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0024",
+      "language": "csharp",
+      "name": "Deprecated or hard-coded TLS protocol versions",
+      "rationale": "Old protocol versions have known attacks, and pinning one prevents the application from using newer versions as the platform adopts them.",
+      "remediation": "Do not set protocol versions in code; let the operating system choose the best one it supports, and remove any switch that weakens the system defaults.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5361",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5364",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5378",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5386",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5397",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5398",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "The code selects an old SSL/TLS version, pins a specific version, or turns off the operating system's strong-crypto settings.",
+      "tags": [
+        "security",
+        "tls"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0025",
+      "language": "csharp",
+      "name": "Certificate revocation checking disabled",
+      "rationale": "A stolen certificate remains trusted for as long as the check is off, so a revoked server can keep impersonating the real one.",
+      "remediation": "Leave revocation checking on (the default). If an environment truly cannot reach the revocation lists, handle that case explicitly instead of disabling the check everywhere.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5399",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5400",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An HTTP client is configured not to check whether a server certificate has been revoked.",
+      "tags": [
+        "security",
+        "tls"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0026",
+      "language": "csharp",
+      "name": "Certificate added to the trusted root store",
+      "rationale": "Whoever controls that certificate can then impersonate any site to the machine, so adding one from code widens the attack surface of the whole system.",
+      "remediation": "Do not modify the trust store from application code. Ship private authorities through the deployment or configuration management tooling.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5380",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5381",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code installs a certificate into the machine's or user's trusted root store.",
+      "tags": [
+        "security",
+        "tls"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0027",
+      "language": "csharp",
+      "name": "Cross-site request forgery protection missing",
+      "rationale": "Without a token, a malicious page can make a signed-in user's browser perform actions on the application without the user knowing.",
+      "remediation": "Require anti-forgery validation on every state-changing action (a global filter is simplest) and restrict each action to the verbs it needs.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA3147",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5368",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5391",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5395",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A web endpoint that changes state is not protected by an anti-forgery token, or lacks an HTTP verb restriction.",
+      "tags": [
+        "security",
+        "web",
+        "csrf"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0028",
+      "language": "csharp",
+      "name": "Web request or header validation switched off",
+      "rationale": "These checks block a class of script and header injection by default; turning them off moves that whole burden onto code that usually does not carry it.",
+      "remediation": "Leave the checks on. Where one field legitimately needs markup, validate and sanitise that field specifically.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5363",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5365",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Request validation or HTTP header checking is disabled for the application or an endpoint.",
+      "tags": [
+        "security",
+        "web"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0029",
+      "language": "csharp",
+      "name": "Cookie not marked secure or HTTP-only",
+      "rationale": "Without Secure the cookie travels over plain HTTP, and without HttpOnly page scripts can read it, so a single script flaw can steal the session.",
+      "remediation": "Set Secure and HttpOnly on every cookie that carries a session or token, and SameSite where it fits the flow.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5382",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5383",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5396",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A cookie is sent without the Secure or HttpOnly flag.",
+      "tags": [
+        "security",
+        "web",
+        "cookies"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0030",
+      "language": "csharp",
+      "name": "Token validation weakened",
+      "rationale": "If the signature, issuer, audience or lifetime is not verified, anyone can present a forged or expired token and be accepted.",
+      "remediation": "Keep every validation check on, and make any custom delegate perform a real check.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5404",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5405",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Token validation checks are switched off, or a validation delegate always reports success.",
+      "tags": [
+        "security",
+        "authentication"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0031",
+      "language": "csharp",
+      "name": "Cloud storage access signature too permissive",
+      "rationale": "Account-wide or unrestricted signatures grant more than needed and cannot be revoked individually.",
+      "remediation": "Issue signatures scoped to one container or blob, HTTPS only, tied to a stored access policy that can be revoked.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5375",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5376",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5377",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A storage access signature is account-wide, allows plain HTTP or is not tied to a stored access policy.",
+      "tags": [
+        "security",
+        "azure",
+        "storage"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0032",
+      "language": "csharp",
+      "name": "Archive entry path used without checking",
+      "rationale": "An entry named with ../ segments can write outside the intended folder and overwrite program or system files.",
+      "remediation": "Resolve the full destination path and confirm it is inside the target folder before writing; reject entries that are not.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5389",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A file system path is built from an archive entry's name without checking where it ends up.",
+      "tags": [
+        "security",
+        "files",
+        "zip-slip"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0033",
+      "language": "csharp",
+      "name": "Native library search path not restricted",
+      "rationale": "If the search includes writable folders, an attacker can plant a library of the same name and have it loaded into the process.",
+      "remediation": "Apply DefaultDllImportSearchPaths with a safe value such as the assembly directory or System32 only.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5392",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5393",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A native import does not restrict where the library is searched for, or allows unsafe locations.",
+      "tags": [
+        "security",
+        "interop"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0034",
+      "language": "csharp",
+      "name": "Insecure randomness for a security decision",
+      "rationale": "System.Random is seedable and predictable; tokens, keys and nonces built from it can be guessed.",
+      "remediation": "Use RandomNumberGenerator for anything security-related. Keep Random for simulations and shuffling where predictability does not matter.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA5394",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A general-purpose random number generator is used where values must be unpredictable.",
+      "tags": [
+        "security",
+        "cryptography",
+        "randomness"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0035",
+      "language": "csharp",
+      "name": "Catching corrupted state exceptions",
+      "rationale": "Continuing after memory corruption can hide serious faults and let an attacker keep the process running in an unsafe state.",
+      "remediation": "Let such exceptions end the process, and catch only the specific exceptions you can recover from.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2153",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A handler catches exceptions that signal the process state may be corrupted.",
+      "tags": [
+        "security",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0036",
+      "language": "csharp",
+      "name": "Sealed-method hole through a private interface",
+      "rationale": "A derived class can override the method and change behaviour that other code relied on, bypassing the checks the base class intended.",
+      "remediation": "Seal the method, or make the type sealed.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2119",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A public method implements a private interface without being sealed.",
+      "tags": [
+        "security",
+        "design"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0037",
+      "language": "csharp",
+      "name": "Disposable object not disposed",
+      "rationale": "Files, connections and handles stay open until the garbage collector gets to them, which can be long after they are needed and leads to exhaustion under load.",
+      "remediation": "Wrap the object in a using statement, or make the owning type disposable and dispose the field there. Hand ownership over explicitly when another object takes responsibility.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2000",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2025",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2213",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1001",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An object that holds a resource is created, or stored in a field, and is never disposed.",
+      "tags": [
+        "reliability",
+        "resources"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0038",
+      "language": "csharp",
+      "name": "IDisposable pattern implemented incorrectly",
+      "rationale": "A broken pattern leaks the resources of the base class, runs finalizers needlessly, or lets a double dispose throw.",
+      "remediation": "Follow the standard Dispose(bool) pattern, call the base Dispose, and call GC.SuppressFinalize when the type has a finalizer.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1063",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1816",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2215",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2216",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type implements disposal in a way that skips the base class, the finalizer suppression, or the standard pattern.",
+      "tags": [
+        "reliability",
+        "resources"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0039",
+      "language": "csharp",
+      "name": "Lock taken on a shared object",
+      "rationale": "Code elsewhere can take the same lock and cause a deadlock or unexplained stalls that are very hard to trace.",
+      "remediation": "Lock on a private object created for that purpose, for example a private readonly object field.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2002",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A lock is taken on a type, string, or other object that unrelated code can also lock on.",
+      "tags": [
+        "reliability",
+        "concurrency"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0040",
+      "language": "csharp",
+      "name": "Awaited task configured or used incorrectly",
+      "rationale": "A wrong scheduler can run work on the UI or a request context and deadlock; a ValueTask used twice or not awaited gives wrong or undefined results.",
+      "remediation": "Pass an explicit scheduler when creating tasks, await a ValueTask once, and prefer the async versions of calls inside async methods.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2008",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2012",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2024",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1849",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2261",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A task is created or consumed in a way that can pick the wrong scheduler, mishandle a ValueTask, or block an async method.",
+      "tags": [
+        "reliability",
+        "async"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0041",
+      "language": "csharp",
+      "name": "Library code does not use ConfigureAwait",
+      "rationale": "In a library, resuming on the caller's context is rarely wanted and can cause deadlocks when the caller blocks on the result.",
+      "remediation": "Call ConfigureAwait(false) in library code that does not need the original context; application code can leave it out.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2007",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An awaited task in library code does not say whether to resume on the captured context.",
+      "tags": [
+        "reliability",
+        "async"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0042",
+      "language": "csharp",
+      "name": "Cancellation token not passed on",
+      "rationale": "The cancellation request stops at that call, so work carries on after the caller has given up.",
+      "remediation": "Pass the token to every call that accepts it.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2016",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method receives a cancellation token but calls another that accepts one without passing it along.",
+      "tags": [
+        "reliability",
+        "async"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0043",
+      "language": "csharp",
+      "name": "Method calls itself without an end",
+      "rationale": "It never returns and ends with a stack overflow that crashes the process.",
+      "remediation": "Give the recursion a stopping condition, or call the intended member (often the base version or a different field).",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2011",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method or property calls itself on every path.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0044",
+      "language": "csharp",
+      "name": "stackalloc inside a loop",
+      "rationale": "Stack memory is only released when the method returns, so every iteration adds to it and a long loop overflows the stack.",
+      "remediation": "Allocate once before the loop, or use an array or pooled buffer.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2014",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "stackalloc is used in a loop body.",
+      "tags": [
+        "reliability",
+        "memory"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0045",
+      "language": "csharp",
+      "name": "Stream read result ignored",
+      "rationale": "Read may return fewer bytes than asked for, so code that assumes a full buffer processes stale or partial data.",
+      "remediation": "Use the returned count, or call ReadExactly when the full amount is required.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2022",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "The number of bytes returned by Stream.Read is not used.",
+      "tags": [
+        "reliability",
+        "io"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0046",
+      "language": "csharp",
+      "name": "Sequence cast to an incompatible type",
+      "rationale": "Cast throws at run time and OfType silently returns nothing, so the code does not do what it says.",
+      "remediation": "Use the element type that is really in the sequence, or convert the elements explicitly.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2021",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Cast or OfType is applied to a sequence whose elements can never be of that type.",
+      "tags": [
+        "reliability",
+        "linq"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0047",
+      "language": "csharp",
+      "name": "Method result is ignored",
+      "rationale": "Methods such as string operations return a changed copy rather than altering the original, so ignoring the result means nothing happened.",
+      "remediation": "Use the returned value, or assign it to a discard if ignoring it is deliberate.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1806",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "The return value of a method that returns a new value or a status is discarded.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0048",
+      "language": "csharp",
+      "name": "Thread-static field misused",
+      "rationale": "The inline initialiser runs only for the first thread and every other thread sees the default value; on instance fields the attribute does nothing.",
+      "remediation": "Initialise the field lazily on each thread and apply the attribute to static fields only.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2019",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2259",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A ThreadStatic field is initialised inline or applied to an instance field.",
+      "tags": [
+        "reliability",
+        "concurrency"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0049",
+      "language": "csharp",
+      "name": "Constant-expected argument not constant",
+      "rationale": "The optimiser relies on the value being constant; passing a variable can lose the optimisation or give wrong results.",
+      "remediation": "Pass a literal or constant, and keep the attribute's bounds consistent with the parameter type.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1856",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1857",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An argument that must be a compile-time constant is not, or the attribute that marks such a parameter is misused.",
+      "tags": [
+        "reliability",
+        "performance"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0050",
+      "language": "csharp",
+      "name": "Framework call given wrong arguments",
+      "rationale": "These calls compile and run but produce incorrect output, so the fault surfaces far from the cause.",
+      "remediation": "Check the documented meaning of each argument (bytes versus elements, for example) and use the typed overload that matches.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2009",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2018",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2020",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2015",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2247",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2262",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2260",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A framework method is called in a way that gives a wrong result: wrong count or unit, overly broad conversion, or a mismatched type.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0051",
+      "language": "csharp",
+      "name": "Exception thrown or rethrown incorrectly",
+      "rationale": "Rethrowing by name resets the stack trace, reserved types cannot be handled meaningfully, wrong parameter names mislead the caller, and an exception in finally replaces the original one.",
+      "remediation": "Use a bare throw to rethrow, raise a specific exception type, give the real parameter name, and keep finally blocks free of throws.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2200",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2201",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2208",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2219",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2250",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An exception is rethrown by naming it, an exception of a reserved type is raised, an argument exception names the wrong parameter, or an exception is raised from a finally block.",
+      "tags": [
+        "reliability",
+        "exceptions"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0052",
+      "language": "csharp",
+      "name": "Message or format template does not match its arguments",
+      "rationale": "Mismatches throw at run time or print wrong text, and dynamic templates defeat structured logging and can be abused for log forging.",
+      "remediation": "Use a constant template with named placeholders in the same number and order as the arguments.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2241",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2017",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2023",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2253",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2254",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1727",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A format string or logging template has placeholders that do not line up with the arguments, or is built dynamically.",
+      "tags": [
+        "reliability",
+        "logging"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0053",
+      "language": "csharp",
+      "name": "Value assigned to itself",
+      "rationale": "The statement has no effect or silently overwrites an earlier value, which is usually a typing mistake.",
+      "remediation": "Assign the intended source value, or delete the redundant statement.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2244",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2245",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2246",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A property or variable is assigned to itself, or an indexed element is initialised twice in the same initialiser.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0054",
+      "language": "csharp",
+      "name": "Constructor calls an overridable member",
+      "rationale": "The override in a derived class runs before the derived constructor has initialised its state, so it sees default values.",
+      "remediation": "Do the work in a non-virtual method, seal the member, or move the initialisation out of the constructor.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2214",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A constructor calls a virtual member of its own class.",
+      "tags": [
+        "reliability",
+        "design"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0055",
+      "language": "csharp",
+      "name": "Value compared in a way that does not work",
+      "rationale": "NaN is never equal to itself, a Span is never null, and ReferenceEquals on a value type boxes it into two different objects, so these comparisons give fixed, wrong answers.",
+      "remediation": "Use double.IsNaN, Span.IsEmpty, matching enum types, and Equals for value types.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2242",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2265",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2248",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2013",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A value is compared with == to NaN, Span with null, Enum.HasFlag with the wrong enum, or ReferenceEquals is used on a value type.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0056",
+      "language": "csharp",
+      "name": "Operator overloads incomplete",
+      "rationale": "Languages without operator support cannot use the type, and half a set of operators behaves inconsistently.",
+      "remediation": "Provide the named method (such as Add) and overload the symmetrical operators together.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2225",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2226",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type overloads an operator without the named alternative or the matching counterpart operators.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0057",
+      "language": "csharp",
+      "name": "Equality or comparison contract incomplete",
+      "rationale": "Collections, LINQ and sorting rely on these members agreeing, so a missing one causes lookups and sorts to behave inconsistently.",
+      "remediation": "Override Equals and GetHashCode together, implement IEquatable<T>, and overload == and != on value types and where equality is by value.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1036",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1046",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1066",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1067",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2231",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1815",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type overrides Equals or implements IEquatable or IComparable without the matching members.",
+      "tags": [
+        "design",
+        "equality"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0058",
+      "language": "csharp",
+      "name": "Serialisation attributes missing",
+      "rationale": "The type fails to serialise at run time, or non-serialisable members are pulled into the payload.",
+      "remediation": "Add the serialisable attribute and mark fields that cannot be serialised.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2235",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2237",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type that is serialised lacks the attribute or field marking the framework needs.",
+      "tags": [
+        "design",
+        "serialization"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0059",
+      "language": "csharp",
+      "name": "Public collection property is settable",
+      "rationale": "Callers can replace the collection wholesale, which bypasses any validation and breaks code holding the old instance.",
+      "remediation": "Make the setter private or remove it and let callers change the collection's contents.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2227",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A collection-typed public property has a public setter.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0060",
+      "language": "csharp",
+      "name": "Mutable public static field",
+      "rationale": "Any code can change it at any time from any thread, which makes behaviour depend on call order.",
+      "remediation": "Make it a constant or read-only, or hide it behind a property that controls access.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2211",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A static field is visible outside its class and not constant or read-only.",
+      "tags": [
+        "design",
+        "concurrency"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0061",
+      "language": "csharp",
+      "name": "Address passed or exposed as a string",
+      "rationale": "A string accepts malformed addresses and every caller must parse and validate it again.",
+      "remediation": "Use System.Uri so invalid addresses are rejected at the boundary.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2234",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1054",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1055",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1056",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A parameter, return value or property carries a URI as a string.",
+      "tags": [
+        "design",
+        "api"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0062",
+      "language": "csharp",
+      "name": "Attribute does not do what it suggests",
+      "rationale": "The author expects behaviour that will not happen: a version string that does not parse, or an initialiser that library consumers cannot rely on.",
+      "remediation": "Correct the attribute argument, or remove the attribute.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2243",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2252",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2255",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An attribute is used where it has no effect or its text argument cannot be valid.",
+      "tags": [
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0063",
+      "language": "csharp",
+      "name": "Dynamic interface casting implemented incompletely",
+      "rationale": "Casting at run time then fails or reaches members that do not exist.",
+      "remediation": "Implement every inherited member in the interface and declare only static members where the pattern requires it.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2256",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2257",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2258",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An interface marked for dynamic interface casting is missing members or declares instance members it cannot support.",
+      "tags": [
+        "design",
+        "interop"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0064",
+      "language": "csharp",
+      "name": "A simpler or safer framework call exists",
+      "rationale": "The longer form is easier to get wrong and hides the intent, for example IndexOf to test containment or Compare to test equality.",
+      "remediation": "Use the direct method: Contains, string.Equals, the generic overload when the type is known.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA2249",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2251",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2263",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A call can be replaced by a clearer standard method that expresses the intent directly.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0065",
+      "language": "csharp",
+      "name": "Enum declared in a misleading way",
+      "rationale": "Default values, bit-flag combinations and serialisation depend on these details, and the mistakes show up in callers.",
+      "remediation": "Give the enum a zero member, mark flag sets with [Flags], keep a plain integer base type, and avoid duplicate, reserved or type-prefixed names.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1008",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1027",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1028",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1069",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1700",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1712",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2217",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An enum is missing a zero value, a Flags attribute, uses a poor storage type, repeats a value, or has a reserved or prefixed member.",
+      "tags": [
+        "design",
+        "enums"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0066",
+      "language": "csharp",
+      "name": "Catch block swallows every exception",
+      "rationale": "It also catches failures the code cannot handle, such as out-of-memory or logic errors, and hides them.",
+      "remediation": "Catch the specific exceptions you can recover from. A general catch is acceptable only at an outer boundary that logs and rethrows or ends the operation.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1031",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A handler catches the general Exception type.",
+      "tags": [
+        "reliability",
+        "exceptions"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0067",
+      "language": "csharp",
+      "name": "Exception type or throw site breaks conventions",
+      "rationale": "Tools and callers that create or catch exceptions by convention fail on types that do not follow it.",
+      "remediation": "Provide the standard constructors, make exception types public, and keep throws out of Equals, GetHashCode, ToString, finalizers and static constructors.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1032",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1064",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1065",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An exception type lacks the standard constructors or is not public, or an exception is raised in a place callers do not expect.",
+      "tags": [
+        "design",
+        "exceptions"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0068",
+      "language": "csharp",
+      "name": "Member visibility or hiding is misleading",
+      "rationale": "Callers get a different member than they expect, and the public surface carries things that were meant to stay internal.",
+      "remediation": "Rename or override instead of hiding, keep nested types private, and make interface members reachable.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1033",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1034",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1058",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1061",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1070",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type hides a base member, exposes nested types, extends a discouraged base, or makes interface members hard to call.",
+      "tags": [
+        "design",
+        "api"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0069",
+      "language": "csharp",
+      "name": "Public signature is awkward to call",
+      "rationale": "Awkward signatures are hard to use correctly and hard to change later without breaking callers.",
+      "remediation": "Group parameters into a type, return a result instead of using out, expose interfaces such as IReadOnlyList<T>, and place the CancellationToken last.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1002",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1003",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1005",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1010",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1021",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1043",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1044",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1045",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1068",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A public member has too many parameters, uses out or ref, exposes concrete collections, is write-only, or orders its parameters unusually.",
+      "tags": [
+        "design",
+        "api"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0070",
+      "language": "csharp",
+      "name": "Member should be another kind of member",
+      "rationale": "Using the idiomatic kind of member makes the API predictable and lets tools such as data binding work with it.",
+      "remediation": "Convert the method to a property, expose an event, make holder classes static, and replace empty interfaces with an attribute.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1012",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1024",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1030",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1040",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1050",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1052",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method acts like a property, a callback like an event, a static helper like a static class, or a type has no members at all.",
+      "tags": [
+        "design",
+        "api"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0071",
+      "language": "csharp",
+      "name": "Assembly or attribute metadata missing",
+      "rationale": "Consumers and tools rely on this metadata to judge compatibility and to find deprecation advice.",
+      "remediation": "Add the missing attribute and, for Obsolete, a message that says what to use instead.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1014",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1016",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1017",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1018",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1019",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1041",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An assembly lacks version or compliance attributes, or an attribute lacks the usage, accessors or message it should carry.",
+      "tags": [
+        "design",
+        "metadata"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0072",
+      "language": "csharp",
+      "name": "Public method does not validate its arguments",
+      "rationale": "A null from a caller shows up later as a NullReferenceException deep inside, far from the real mistake.",
+      "remediation": "Check arguments at the start with ArgumentNullException.ThrowIfNull, or rely on non-nullable annotations if the project enforces them.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1062",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A public method uses a reference-type argument without checking it for null.",
+      "tags": [
+        "design",
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0073",
+      "language": "csharp",
+      "name": "Public types should be internal",
+      "rationale": "Every public type is a promise to callers that must be kept compatible.",
+      "remediation": "Make it internal unless it is part of the intended API.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1515",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type is public in an assembly where it does not need to be shared.",
+      "tags": [
+        "design",
+        "api"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 60,
+      "id": "DSO-CS-0074",
+      "language": "csharp",
+      "name": "Type or method too large or too tangled",
+      "rationale": "Large or intertwined code is hard to understand and test, and changes in one place keep breaking another.",
+      "remediation": "Split the class by responsibility, prefer composition to deep inheritance, and break up methods with many branches.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1501",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1502",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1505",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1506",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A class inherits too deeply or couples to too many types, or a method is too complex to follow.",
+      "tags": [
+        "maintainability",
+        "complexity"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0075",
+      "language": "csharp",
+      "name": "Name written as a string literal",
+      "rationale": "The literal is not updated when the member is renamed, so the text silently goes out of date.",
+      "remediation": "Use nameof so the compiler keeps it in step.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1507",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A parameter, property or member name is written as a text literal.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0076",
+      "language": "csharp",
+      "name": "Conditional code that can never change outcome",
+      "rationale": "Dead branches suggest a mistake in the logic and add noise for readers.",
+      "remediation": "Remove the redundant check, or fix the condition if it was meant to test something else.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1508",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A condition is always true or false, or tests a value that was just checked.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0077",
+      "language": "csharp",
+      "name": "Throw helper available",
+      "rationale": "The helper is shorter, consistent and produces the standard exception message.",
+      "remediation": "Use ArgumentNullException.ThrowIfNull, ArgumentException.ThrowIfNullOrEmpty, ArgumentOutOfRangeException and ObjectDisposedException throw helpers.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1510",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1511",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1512",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1513",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1871",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2264",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An argument or disposed-state check is written out by hand where a helper method exists.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0078",
+      "language": "csharp",
+      "name": "Code metrics configuration invalid",
+      "rationale": "The thresholds are ignored, so the complexity rules do not enforce what the team intended.",
+      "remediation": "Correct the entry in the metrics configuration file.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1509",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "The file that sets the code-metrics thresholds contains an entry the analyzer cannot read.",
+      "tags": [
+        "maintainability",
+        "configuration"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0079",
+      "language": "csharp",
+      "name": "Collection size or emptiness checked the slow way",
+      "rationale": "Counting every element, or building an enumerator, costs time that a Count, Length or IsEmpty property avoids.",
+      "remediation": "Use the Length, Count or IsEmpty property, or test a string's length instead of comparing to empty.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1820",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1826",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1827",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1828",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1829",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1836",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1860",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An LINQ call, string comparison or count is used to test for empty or to read the size where a direct property exists.",
+      "tags": [
+        "performance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0080",
+      "language": "csharp",
+      "name": "Sequence enumerated more than once",
+      "rationale": "Each pass repeats the work, and sources with side effects or changing data give different results each time.",
+      "remediation": "Materialise it once with ToList or ToArray, or restructure the code to walk it a single time.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1851",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A deferred sequence is walked several times.",
+      "tags": [
+        "performance",
+        "reliability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0081",
+      "language": "csharp",
+      "name": "Allocation avoided by a span or char overload",
+      "rationale": "The extra allocations add garbage-collector pressure in code that runs often.",
+      "remediation": "Use the AsSpan, char, Memory or static HashData overload, or the generated regex helpers.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1830",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1831",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1832",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1833",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1834",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1835",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1844",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1845",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1846",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1847",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1850",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1855",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1858",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1865",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1866",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1867",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1870",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1872",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1874",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1875",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1514",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1516",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1045",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A string, array or stream call allocates where a span, character or memory overload does the same work without it.",
+      "tags": [
+        "performance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0082",
+      "language": "csharp",
+      "name": "Constant data rebuilt on every call",
+      "rationale": "The repeated construction wastes time and memory in code on a hot path.",
+      "remediation": "Create it once as a static readonly field, use Array.Empty, cache serialiser options or use CompositeFormat.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1825",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1861",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1863",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1869",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An array, option object or format template that never changes is created each time the code runs.",
+      "tags": [
+        "performance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0083",
+      "language": "csharp",
+      "name": "Logging done eagerly",
+      "rationale": "The formatting cost is paid on every call whether or not anyone reads the message.",
+      "remediation": "Use LoggerMessage source-generated methods, or guard expensive arguments with an IsEnabled check.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1848",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1873",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A log message is formatted, or its arguments computed, even when that log level is off.",
+      "tags": [
+        "performance",
+        "logging"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0084",
+      "language": "csharp",
+      "name": "Environment value read through a slower route",
+      "rationale": "Newer static properties return the value directly without allocating a helper object.",
+      "remediation": "Use Environment.ProcessId, Environment.ProcessPath or Environment.CurrentManagedThreadId.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1837",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1839",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1840",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Process or thread information is obtained through an object that is created on each call.",
+      "tags": [
+        "performance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0085",
+      "language": "csharp",
+      "name": "Unnecessary lookup before a dictionary or set change",
+      "rationale": "Each extra lookup repeats the hashing and search.",
+      "remediation": "Use TryGetValue, TryAdd, or call Remove and Add directly, and Dictionary methods rather than the Keys or Values collections.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1841",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1853",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1854",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1864",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1868",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code checks for a key or member first and then looks it up again, or removes or adds after a redundant test.",
+      "tags": [
+        "performance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0086",
+      "language": "csharp",
+      "name": "Unused or avoidable internal member",
+      "rationale": "Dead code costs memory and reading time, and unsealed types prevent optimisations.",
+      "remediation": "Remove the unused member, seal internal classes that are not inherited, and use literals or inline static initialisation.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1802",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1805",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1810",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1812",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1823",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1852",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1859",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2207",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A private field, internal class or initialisation is unused, redundant or could be sealed or concrete.",
+      "tags": [
+        "performance",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0087",
+      "language": "csharp",
+      "name": "Type shape causes avoidable cost",
+      "rationale": "Array properties copy on every read, unsealed attributes slow lookup and empty finalizers make objects live longer for no reason.",
+      "remediation": "Return a read-only collection or copy deliberately, seal attributes, prefer jagged arrays and delete empty finalizers.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1813",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1814",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1819",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1821",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1824",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A property returns an array, attributes are unsealed, rectangular arrays are used or a finalizer is empty.",
+      "tags": [
+        "performance",
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0088",
+      "language": "csharp",
+      "name": "Waiting on a single task or in an async method",
+      "rationale": "The wrapper adds overhead and does nothing a direct await would not.",
+      "remediation": "Await the single task directly, and add the Memory-based override when subclassing Stream.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1842",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1843",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "WhenAll or WaitAll is called with one task, or an async stream method lacks a memory-based override.",
+      "tags": [
+        "performance",
+        "async"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0089",
+      "language": "csharp",
+      "name": "String compared by culture where ordinal was meant",
+      "rationale": "The same code gives different answers on a machine with another culture, which breaks identifiers, keys and file names.",
+      "remediation": "Pass StringComparison.Ordinal or OrdinalIgnoreCase for technical strings, and a culture comparison only for text shown to people.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1307",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1309",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1310",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1862",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A string comparison depends on the current culture, or the comparison type is not stated.",
+      "tags": [
+        "globalization",
+        "strings"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0090",
+      "language": "csharp",
+      "name": "Culture not specified when formatting or changing case",
+      "rationale": "Dates, numbers and case rules vary by culture (the Turkish dotless i is the classic example), so output can change from machine to machine.",
+      "remediation": "Pass CultureInfo.InvariantCulture for data and an explicit culture for display, and normalise to upper case when comparing.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1304",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1305",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1308",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1311",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A conversion, format or case change relies on the current culture without saying so.",
+      "tags": [
+        "globalization",
+        "strings"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0091",
+      "language": "csharp",
+      "name": "User-visible text written into the code",
+      "rationale": "Hard-coded text cannot be translated without changing the code.",
+      "remediation": "Move the text to a resource file and load it through the resource manager.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1303",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A string literal that people will read is passed to a parameter that expects localised text.",
+      "tags": [
+        "globalization",
+        "localization"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0092",
+      "language": "csharp",
+      "name": "Identifier does not follow naming conventions",
+      "rationale": "Consistent names let readers predict what a member is and avoid clashes in other languages that consume the code.",
+      "remediation": "Rename it following the framework design guidelines for that kind of member.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1707",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1708",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1710",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1711",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1713",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1715",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1716",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1720",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1721",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1724",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1725",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A name uses underscores, wrong case, a misleading suffix or prefix, a keyword from another language, or repeats its type or namespace.",
+      "tags": [
+        "naming"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0093",
+      "language": "csharp",
+      "name": "API used where the platform may not support it",
+      "rationale": "On an unsupported platform it throws at run time, often only in production on another operating system.",
+      "remediation": "Guard the call with OperatingSystem.IsXxx checks, or mark the calling code with the matching platform attribute.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1416",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1418",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1422",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A call is made to an API that is only available on some operating systems or versions, without a guard.",
+      "tags": [
+        "interop",
+        "portability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0094",
+      "language": "csharp",
+      "name": "Native call declared unsafely or inefficiently",
+      "rationale": "Public imports let any caller reach native code, and unspecified string marshalling can corrupt text or leak memory.",
+      "remediation": "Keep imports internal in a native-methods class, state the string encoding, use SafeHandle and avoid StringBuilder parameters.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1401",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1060",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1417",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1419",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1420",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1421",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA1838",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2101",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A native import is public, marshals strings or handles in a risky way, or uses a type that does not marshal well.",
+      "tags": [
+        "interop"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 20,
+      "id": "DSO-CS-0095",
+      "language": "csharp",
+      "name": "Source-generated interop declaration problem",
+      "rationale": "Generated marshalling is faster and trim-safe, and unsupported shapes fail at compile time or at run time.",
+      "remediation": "Move to LibraryImport or GeneratedComInterface and fix any shape the generator reports as unsupported.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "SYSLIB1054",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1055",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1056",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1057",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1058",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1060",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1061",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1096",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1097",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1098",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "SYSLIB1099",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A native or COM declaration could use source generation, or uses it in a way the generator cannot support.",
+      "tags": [
+        "interop"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "id": "DSO-CS-0096",
+      "language": "csharp",
+      "name": "Documentation reference uses a prefix",
+      "rationale": "The prefix is unnecessary and makes the comment harder to read and maintain.",
+      "remediation": "Remove the prefix and let the compiler resolve the reference.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CA1200",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An XML documentation cref carries a type-kind prefix such as T: or M:.",
+      "tags": [
+        "documentation"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0097",
+      "language": "csharp",
+      "name": "Nullability contract mismatch between declarations",
+      "rationale": "A caller trusts one declaration and the implementation follows another, so null reaches code that assumed it never would.",
+      "remediation": "Make the annotations agree: widen the declaration to allow null, or ensure the implementation never accepts or returns null.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS8610",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8611",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8612",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8613",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8614",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8615",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8616",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8617",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8619",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8620",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8621",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8622",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8714",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8767",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8768",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8769",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8770",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An override, implementation, delegate or argument disagrees with the declaration it must match about whether null is allowed.",
+      "tags": [
+        "reliability",
+        "nullability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0098",
+      "language": "csharp",
+      "name": "Member promised non-null may be null on exit",
+      "rationale": "Callers skip null checks because of the promise and then fail.",
+      "remediation": "Assign a value on every path before returning, or relax the annotation.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS8774",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8776",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8777",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8762",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8763",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8764",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8765",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A member that is declared non-null, or marked as not-null after a call, may still be null when the method returns.",
+      "tags": [
+        "reliability",
+        "nullability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0099",
+      "language": "csharp",
+      "name": "Member hides an inherited member",
+      "rationale": "Calls through the base type reach the old member and through the derived type the new one, which surprises both readers and callers.",
+      "remediation": "Add override if replacing it was intended, new if hiding it was, or choose another name.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0108",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0114",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A member has the same name as an inherited one without saying whether it hides or overrides it.",
+      "tags": [
+        "maintainability",
+        "inheritance"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0100",
+      "language": "csharp",
+      "name": "Code can never run",
+      "rationale": "Unreachable code suggests the logic is not what the author intended and misleads readers.",
+      "remediation": "Remove it, or fix the control flow so it can be reached.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0162",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0164",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A statement follows a return, throw, break or an always-false condition, or a label is never used.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0101",
+      "language": "csharp",
+      "name": "Field is never assigned",
+      "rationale": "The code that reads it works on a value that is always zero or null.",
+      "remediation": "Assign the field, or remove it and the code that depends on it. If a framework sets it, say so with an attribute or a suppression and a reason.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0649",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A field is read but nothing ever assigns it, so it always has its default value.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0102",
+      "language": "csharp",
+      "name": "Event is declared but never used",
+      "rationale": "It is dead code and implies a notification that never happens.",
+      "remediation": "Remove it, or raise it where the notification should happen.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0067",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An event is declared and nothing raises or subscribes to it.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "id": "DSO-CS-0103",
+      "language": "csharp",
+      "name": "Duplicate using directive",
+      "rationale": "The second import does nothing the first does not, and it is usually left behind by a merge or a refactoring, which makes the list of dependencies harder to read.",
+      "remediation": "Delete the duplicate.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0105",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "The same namespace is imported twice.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0104",
+      "language": "csharp",
+      "name": "Type check or comparison that is always true or false",
+      "rationale": "The branch it controls either never runs or always runs, which hides the check the author wanted.",
+      "remediation": "Test the thing you meant to, or remove the redundant condition.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0183",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0184",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0472",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS1718",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8073",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type test, a null comparison against a value type, or a comparison of a variable with itself always gives the same result.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0105",
+      "language": "csharp",
+      "name": "Objects compared by reference unintentionally",
+      "rationale": "Two equal strings or boxed values from different sources compare as different.",
+      "remediation": "Compare with Equals, or cast both sides to the type that defines value equality.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0252",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0253",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Two values are compared with == where only one side has an equality operator, so the comparison tests whether they are the same object.",
+      "tags": [
+        "reliability",
+        "equality"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0106",
+      "language": "csharp",
+      "name": "Obsolete member used",
+      "rationale": "Obsolete members are scheduled for removal and often have known problems.",
+      "remediation": "Switch to the replacement named in the obsolescence message, or plan the migration.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0618",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0612",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code calls a member the author has marked obsolete.",
+      "tags": [
+        "maintainability",
+        "deprecated"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0107",
+      "language": "csharp",
+      "name": "Equals, GetHashCode or operators defined inconsistently",
+      "rationale": "Objects that are equal can produce different hash codes, so they are lost in dictionaries and sets.",
+      "remediation": "Override Equals and GetHashCode together and keep the operators consistent with them.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0659",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0660",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0661",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A type overrides Equals without GetHashCode, or defines == without Equals, or the other way round.",
+      "tags": [
+        "reliability",
+        "equality"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0108",
+      "language": "csharp",
+      "name": "Async method never awaits",
+      "rationale": "The caller expects asynchronous behaviour and may block or lose the work the author meant to defer.",
+      "remediation": "Add the await that was intended, or drop async and return the task directly.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS1998",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method is declared async but contains no await, so it runs synchronously.",
+      "tags": [
+        "reliability",
+        "async"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0109",
+      "language": "csharp",
+      "name": "Asynchronous call not awaited",
+      "rationale": "The work continues in the background with no way to see its result or its exception.",
+      "remediation": "Await the call, or store the task and handle its outcome deliberately.",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS4014",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method that returns a task is called and the task is neither awaited nor stored.",
+      "tags": [
+        "reliability",
+        "async"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0110",
+      "language": "csharp",
+      "name": "Switch does not cover every case",
+      "rationale": "An unhandled value throws or does nothing, typically after a new member is added.",
+      "remediation": "Add the missing cases, or a default that fails loudly.",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS8509",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8524",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A switch expression or an enum switch does not handle every value.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0111",
+      "language": "csharp",
+      "name": "Statement has no effect or looks like a typo",
+      "rationale": "The code does something other than what it reads as.",
+      "remediation": "Remove the stray semicolon, fix the assignment or comparison, and cast operands before combining them bitwise.",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS0642",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0665",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS1717",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0675",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An empty statement follows a condition, a variable is assigned to itself, an assignment sits where a comparison was intended, or a bitwise operation sign-extends a value.",
+      "tags": [
+        "reliability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0112",
+      "language": "csharp",
+      "name": "Unused local function or type parameter conflict",
+      "rationale": "Dead code and shadowed names make the code harder to read.",
+      "remediation": "Remove the unused function and rename the clashing type parameter.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS8321",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0693",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A local function is declared and never called, or a type parameter shares a name with one in the enclosing type.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0113",
+      "language": "csharp",
+      "name": "Incomplete XML documentation",
+      "rationale": "The documentation shown to callers is wrong or incomplete.",
+      "remediation": "Update the comment to match the signature.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS1572",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS1573",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS1574",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS1587",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A documentation comment names a parameter that does not exist or leaves one undocumented, or has a bad reference.",
+      "tags": [
+        "documentation"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "id": "DSO-CS-0114",
+      "language": "csharp",
+      "name": "Warning directive left in the code",
+      "rationale": "It makes every build print a warning that was meant to be temporary.",
+      "remediation": "Resolve what it points at and remove it.",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.3.0",
+      "sources": [
+        {
+          "ruleId": "CS1030",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A #warning directive is present.",
+      "tags": [
         "maintainability"
       ],
       "type": "code-smell"

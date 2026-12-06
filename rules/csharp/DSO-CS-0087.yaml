@@ -1,0 +1,20 @@
+id: DSO-CS-0087
+name: Type shape causes avoidable cost
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [performance, design]
+summary: A property returns an array, attributes are unsealed, rectangular arrays are used or a finalizer is empty.
+rationale: Array properties copy on every read, unsealed attributes slow lookup and empty finalizers make objects live longer
+  for no reason.
+remediation: Return a read-only collection or copy deliberately, seal attributes, prefer jagged arrays and delete empty
+  finalizers.
+sources:
+- {tool: roslyn, ruleId: CA1813}
+- {tool: roslyn, ruleId: CA1814}
+- {tool: roslyn, ruleId: CA1819}
+- {tool: roslyn, ruleId: CA1821}
+- {tool: roslyn, ruleId: CA1824}
+since: 0.3.0

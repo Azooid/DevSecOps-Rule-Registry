@@ -1,0 +1,20 @@
+id: DSO-CS-0052
+name: Message or format template does not match its arguments
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, logging]
+summary: A format string or logging template has placeholders that do not line up with the arguments, or is built dynamically.
+rationale: Mismatches throw at run time or print wrong text, and dynamic templates defeat structured logging and can be
+  abused for log forging.
+remediation: Use a constant template with named placeholders in the same number and order as the arguments.
+sources:
+- {tool: roslyn, ruleId: CA2241}
+- {tool: roslyn, ruleId: CA2017}
+- {tool: roslyn, ruleId: CA2023}
+- {tool: roslyn, ruleId: CA2253}
+- {tool: roslyn, ruleId: CA2254}
+- {tool: roslyn, ruleId: CA1727}
+since: 0.3.0

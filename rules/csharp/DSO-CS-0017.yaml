@@ -1,0 +1,20 @@
+id: DSO-CS-0017
+name: JSON deserialised with type names taken from the data
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 45
+status: active
+tags: [security, deserialization, json]
+summary: A JSON serialiser is allowed to create whatever type the incoming text names.
+rationale: Type-name handling lets a payload choose which class is built, which attackers use to run code through classes
+  whose constructors or setters have side effects.
+remediation: Turn type-name handling off, or restrict it with an explicit binder that lists the allowed types. Deserialise
+  untrusted data only into fixed, known types.
+sources:
+- {tool: roslyn, ruleId: CA2326}
+- {tool: roslyn, ruleId: CA2327}
+- {tool: roslyn, ruleId: CA2328}
+- {tool: roslyn, ruleId: CA2329}
+- {tool: roslyn, ruleId: CA2330}
+since: 0.3.0

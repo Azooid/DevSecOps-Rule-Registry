@@ -1,0 +1,14 @@
+id: DSO-CS-0059
+name: Public collection property is settable
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [design]
+summary: A collection-typed public property has a public setter.
+rationale: Callers can replace the collection wholesale, which bypasses any validation and breaks code holding the old instance.
+remediation: Make the setter private or remove it and let callers change the collection's contents.
+sources:
+- {tool: roslyn, ruleId: CA2227}
+since: 0.3.0

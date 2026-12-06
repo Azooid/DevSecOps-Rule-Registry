@@ -1,0 +1,14 @@
+id: DSO-CS-0045
+name: Stream read result ignored
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, io]
+summary: The number of bytes returned by Stream.Read is not used.
+rationale: Read may return fewer bytes than asked for, so code that assumes a full buffer processes stale or partial data.
+remediation: Use the returned count, or call ReadExactly when the full amount is required.
+sources:
+- {tool: roslyn, ruleId: CA2022}
+since: 0.3.0

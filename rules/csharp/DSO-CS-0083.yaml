@@ -1,0 +1,15 @@
+id: DSO-CS-0083
+name: Logging done eagerly
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [performance, logging]
+summary: A log message is formatted, or its arguments computed, even when that log level is off.
+rationale: The formatting cost is paid on every call whether or not anyone reads the message.
+remediation: Use LoggerMessage source-generated methods, or guard expensive arguments with an IsEnabled check.
+sources:
+- {tool: roslyn, ruleId: CA1848}
+- {tool: roslyn, ruleId: CA1873}
+since: 0.3.0

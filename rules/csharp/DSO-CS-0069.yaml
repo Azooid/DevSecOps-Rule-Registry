@@ -1,0 +1,24 @@
+id: DSO-CS-0069
+name: Public signature is awkward to call
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [design, api]
+summary: A public member has too many parameters, uses out or ref, exposes concrete collections, is write-only, or orders
+  its parameters unusually.
+rationale: Awkward signatures are hard to use correctly and hard to change later without breaking callers.
+remediation: Group parameters into a type, return a result instead of using out, expose interfaces such as IReadOnlyList<T>,
+  and place the CancellationToken last.
+sources:
+- {tool: roslyn, ruleId: CA1002}
+- {tool: roslyn, ruleId: CA1003}
+- {tool: roslyn, ruleId: CA1005}
+- {tool: roslyn, ruleId: CA1010}
+- {tool: roslyn, ruleId: CA1021}
+- {tool: roslyn, ruleId: CA1043}
+- {tool: roslyn, ruleId: CA1044}
+- {tool: roslyn, ruleId: CA1045}
+- {tool: roslyn, ruleId: CA1068}
+since: 0.3.0

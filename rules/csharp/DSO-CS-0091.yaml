@@ -1,0 +1,14 @@
+id: DSO-CS-0091
+name: User-visible text written into the code
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 10
+status: active
+tags: [globalization, localization]
+summary: A string literal that people will read is passed to a parameter that expects localised text.
+rationale: Hard-coded text cannot be translated without changing the code.
+remediation: Move the text to a resource file and load it through the resource manager.
+sources:
+- {tool: roslyn, ruleId: CA1303}
+since: 0.3.0

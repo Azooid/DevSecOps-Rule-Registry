@@ -1,0 +1,27 @@
+id: DSO-CS-0014
+name: User input reaches a sensitive operation unchecked
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 45
+status: active
+tags: [security, injection]
+summary: Data from outside the program flows into a query, command, path, redirect or similar operation without being validated
+  or escaped.
+rationale: 'Anything an attacker controls can change the meaning of the operation it reaches: run other commands, read other
+  files, redirect users, or script their browsers. These are among the most exploited weaknesses in web applications.'
+remediation: 'Validate input against what is allowed, then use the safe API for the job: parameters for queries, encoding
+  for output, fixed lists for paths and redirect targets. Never build the operation''s text from the input.'
+sources:
+- {tool: roslyn, ruleId: CA3001}
+- {tool: roslyn, ruleId: CA3002}
+- {tool: roslyn, ruleId: CA3003}
+- {tool: roslyn, ruleId: CA3005}
+- {tool: roslyn, ruleId: CA3006}
+- {tool: roslyn, ruleId: CA3007}
+- {tool: roslyn, ruleId: CA3008}
+- {tool: roslyn, ruleId: CA3009}
+- {tool: roslyn, ruleId: CA3010}
+- {tool: roslyn, ruleId: CA3011}
+- {tool: roslyn, ruleId: CA3012}
+since: 0.3.0

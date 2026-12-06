@@ -1,0 +1,18 @@
+id: DSO-CS-0020
+name: Weak key derivation
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 30
+status: active
+tags: [security, cryptography, passwords]
+summary: A key or password hash is derived with an obsolete method, a weak algorithm or too few iterations.
+rationale: Cheap derivation lets an attacker who obtains the output try billions of guesses per second.
+remediation: Use PBKDF2 with SHA-256 or stronger and a high, current iteration count (or a purpose-built password hash),
+  with a random salt for every secret.
+sources:
+- {tool: roslyn, ruleId: CA5373}
+- {tool: roslyn, ruleId: CA5379}
+- {tool: roslyn, ruleId: CA5387}
+- {tool: roslyn, ruleId: CA5388}
+since: 0.3.0

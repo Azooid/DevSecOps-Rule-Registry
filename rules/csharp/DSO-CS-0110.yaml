@@ -1,0 +1,15 @@
+id: DSO-CS-0110
+name: Switch does not cover every case
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability]
+summary: A switch expression or an enum switch does not handle every value.
+rationale: An unhandled value throws or does nothing, typically after a new member is added.
+remediation: Add the missing cases, or a default that fails loudly.
+sources:
+- {tool: roslyn, ruleId: CS8509}
+- {tool: roslyn, ruleId: CS8524}
+since: 0.3.0

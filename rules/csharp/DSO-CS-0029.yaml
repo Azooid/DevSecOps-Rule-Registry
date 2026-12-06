@@ -1,0 +1,17 @@
+id: DSO-CS-0029
+name: Cookie not marked secure or HTTP-only
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 10
+status: active
+tags: [security, web, cookies]
+summary: A cookie is sent without the Secure or HttpOnly flag.
+rationale: Without Secure the cookie travels over plain HTTP, and without HttpOnly page scripts can read it, so a single
+  script flaw can steal the session.
+remediation: Set Secure and HttpOnly on every cookie that carries a session or token, and SameSite where it fits the flow.
+sources:
+- {tool: roslyn, ruleId: CA5382}
+- {tool: roslyn, ruleId: CA5383}
+- {tool: roslyn, ruleId: CA5396}
+since: 0.3.0

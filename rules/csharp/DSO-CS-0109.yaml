@@ -1,0 +1,14 @@
+id: DSO-CS-0109
+name: Asynchronous call not awaited
+language: csharp
+type: bug
+severity: high
+effortMinutes: 10
+status: active
+tags: [reliability, async]
+summary: A method that returns a task is called and the task is neither awaited nor stored.
+rationale: The work continues in the background with no way to see its result or its exception.
+remediation: Await the call, or store the task and handle its outcome deliberately.
+sources:
+- {tool: roslyn, ruleId: CS4014}
+since: 0.3.0

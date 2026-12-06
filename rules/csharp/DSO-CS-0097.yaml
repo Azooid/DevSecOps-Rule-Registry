@@ -1,0 +1,33 @@
+id: DSO-CS-0097
+name: Nullability contract mismatch between declarations
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [reliability, nullability]
+summary: An override, implementation, delegate or argument disagrees with the declaration it must match about whether null
+  is allowed.
+rationale: A caller trusts one declaration and the implementation follows another, so null reaches code that assumed it
+  never would.
+remediation: 'Make the annotations agree: widen the declaration to allow null, or ensure the implementation never accepts
+  or returns null.'
+sources:
+- {tool: roslyn, ruleId: CS8610}
+- {tool: roslyn, ruleId: CS8611}
+- {tool: roslyn, ruleId: CS8612}
+- {tool: roslyn, ruleId: CS8613}
+- {tool: roslyn, ruleId: CS8614}
+- {tool: roslyn, ruleId: CS8615}
+- {tool: roslyn, ruleId: CS8616}
+- {tool: roslyn, ruleId: CS8617}
+- {tool: roslyn, ruleId: CS8619}
+- {tool: roslyn, ruleId: CS8620}
+- {tool: roslyn, ruleId: CS8621}
+- {tool: roslyn, ruleId: CS8622}
+- {tool: roslyn, ruleId: CS8714}
+- {tool: roslyn, ruleId: CS8767}
+- {tool: roslyn, ruleId: CS8768}
+- {tool: roslyn, ruleId: CS8769}
+- {tool: roslyn, ruleId: CS8770}
+since: 0.3.0

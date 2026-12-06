@@ -1,0 +1,15 @@
+id: DSO-CS-0100
+name: Code can never run
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, dead-code]
+summary: A statement follows a return, throw, break or an always-false condition, or a label is never used.
+rationale: Unreachable code suggests the logic is not what the author intended and misleads readers.
+remediation: Remove it, or fix the control flow so it can be reached.
+sources:
+- {tool: roslyn, ruleId: CS0162}
+- {tool: roslyn, ruleId: CS0164}
+since: 0.3.0

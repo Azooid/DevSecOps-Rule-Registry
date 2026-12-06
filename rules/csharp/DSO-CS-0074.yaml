@@ -1,0 +1,17 @@
+id: DSO-CS-0074
+name: Type or method too large or too tangled
+language: csharp
+type: code-smell
+severity: medium
+effortMinutes: 60
+status: active
+tags: [maintainability, complexity]
+summary: A class inherits too deeply or couples to too many types, or a method is too complex to follow.
+rationale: Large or intertwined code is hard to understand and test, and changes in one place keep breaking another.
+remediation: Split the class by responsibility, prefer composition to deep inheritance, and break up methods with many branches.
+sources:
+- {tool: roslyn, ruleId: CA1501}
+- {tool: roslyn, ruleId: CA1502}
+- {tool: roslyn, ruleId: CA1505}
+- {tool: roslyn, ruleId: CA1506}
+since: 0.3.0

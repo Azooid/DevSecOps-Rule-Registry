@@ -2,7 +2,7 @@
 
 The catalogue of rules the DevSecOps Control Center reports on: what each rule means, why it matters, how to fix it, how serious it is by default, and which tool diagnostics it covers. It is **MIT-licensed** and lives in its own repository so rules can be versioned, reviewed and reused independently of the platform. The platform includes it as a git submodule and pins an exact version.
 
-A *rule* here is a description plus a mapping, not analysis code. The tools (Roslyn analyzers, Gitleaks, NuGet audit) find problems; the registry says what each finding is. Analyzers we write ourselves come later and will report against the same ids.
+A *rule* here is a description plus a mapping, not analysis code. Related diagnostics are grouped under one rule when they are the same problem (for example the dozen insecure-deserialisation diagnostics), so a rule is a concept a person can reason about rather than one entry per tool id. The tools (Roslyn analyzers, Gitleaks, NuGet audit) find problems; the registry says what each finding is. Analyzers we write ourselves come later and will report against the same ids.
 
 ## Layout
 

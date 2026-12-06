@@ -17,4 +17,8 @@ remediation: |
 sources:
   - tool: roslyn
     ruleId: CS8602
+  - tool: roslyn
+    ruleId: CS8605
+  - tool: roslyn
+    ruleId: CS8629
 since: 0.1.0

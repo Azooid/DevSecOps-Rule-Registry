@@ -1,0 +1,20 @@
+id: DSO-CS-0071
+name: Assembly or attribute metadata missing
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [design, metadata]
+summary: An assembly lacks version or compliance attributes, or an attribute lacks the usage, accessors or message it should
+  carry.
+rationale: Consumers and tools rely on this metadata to judge compatibility and to find deprecation advice.
+remediation: Add the missing attribute and, for Obsolete, a message that says what to use instead.
+sources:
+- {tool: roslyn, ruleId: CA1014}
+- {tool: roslyn, ruleId: CA1016}
+- {tool: roslyn, ruleId: CA1017}
+- {tool: roslyn, ruleId: CA1018}
+- {tool: roslyn, ruleId: CA1019}
+- {tool: roslyn, ruleId: CA1041}
+since: 0.3.0

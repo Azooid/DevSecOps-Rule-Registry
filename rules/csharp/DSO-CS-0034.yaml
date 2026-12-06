@@ -1,0 +1,15 @@
+id: DSO-CS-0034
+name: Insecure randomness for a security decision
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 15
+status: active
+tags: [security, cryptography, randomness]
+summary: A general-purpose random number generator is used where values must be unpredictable.
+rationale: System.Random is seedable and predictable; tokens, keys and nonces built from it can be guessed.
+remediation: Use RandomNumberGenerator for anything security-related. Keep Random for simulations and shuffling where predictability
+  does not matter.
+sources:
+- {tool: roslyn, ruleId: CA5394}
+since: 0.3.0

@@ -1,0 +1,16 @@
+id: DSO-CS-0049
+name: Constant-expected argument not constant
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, performance]
+summary: An argument that must be a compile-time constant is not, or the attribute that marks such a parameter is misused.
+rationale: The optimiser relies on the value being constant; passing a variable can lose the optimisation or give wrong
+  results.
+remediation: Pass a literal or constant, and keep the attribute's bounds consistent with the parameter type.
+sources:
+- {tool: roslyn, ruleId: CA1856}
+- {tool: roslyn, ruleId: CA1857}
+since: 0.3.0

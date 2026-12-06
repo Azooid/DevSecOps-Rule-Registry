@@ -1,0 +1,21 @@
+id: DSO-CS-0070
+name: Member should be another kind of member
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [design, api]
+summary: A method acts like a property, a callback like an event, a static helper like a static class, or a type has no
+  members at all.
+rationale: Using the idiomatic kind of member makes the API predictable and lets tools such as data binding work with it.
+remediation: Convert the method to a property, expose an event, make holder classes static, and replace empty interfaces
+  with an attribute.
+sources:
+- {tool: roslyn, ruleId: CA1012}
+- {tool: roslyn, ruleId: CA1024}
+- {tool: roslyn, ruleId: CA1030}
+- {tool: roslyn, ruleId: CA1040}
+- {tool: roslyn, ruleId: CA1050}
+- {tool: roslyn, ruleId: CA1052}
+since: 0.3.0

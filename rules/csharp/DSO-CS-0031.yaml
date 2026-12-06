@@ -1,0 +1,16 @@
+id: DSO-CS-0031
+name: Cloud storage access signature too permissive
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 20
+status: active
+tags: [security, azure, storage]
+summary: A storage access signature is account-wide, allows plain HTTP or is not tied to a stored access policy.
+rationale: Account-wide or unrestricted signatures grant more than needed and cannot be revoked individually.
+remediation: Issue signatures scoped to one container or blob, HTTPS only, tied to a stored access policy that can be revoked.
+sources:
+- {tool: roslyn, ruleId: CA5375}
+- {tool: roslyn, ruleId: CA5376}
+- {tool: roslyn, ruleId: CA5377}
+since: 0.3.0

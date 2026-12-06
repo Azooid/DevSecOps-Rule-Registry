@@ -1,0 +1,17 @@
+id: DSO-CS-0113
+name: Incomplete XML documentation
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [documentation]
+summary: A documentation comment names a parameter that does not exist or leaves one undocumented, or has a bad reference.
+rationale: The documentation shown to callers is wrong or incomplete.
+remediation: Update the comment to match the signature.
+sources:
+- {tool: roslyn, ruleId: CS1572}
+- {tool: roslyn, ruleId: CS1573}
+- {tool: roslyn, ruleId: CS1574}
+- {tool: roslyn, ruleId: CS1587}
+since: 0.3.0

@@ -1,0 +1,17 @@
+id: DSO-CS-0022
+name: Secret key or certificate written into the code
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 60
+status: active
+tags: [security, cryptography, secret]
+summary: An encryption key or a certificate is a literal in the source.
+rationale: Anyone who can read the code or the compiled assembly can extract it, and it cannot be rotated without a new
+  release.
+remediation: Load keys and certificates from a secret store or protected configuration at run time, and rotate any key that
+  has already been committed.
+sources:
+- {tool: roslyn, ruleId: CA5390}
+- {tool: roslyn, ruleId: CA5403}
+since: 0.3.0

@@ -1,0 +1,20 @@
+id: DSO-CS-0068
+name: Member visibility or hiding is misleading
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [design, api]
+summary: A type hides a base member, exposes nested types, extends a discouraged base, or makes interface members hard to
+  call.
+rationale: Callers get a different member than they expect, and the public surface carries things that were meant to stay
+  internal.
+remediation: Rename or override instead of hiding, keep nested types private, and make interface members reachable.
+sources:
+- {tool: roslyn, ruleId: CA1033}
+- {tool: roslyn, ruleId: CA1034}
+- {tool: roslyn, ruleId: CA1058}
+- {tool: roslyn, ruleId: CA1061}
+- {tool: roslyn, ruleId: CA1070}
+since: 0.3.0

@@ -1,0 +1,16 @@
+id: DSO-CS-0041
+name: Library code does not use ConfigureAwait
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [reliability, async]
+summary: An awaited task in library code does not say whether to resume on the captured context.
+rationale: In a library, resuming on the caller's context is rarely wanted and can cause deadlocks when the caller blocks
+  on the result.
+remediation: Call ConfigureAwait(false) in library code that does not need the original context; application code can leave
+  it out.
+sources:
+- {tool: roslyn, ruleId: CA2007}
+since: 0.3.0

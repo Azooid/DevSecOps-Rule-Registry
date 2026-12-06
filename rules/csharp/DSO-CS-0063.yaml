@@ -1,0 +1,17 @@
+id: DSO-CS-0063
+name: Dynamic interface casting implemented incompletely
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [design, interop]
+summary: An interface marked for dynamic interface casting is missing members or declares instance members it cannot support.
+rationale: Casting at run time then fails or reaches members that do not exist.
+remediation: Implement every inherited member in the interface and declare only static members where the pattern requires
+  it.
+sources:
+- {tool: roslyn, ruleId: CA2256}
+- {tool: roslyn, ruleId: CA2257}
+- {tool: roslyn, ruleId: CA2258}
+since: 0.3.0

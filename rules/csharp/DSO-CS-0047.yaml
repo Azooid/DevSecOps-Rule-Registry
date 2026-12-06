@@ -1,0 +1,15 @@
+id: DSO-CS-0047
+name: Method result is ignored
+language: csharp
+type: bug
+severity: low
+effortMinutes: 10
+status: active
+tags: [reliability]
+summary: The return value of a method that returns a new value or a status is discarded.
+rationale: Methods such as string operations return a changed copy rather than altering the original, so ignoring the result
+  means nothing happened.
+remediation: Use the returned value, or assign it to a discard if ignoring it is deliberate.
+sources:
+- {tool: roslyn, ruleId: CA1806}
+since: 0.3.0

@@ -1,0 +1,21 @@
+id: DSO-CS-0086
+name: Unused or avoidable internal member
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [performance, maintainability]
+summary: A private field, internal class or initialisation is unused, redundant or could be sealed or concrete.
+rationale: Dead code costs memory and reading time, and unsealed types prevent optimisations.
+remediation: Remove the unused member, seal internal classes that are not inherited, and use literals or inline static initialisation.
+sources:
+- {tool: roslyn, ruleId: CA1802}
+- {tool: roslyn, ruleId: CA1805}
+- {tool: roslyn, ruleId: CA1810}
+- {tool: roslyn, ruleId: CA1812}
+- {tool: roslyn, ruleId: CA1823}
+- {tool: roslyn, ruleId: CA1852}
+- {tool: roslyn, ruleId: CA1859}
+- {tool: roslyn, ruleId: CA2207}
+since: 0.3.0

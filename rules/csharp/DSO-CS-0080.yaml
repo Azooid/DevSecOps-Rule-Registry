@@ -1,0 +1,14 @@
+id: DSO-CS-0080
+name: Sequence enumerated more than once
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [performance, reliability]
+summary: A deferred sequence is walked several times.
+rationale: Each pass repeats the work, and sources with side effects or changing data give different results each time.
+remediation: Materialise it once with ToList or ToArray, or restructure the code to walk it a single time.
+sources:
+- {tool: roslyn, ruleId: CA1851}
+since: 0.3.0

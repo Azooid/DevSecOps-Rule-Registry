@@ -1,0 +1,15 @@
+id: DSO-CS-0032
+name: Archive entry path used without checking
+language: csharp
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, files, zip-slip]
+summary: A file system path is built from an archive entry's name without checking where it ends up.
+rationale: An entry named with ../ segments can write outside the intended folder and overwrite program or system files.
+remediation: Resolve the full destination path and confirm it is inside the target folder before writing; reject entries
+  that are not.
+sources:
+- {tool: roslyn, ruleId: CA5389}
+since: 0.3.0

@@ -1,0 +1,16 @@
+id: DSO-CS-0028
+name: Web request or header validation switched off
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 15
+status: active
+tags: [security, web]
+summary: Request validation or HTTP header checking is disabled for the application or an endpoint.
+rationale: These checks block a class of script and header injection by default; turning them off moves that whole burden
+  onto code that usually does not carry it.
+remediation: Leave the checks on. Where one field legitimately needs markup, validate and sanitise that field specifically.
+sources:
+- {tool: roslyn, ruleId: CA5363}
+- {tool: roslyn, ruleId: CA5365}
+since: 0.3.0

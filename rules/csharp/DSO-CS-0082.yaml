@@ -1,0 +1,17 @@
+id: DSO-CS-0082
+name: Constant data rebuilt on every call
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [performance]
+summary: An array, option object or format template that never changes is created each time the code runs.
+rationale: The repeated construction wastes time and memory in code on a hot path.
+remediation: Create it once as a static readonly field, use Array.Empty, cache serialiser options or use CompositeFormat.
+sources:
+- {tool: roslyn, ruleId: CA1825}
+- {tool: roslyn, ruleId: CA1861}
+- {tool: roslyn, ruleId: CA1863}
+- {tool: roslyn, ruleId: CA1869}
+since: 0.3.0

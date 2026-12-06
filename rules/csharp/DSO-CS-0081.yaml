@@ -1,0 +1,37 @@
+id: DSO-CS-0081
+name: Allocation avoided by a span or char overload
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [performance]
+summary: A string, array or stream call allocates where a span, character or memory overload does the same work without
+  it.
+rationale: The extra allocations add garbage-collector pressure in code that runs often.
+remediation: Use the AsSpan, char, Memory or static HashData overload, or the generated regex helpers.
+sources:
+- {tool: roslyn, ruleId: CA1830}
+- {tool: roslyn, ruleId: CA1831}
+- {tool: roslyn, ruleId: CA1832}
+- {tool: roslyn, ruleId: CA1833}
+- {tool: roslyn, ruleId: CA1834}
+- {tool: roslyn, ruleId: CA1835}
+- {tool: roslyn, ruleId: CA1844}
+- {tool: roslyn, ruleId: CA1845}
+- {tool: roslyn, ruleId: CA1846}
+- {tool: roslyn, ruleId: CA1847}
+- {tool: roslyn, ruleId: CA1850}
+- {tool: roslyn, ruleId: CA1855}
+- {tool: roslyn, ruleId: CA1858}
+- {tool: roslyn, ruleId: CA1865}
+- {tool: roslyn, ruleId: CA1866}
+- {tool: roslyn, ruleId: CA1867}
+- {tool: roslyn, ruleId: CA1870}
+- {tool: roslyn, ruleId: CA1872}
+- {tool: roslyn, ruleId: CA1874}
+- {tool: roslyn, ruleId: CA1875}
+- {tool: roslyn, ruleId: CA1514}
+- {tool: roslyn, ruleId: CA1516}
+- {tool: roslyn, ruleId: SYSLIB1045}
+since: 0.3.0

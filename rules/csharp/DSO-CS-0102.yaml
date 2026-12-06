@@ -1,0 +1,14 @@
+id: DSO-CS-0102
+name: Event is declared but never used
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, dead-code]
+summary: An event is declared and nothing raises or subscribes to it.
+rationale: It is dead code and implies a notification that never happens.
+remediation: Remove it, or raise it where the notification should happen.
+sources:
+- {tool: roslyn, ruleId: CS0067}
+since: 0.3.0

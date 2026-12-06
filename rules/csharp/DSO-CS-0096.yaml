@@ -1,0 +1,14 @@
+id: DSO-CS-0096
+name: Documentation reference uses a prefix
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 2
+status: active
+tags: [documentation]
+summary: 'An XML documentation cref carries a type-kind prefix such as T: or M:.'
+rationale: The prefix is unnecessary and makes the comment harder to read and maintain.
+remediation: Remove the prefix and let the compiler resolve the reference.
+sources:
+- {tool: roslyn, ruleId: CA1200}
+since: 0.3.0

@@ -1,0 +1,19 @@
+id: DSO-CS-0090
+name: Culture not specified when formatting or changing case
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [globalization, strings]
+summary: A conversion, format or case change relies on the current culture without saying so.
+rationale: Dates, numbers and case rules vary by culture (the Turkish dotless i is the classic example), so output can change
+  from machine to machine.
+remediation: Pass CultureInfo.InvariantCulture for data and an explicit culture for display, and normalise to upper case
+  when comparing.
+sources:
+- {tool: roslyn, ruleId: CA1304}
+- {tool: roslyn, ruleId: CA1305}
+- {tool: roslyn, ruleId: CA1308}
+- {tool: roslyn, ruleId: CA1311}
+since: 0.3.0

@@ -25,4 +25,8 @@ sources:
     ruleId: CS8604
   - tool: roslyn
     ruleId: CS8625
+  - tool: roslyn
+    ruleId: CS8606
+  - tool: roslyn
+    ruleId: CS8607
 since: 0.1.0

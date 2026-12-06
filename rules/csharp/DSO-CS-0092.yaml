@@ -1,0 +1,25 @@
+id: DSO-CS-0092
+name: Identifier does not follow naming conventions
+language: csharp
+type: code-smell
+severity: info
+effortMinutes: 5
+status: active
+tags: [naming]
+summary: A name uses underscores, wrong case, a misleading suffix or prefix, a keyword from another language, or repeats
+  its type or namespace.
+rationale: Consistent names let readers predict what a member is and avoid clashes in other languages that consume the code.
+remediation: Rename it following the framework design guidelines for that kind of member.
+sources:
+- {tool: roslyn, ruleId: CA1707}
+- {tool: roslyn, ruleId: CA1708}
+- {tool: roslyn, ruleId: CA1710}
+- {tool: roslyn, ruleId: CA1711}
+- {tool: roslyn, ruleId: CA1713}
+- {tool: roslyn, ruleId: CA1715}
+- {tool: roslyn, ruleId: CA1716}
+- {tool: roslyn, ruleId: CA1720}
+- {tool: roslyn, ruleId: CA1721}
+- {tool: roslyn, ruleId: CA1724}
+- {tool: roslyn, ruleId: CA1725}
+since: 0.3.0

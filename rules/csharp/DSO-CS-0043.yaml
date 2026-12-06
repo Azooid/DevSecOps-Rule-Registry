@@ -1,0 +1,15 @@
+id: DSO-CS-0043
+name: Method calls itself without an end
+language: csharp
+type: bug
+severity: high
+effortMinutes: 15
+status: active
+tags: [reliability]
+summary: A method or property calls itself on every path.
+rationale: It never returns and ends with a stack overflow that crashes the process.
+remediation: Give the recursion a stopping condition, or call the intended member (often the base version or a different
+  field).
+sources:
+- {tool: roslyn, ruleId: CA2011}
+since: 0.3.0

@@ -1,0 +1,16 @@
+id: DSO-CS-0021
+name: Weak asymmetric cryptography
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 30
+status: active
+tags: [security, cryptography]
+summary: The code uses the DSA algorithm or an RSA key that is too short.
+rationale: Short RSA keys can be factored with realistic effort and DSA has been retired by standards bodies, so signatures
+  and encrypted data protect less than they appear to.
+remediation: Use RSA with at least a 2048-bit key (preferably 3072) or an elliptic-curve algorithm such as ECDSA.
+sources:
+- {tool: roslyn, ruleId: CA5384}
+- {tool: roslyn, ruleId: CA5385}
+since: 0.3.0

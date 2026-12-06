@@ -1,0 +1,15 @@
+id: DSO-CS-0054
+name: Constructor calls an overridable member
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [reliability, design]
+summary: A constructor calls a virtual member of its own class.
+rationale: The override in a derived class runs before the derived constructor has initialised its state, so it sees default
+  values.
+remediation: Do the work in a non-virtual method, seal the member, or move the initialisation out of the constructor.
+sources:
+- {tool: roslyn, ruleId: CA2214}
+since: 0.3.0

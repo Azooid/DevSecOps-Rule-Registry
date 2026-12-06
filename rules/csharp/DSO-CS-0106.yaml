@@ -1,0 +1,15 @@
+id: DSO-CS-0106
+name: Obsolete member used
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [maintainability, deprecated]
+summary: Code calls a member the author has marked obsolete.
+rationale: Obsolete members are scheduled for removal and often have known problems.
+remediation: Switch to the replacement named in the obsolescence message, or plan the migration.
+sources:
+- {tool: roslyn, ruleId: CS0618}
+- {tool: roslyn, ruleId: CS0612}
+since: 0.3.0

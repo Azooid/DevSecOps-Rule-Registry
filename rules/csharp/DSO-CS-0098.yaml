@@ -1,0 +1,20 @@
+id: DSO-CS-0098
+name: Member promised non-null may be null on exit
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [reliability, nullability]
+summary: A member that is declared non-null, or marked as not-null after a call, may still be null when the method returns.
+rationale: Callers skip null checks because of the promise and then fail.
+remediation: Assign a value on every path before returning, or relax the annotation.
+sources:
+- {tool: roslyn, ruleId: CS8774}
+- {tool: roslyn, ruleId: CS8776}
+- {tool: roslyn, ruleId: CS8777}
+- {tool: roslyn, ruleId: CS8762}
+- {tool: roslyn, ruleId: CS8763}
+- {tool: roslyn, ruleId: CS8764}
+- {tool: roslyn, ruleId: CS8765}
+since: 0.3.0

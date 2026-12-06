@@ -1,0 +1,18 @@
+id: DSO-CS-0067
+name: Exception type or throw site breaks conventions
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [design, exceptions]
+summary: An exception type lacks the standard constructors or is not public, or an exception is raised in a place callers
+  do not expect.
+rationale: Tools and callers that create or catch exceptions by convention fail on types that do not follow it.
+remediation: Provide the standard constructors, make exception types public, and keep throws out of Equals, GetHashCode,
+  ToString, finalizers and static constructors.
+sources:
+- {tool: roslyn, ruleId: CA1032}
+- {tool: roslyn, ruleId: CA1064}
+- {tool: roslyn, ruleId: CA1065}
+since: 0.3.0

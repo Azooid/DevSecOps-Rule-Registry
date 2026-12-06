@@ -1,0 +1,15 @@
+id: DSO-CS-0036
+name: Sealed-method hole through a private interface
+language: csharp
+type: vulnerability
+severity: low
+effortMinutes: 15
+status: active
+tags: [security, design]
+summary: A public method implements a private interface without being sealed.
+rationale: A derived class can override the method and change behaviour that other code relied on, bypassing the checks
+  the base class intended.
+remediation: Seal the method, or make the type sealed.
+sources:
+- {tool: roslyn, ruleId: CA2119}
+since: 0.3.0

@@ -1,0 +1,19 @@
+id: DSO-CS-0019
+name: Dangerous action allowed during deserialisation
+language: csharp
+type: vulnerability
+severity: medium
+effortMinutes: 40
+status: active
+tags: [security, deserialization]
+summary: A deserialisation callback calls a risky method, a serialisable type holds a pointer, or the object graph can contain
+  a reference cycle.
+rationale: Deserialisation runs code on data the program did not create. Callbacks that do real work, and graphs that can
+  loop, give attackers more to build on and can crash the process.
+remediation: Keep deserialisation callbacks free of side effects, do not serialise pointers, and break reference cycles
+  in the data model.
+sources:
+- {tool: roslyn, ruleId: CA5360}
+- {tool: roslyn, ruleId: CA5362}
+- {tool: roslyn, ruleId: CA5367}
+since: 0.3.0

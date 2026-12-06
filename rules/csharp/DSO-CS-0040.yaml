@@ -1,0 +1,21 @@
+id: DSO-CS-0040
+name: Awaited task configured or used incorrectly
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [reliability, async]
+summary: A task is created or consumed in a way that can pick the wrong scheduler, mishandle a ValueTask, or block an async
+  method.
+rationale: A wrong scheduler can run work on the UI or a request context and deadlock; a ValueTask used twice or not awaited
+  gives wrong or undefined results.
+remediation: Pass an explicit scheduler when creating tasks, await a ValueTask once, and prefer the async versions of calls
+  inside async methods.
+sources:
+- {tool: roslyn, ruleId: CA2008}
+- {tool: roslyn, ruleId: CA2012}
+- {tool: roslyn, ruleId: CA2024}
+- {tool: roslyn, ruleId: CA1849}
+- {tool: roslyn, ruleId: CA2261}
+since: 0.3.0

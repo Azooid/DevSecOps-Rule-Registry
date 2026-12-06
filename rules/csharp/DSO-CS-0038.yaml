@@ -1,0 +1,19 @@
+id: DSO-CS-0038
+name: IDisposable pattern implemented incorrectly
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 20
+status: active
+tags: [reliability, resources]
+summary: A type implements disposal in a way that skips the base class, the finalizer suppression, or the standard pattern.
+rationale: A broken pattern leaks the resources of the base class, runs finalizers needlessly, or lets a double dispose
+  throw.
+remediation: Follow the standard Dispose(bool) pattern, call the base Dispose, and call GC.SuppressFinalize when the type
+  has a finalizer.
+sources:
+- {tool: roslyn, ruleId: CA1063}
+- {tool: roslyn, ruleId: CA1816}
+- {tool: roslyn, ruleId: CA2215}
+- {tool: roslyn, ruleId: CA2216}
+since: 0.3.0
