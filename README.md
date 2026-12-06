@@ -11,6 +11,7 @@ rules/<area>/<id>.yaml     one rule per file; the file name is the rule id
 schema/rule.schema.json    the shape every rule must have
 aliases.yaml               SARIF tool names that are really a registry tool (for example the C# compiler's SARIF name is roslyn)
 bundle/rules.json          the release bundle, committed, with its .sha256; the platform embeds this file
+TODO-csharp.md            what is not mapped yet (compiler warnings, other analyzer packs) and what to verify
 tools/rules.py             validate the rules, build the bundle, check it is current
 tools/test_rules.py        tests for the validator and the bundle
 VERSION                    registry version (semver)
