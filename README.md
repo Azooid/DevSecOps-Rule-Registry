@@ -25,6 +25,7 @@ name: Method does not use instance state
 language: csharp               # csharp | any
 type: code-smell               # bug | code-smell | vulnerability | hotspot | secret | dependency
 severity: low                  # info | low | medium | high | critical (the default; a profile may override it)
+enabledByDefault: true         # false: off until a repository or profile switches it on; its findings are not recorded meanwhile
 severityFrom: registry         # registry (default) | tool: each finding keeps the severity its tool or advisory gave it
 effortMinutes: 5               # typical time to fix one occurrence
 status: active                 # active | deprecated (a deprecated rule names replacedBy)

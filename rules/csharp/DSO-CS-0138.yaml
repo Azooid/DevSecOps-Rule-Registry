@@ -1,0 +1,22 @@
+id: DSO-CS-0138
+name: Method is longer than a fixed number of lines
+language: csharp
+type: code-smell
+severity: low
+enabledByDefault: false
+effortMinutes: 30
+status: active
+tags: [maintainability, style]
+summary: A method has more lines than a fixed limit, whatever it does.
+rationale: |
+  Length is a rough sign that a method does several things. As a rule on its own it is noisy: a long method that is a flat list of
+  steps, a table or a generated body is no harder to read than a short one, and a fixed limit flags it anyway. On an existing
+  codebase it can report hundreds of methods at once and bury findings that point at real defects.
+remediation: |
+  Extract each distinct step into a named method, or move data into a table. Leave long but flat methods as they are. This rule is off
+  by default; switch it on for a repository (or a shared profile) that wants a hard limit, and note that the cyclomatic complexity
+  rule is a better measure of a method that is hard to follow.
+sources:
+  - tool: roslyn
+    ruleId: MA0051
+since: 0.5.0

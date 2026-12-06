@@ -155,6 +155,7 @@ def build_bundle(rules, registry_version, aliases=None):
         item = {k: rule[k] for k in sorted(rule)}
         # The default is written out, so a consumer never has to know it.
         item.setdefault('severityFrom', 'registry')
+        item.setdefault('enabledByDefault', True)
         items.append(dict(sorted(item.items())))
         for source in rule['sources']:
             index[f'{source["tool"]}:{source["ruleId"]}'] = rule['id']

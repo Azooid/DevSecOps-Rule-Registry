@@ -454,7 +454,7 @@
     "roslyn:MA0047": "DSO-CS-0126",
     "roslyn:MA0048": "DSO-CS-0126",
     "roslyn:MA0049": "DSO-CS-0126",
-    "roslyn:MA0051": "DSO-CS-0074",
+    "roslyn:MA0051": "DSO-CS-0138",
     "roslyn:MA0054": "DSO-CS-0051",
     "roslyn:MA0060": "DSO-CS-0047",
     "roslyn:MA0061": "DSO-CS-0135",
@@ -561,11 +561,12 @@
     "roslyn:VSTHRD200": "DSO-CS-0118",
     "trivy:*": "DSO-DEP-0001"
   },
-  "registryVersion": "0.4.0",
-  "ruleCount": 139,
+  "registryVersion": "0.5.0",
+  "ruleCount": 140,
   "rules": [
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0001",
       "language": "csharp",
       "name": "Method does not use instance state",
@@ -590,6 +591,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0002",
       "language": "csharp",
       "name": "Static member declared on a generic type",
@@ -614,6 +616,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0003",
       "language": "csharp",
       "name": "Public or protected instance field",
@@ -639,6 +642,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0004",
       "language": "csharp",
       "name": "Possible null dereference",
@@ -671,6 +675,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0005",
       "language": "csharp",
       "name": "Null used where a non-null value is required",
@@ -719,6 +724,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0006",
       "language": "csharp",
       "name": "Non-nullable member is not initialised",
@@ -743,6 +749,7 @@
     },
     {
       "effortMinutes": 2,
+      "enabledByDefault": true,
       "id": "DSO-CS-0007",
       "language": "csharp",
       "name": "Local variable is never used",
@@ -771,6 +778,7 @@
     },
     {
       "effortMinutes": 2,
+      "enabledByDefault": true,
       "id": "DSO-CS-0008",
       "language": "csharp",
       "name": "Private field is never used",
@@ -799,6 +807,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0009",
       "language": "csharp",
       "name": "SQL command built from a string",
@@ -827,6 +836,7 @@
     },
     {
       "effortMinutes": 60,
+      "enabledByDefault": true,
       "id": "DSO-CS-0010",
       "language": "csharp",
       "name": "Weak or broken cryptographic algorithm",
@@ -855,6 +865,7 @@
     },
     {
       "effortMinutes": 60,
+      "enabledByDefault": true,
       "id": "DSO-CS-0011",
       "language": "csharp",
       "name": "Deserialisation of untrusted data into arbitrary types",
@@ -918,6 +929,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0012",
       "language": "csharp",
       "name": "TLS certificate validation is switched off",
@@ -947,6 +959,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0013",
       "language": "csharp",
       "name": "Public member has no documentation comment",
@@ -979,6 +992,7 @@
     },
     {
       "effortMinutes": 45,
+      "enabledByDefault": true,
       "id": "DSO-CS-0014",
       "language": "csharp",
       "name": "User input reaches a sensitive operation unchecked",
@@ -1043,6 +1057,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0015",
       "language": "csharp",
       "name": "Error details exposed to the caller",
@@ -1067,6 +1082,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0016",
       "language": "csharp",
       "name": "XML processed in a way that allows external entities",
@@ -1128,6 +1144,7 @@
     },
     {
       "effortMinutes": 45,
+      "enabledByDefault": true,
       "id": "DSO-CS-0017",
       "language": "csharp",
       "name": "JSON deserialised with type names taken from the data",
@@ -1169,6 +1186,7 @@
     },
     {
       "effortMinutes": 45,
+      "enabledByDefault": true,
       "id": "DSO-CS-0018",
       "language": "csharp",
       "name": "DataSet or DataTable read from untrusted data",
@@ -1226,6 +1244,7 @@
     },
     {
       "effortMinutes": 40,
+      "enabledByDefault": true,
       "id": "DSO-CS-0019",
       "language": "csharp",
       "name": "Dangerous action allowed during deserialisation",
@@ -1258,6 +1277,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0020",
       "language": "csharp",
       "name": "Weak key derivation",
@@ -1295,6 +1315,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0021",
       "language": "csharp",
       "name": "Weak asymmetric cryptography",
@@ -1323,6 +1344,7 @@
     },
     {
       "effortMinutes": 60,
+      "enabledByDefault": true,
       "id": "DSO-CS-0022",
       "language": "csharp",
       "name": "Secret key or certificate written into the code",
@@ -1352,6 +1374,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0023",
       "language": "csharp",
       "name": "Cipher used in a risky way",
@@ -1384,6 +1407,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0024",
       "language": "csharp",
       "name": "Deprecated or hard-coded TLS protocol versions",
@@ -1428,6 +1452,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0025",
       "language": "csharp",
       "name": "Certificate revocation checking disabled",
@@ -1456,6 +1481,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0026",
       "language": "csharp",
       "name": "Certificate added to the trusted root store",
@@ -1484,6 +1510,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0027",
       "language": "csharp",
       "name": "Cross-site request forgery protection missing",
@@ -1521,6 +1548,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0028",
       "language": "csharp",
       "name": "Web request or header validation switched off",
@@ -1549,6 +1577,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0029",
       "language": "csharp",
       "name": "Cookie not marked secure or HTTP-only",
@@ -1582,6 +1611,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0030",
       "language": "csharp",
       "name": "Token validation weakened",
@@ -1610,6 +1640,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0031",
       "language": "csharp",
       "name": "Cloud storage access signature too permissive",
@@ -1643,6 +1674,7 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-CS-0032",
       "language": "csharp",
       "name": "Archive entry path used without checking",
@@ -1668,6 +1700,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0033",
       "language": "csharp",
       "name": "Native library search path not restricted",
@@ -1696,6 +1729,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0034",
       "language": "csharp",
       "name": "Insecure randomness for a security decision",
@@ -1721,6 +1755,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0035",
       "language": "csharp",
       "name": "Catching corrupted state exceptions",
@@ -1745,6 +1780,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0036",
       "language": "csharp",
       "name": "Sealed-method hole through a private interface",
@@ -1769,6 +1805,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0037",
       "language": "csharp",
       "name": "Disposable object not disposed",
@@ -1821,6 +1858,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0038",
       "language": "csharp",
       "name": "IDisposable pattern implemented incorrectly",
@@ -1905,6 +1943,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0039",
       "language": "csharp",
       "name": "Lock taken on a shared object",
@@ -1937,6 +1976,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0040",
       "language": "csharp",
       "name": "Awaited task configured or used incorrectly",
@@ -1993,6 +2033,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0041",
       "language": "csharp",
       "name": "Library code does not use ConfigureAwait",
@@ -2021,6 +2062,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0042",
       "language": "csharp",
       "name": "Cancellation token not passed on",
@@ -2045,6 +2087,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0043",
       "language": "csharp",
       "name": "Method calls itself without an end",
@@ -2068,6 +2111,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0044",
       "language": "csharp",
       "name": "stackalloc inside a loop",
@@ -2092,6 +2136,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0045",
       "language": "csharp",
       "name": "Stream read result ignored",
@@ -2116,6 +2161,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0046",
       "language": "csharp",
       "name": "Sequence cast to an incompatible type",
@@ -2140,6 +2186,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0047",
       "language": "csharp",
       "name": "Method result is ignored",
@@ -2167,6 +2214,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0048",
       "language": "csharp",
       "name": "Thread-static field misused",
@@ -2207,6 +2255,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0049",
       "language": "csharp",
       "name": "Constant-expected argument not constant",
@@ -2235,6 +2284,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0050",
       "language": "csharp",
       "name": "Framework call given wrong arguments",
@@ -2290,6 +2340,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0051",
       "language": "csharp",
       "name": "Exception thrown or rethrown incorrectly",
@@ -2354,6 +2405,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0052",
       "language": "csharp",
       "name": "Message or format template does not match its arguments",
@@ -2418,6 +2470,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0053",
       "language": "csharp",
       "name": "Value assigned to itself",
@@ -2449,6 +2502,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0054",
       "language": "csharp",
       "name": "Constructor calls an overridable member",
@@ -2473,6 +2527,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0055",
       "language": "csharp",
       "name": "Value compared in a way that does not work",
@@ -2512,6 +2567,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0056",
       "language": "csharp",
       "name": "Operator overloads incomplete",
@@ -2539,6 +2595,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0057",
       "language": "csharp",
       "name": "Equality or comparison contract incomplete",
@@ -2583,6 +2640,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0058",
       "language": "csharp",
       "name": "Serialisation attributes missing",
@@ -2611,6 +2669,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0059",
       "language": "csharp",
       "name": "Public collection property is settable",
@@ -2634,6 +2693,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0060",
       "language": "csharp",
       "name": "Mutable public static field",
@@ -2658,6 +2718,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0061",
       "language": "csharp",
       "name": "Address passed or exposed as a string",
@@ -2694,6 +2755,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0062",
       "language": "csharp",
       "name": "Attribute does not do what it suggests",
@@ -2725,6 +2787,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0063",
       "language": "csharp",
       "name": "Dynamic interface casting implemented incompletely",
@@ -2757,6 +2820,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0064",
       "language": "csharp",
       "name": "A simpler or safer framework call exists",
@@ -2788,6 +2852,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0065",
       "language": "csharp",
       "name": "Enum declared in a misleading way",
@@ -2836,6 +2901,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0066",
       "language": "csharp",
       "name": "Catch block swallows every exception",
@@ -2864,6 +2930,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0067",
       "language": "csharp",
       "name": "Exception type or throw site breaks conventions",
@@ -2912,6 +2979,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0068",
       "language": "csharp",
       "name": "Member visibility or hiding is misleading",
@@ -2952,6 +3020,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0069",
       "language": "csharp",
       "name": "Public signature is awkward to call",
@@ -3012,6 +3081,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0070",
       "language": "csharp",
       "name": "Member should be another kind of member",
@@ -3056,6 +3126,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0071",
       "language": "csharp",
       "name": "Assembly or attribute metadata missing",
@@ -3100,6 +3171,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0072",
       "language": "csharp",
       "name": "Public method does not validate its arguments",
@@ -3124,6 +3196,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0073",
       "language": "csharp",
       "name": "Public types should be internal",
@@ -3148,6 +3221,7 @@
     },
     {
       "effortMinutes": 60,
+      "enabledByDefault": true,
       "id": "DSO-CS-0074",
       "language": "csharp",
       "name": "Type or method too large or too tangled",
@@ -3172,10 +3246,6 @@
         {
           "ruleId": "CA1506",
           "tool": "roslyn"
-        },
-        {
-          "ruleId": "MA0051",
-          "tool": "roslyn"
         }
       ],
       "status": "active",
@@ -3188,6 +3258,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0075",
       "language": "csharp",
       "name": "Name written as a string literal",
@@ -3211,6 +3282,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0076",
       "language": "csharp",
       "name": "Conditional code that can never change outcome",
@@ -3235,6 +3307,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0077",
       "language": "csharp",
       "name": "Throw helper available",
@@ -3278,6 +3351,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0078",
       "language": "csharp",
       "name": "Code metrics configuration invalid",
@@ -3302,6 +3376,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0079",
       "language": "csharp",
       "name": "Collection size or emptiness checked the slow way",
@@ -3349,6 +3424,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0080",
       "language": "csharp",
       "name": "Sequence enumerated more than once",
@@ -3373,6 +3449,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0081",
       "language": "csharp",
       "name": "Allocation avoided by a span or char overload",
@@ -3484,6 +3561,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0082",
       "language": "csharp",
       "name": "Constant data rebuilt on every call",
@@ -3523,6 +3601,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0083",
       "language": "csharp",
       "name": "Logging done eagerly",
@@ -3551,6 +3630,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0084",
       "language": "csharp",
       "name": "Environment value read through a slower route",
@@ -3582,6 +3662,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0085",
       "language": "csharp",
       "name": "Unnecessary lookup before a dictionary or set change",
@@ -3621,6 +3702,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0086",
       "language": "csharp",
       "name": "Unused or avoidable internal member",
@@ -3673,6 +3755,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0087",
       "language": "csharp",
       "name": "Type shape causes avoidable cost",
@@ -3713,6 +3796,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0088",
       "language": "csharp",
       "name": "Waiting on a single task or in an async method",
@@ -3741,6 +3825,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0089",
       "language": "csharp",
       "name": "String compared by culture where ordinal was meant",
@@ -3801,6 +3886,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0090",
       "language": "csharp",
       "name": "Culture not specified when formatting or changing case",
@@ -3841,6 +3927,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0091",
       "language": "csharp",
       "name": "User-visible text written into the code",
@@ -3865,6 +3952,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0092",
       "language": "csharp",
       "name": "Identifier does not follow naming conventions",
@@ -3928,6 +4016,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0093",
       "language": "csharp",
       "name": "API used where the platform may not support it",
@@ -3960,6 +4049,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0094",
       "language": "csharp",
       "name": "Native call declared unsafely or inefficiently",
@@ -4011,6 +4101,7 @@
     },
     {
       "effortMinutes": 20,
+      "enabledByDefault": true,
       "id": "DSO-CS-0095",
       "language": "csharp",
       "name": "Source-generated interop declaration problem",
@@ -4074,6 +4165,7 @@
     },
     {
       "effortMinutes": 2,
+      "enabledByDefault": true,
       "id": "DSO-CS-0096",
       "language": "csharp",
       "name": "Documentation reference uses a prefix",
@@ -4097,6 +4189,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0097",
       "language": "csharp",
       "name": "Nullability contract mismatch between declarations",
@@ -4185,6 +4278,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0098",
       "language": "csharp",
       "name": "Member promised non-null may be null on exit",
@@ -4233,6 +4327,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0099",
       "language": "csharp",
       "name": "Member hides an inherited member",
@@ -4261,6 +4356,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0100",
       "language": "csharp",
       "name": "Code can never run",
@@ -4289,6 +4385,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0101",
       "language": "csharp",
       "name": "Field is never assigned",
@@ -4312,6 +4409,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0102",
       "language": "csharp",
       "name": "Event is declared but never used",
@@ -4336,6 +4434,7 @@
     },
     {
       "effortMinutes": 2,
+      "enabledByDefault": true,
       "id": "DSO-CS-0103",
       "language": "csharp",
       "name": "Duplicate using directive",
@@ -4359,6 +4458,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0104",
       "language": "csharp",
       "name": "Type check or comparison that is always true or false",
@@ -4402,6 +4502,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0105",
       "language": "csharp",
       "name": "Objects compared by reference unintentionally",
@@ -4430,6 +4531,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0106",
       "language": "csharp",
       "name": "Obsolete member used",
@@ -4458,6 +4560,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0107",
       "language": "csharp",
       "name": "Equals, GetHashCode or operators defined inconsistently",
@@ -4522,6 +4625,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0108",
       "language": "csharp",
       "name": "Async method never awaits",
@@ -4546,6 +4650,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0109",
       "language": "csharp",
       "name": "Asynchronous call not awaited",
@@ -4578,6 +4683,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0110",
       "language": "csharp",
       "name": "Switch does not cover every case",
@@ -4605,6 +4711,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0111",
       "language": "csharp",
       "name": "Statement has no effect or looks like a typo",
@@ -4640,6 +4747,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0112",
       "language": "csharp",
       "name": "Unused local function or type parameter conflict",
@@ -4668,6 +4776,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0113",
       "language": "csharp",
       "name": "Incomplete XML documentation",
@@ -4723,6 +4832,7 @@
     },
     {
       "effortMinutes": 2,
+      "enabledByDefault": true,
       "id": "DSO-CS-0114",
       "language": "csharp",
       "name": "Warning directive left in the code",
@@ -4746,6 +4856,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0115",
       "language": "csharp",
       "name": "Async void method",
@@ -4778,6 +4889,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0116",
       "language": "csharp",
       "name": "Async work started and its outcome lost",
@@ -4814,6 +4926,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0117",
       "language": "csharp",
       "name": "Blocking call inside asynchronous code",
@@ -4851,6 +4964,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0118",
       "language": "csharp",
       "name": "Async wrapper adds nothing or is named inconsistently",
@@ -4879,6 +4993,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0119",
       "language": "csharp",
       "name": "Null returned where a task is expected",
@@ -4911,6 +5026,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0120",
       "language": "csharp",
       "name": "Main-thread affinity rules not followed",
@@ -4975,6 +5091,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0121",
       "language": "csharp",
       "name": "Disposable ownership handled wrongly",
@@ -5027,6 +5144,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0122",
       "language": "csharp",
       "name": "Regular expression can run unbounded",
@@ -5055,6 +5173,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0123",
       "language": "csharp",
       "name": "Unfinished code left in",
@@ -5082,6 +5201,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0124",
       "language": "csharp",
       "name": "Redundant statement or identical branches",
@@ -5117,6 +5237,7 @@
     },
     {
       "effortMinutes": 10,
+      "enabledByDefault": true,
       "id": "DSO-CS-0125",
       "language": "csharp",
       "name": "Mutable static state exposed",
@@ -5141,6 +5262,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0126",
       "language": "csharp",
       "name": "Type declaration breaks layout conventions",
@@ -5181,6 +5303,7 @@
     },
     {
       "effortMinutes": 3,
+      "enabledByDefault": true,
       "id": "DSO-CS-0127",
       "language": "csharp",
       "name": "Class could be static",
@@ -5205,6 +5328,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0128",
       "language": "csharp",
       "name": "Attribute declared without its metadata",
@@ -5240,6 +5364,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0129",
       "language": "csharp",
       "name": "Event raised against convention",
@@ -5279,6 +5404,7 @@
     },
     {
       "effortMinutes": 3,
+      "enabledByDefault": true,
       "id": "DSO-CS-0130",
       "language": "csharp",
       "name": "Name hides another symbol",
@@ -5302,6 +5428,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0131",
       "language": "csharp",
       "name": "Enum used in a way its design does not allow",
@@ -5333,6 +5460,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0132",
       "language": "csharp",
       "name": "Default object text used",
@@ -5356,6 +5484,7 @@
     },
     {
       "effortMinutes": 15,
+      "enabledByDefault": true,
       "id": "DSO-CS-0133",
       "language": "csharp",
       "name": "Dangerous threading API used",
@@ -5380,6 +5509,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0134",
       "language": "csharp",
       "name": "Blazor component declared incorrectly",
@@ -5419,6 +5549,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0135",
       "language": "csharp",
       "name": "Override disagrees with its base signature",
@@ -5462,6 +5593,7 @@
     },
     {
       "effortMinutes": 5,
+      "enabledByDefault": true,
       "id": "DSO-CS-0136",
       "language": "csharp",
       "name": "Implicit conversion loses information",
@@ -5489,6 +5621,7 @@
     },
     {
       "effortMinutes": 3,
+      "enabledByDefault": true,
       "id": "DSO-CS-0137",
       "language": "csharp",
       "name": "Idiom could be simpler or cheaper",
@@ -5516,6 +5649,32 @@
     },
     {
       "effortMinutes": 30,
+      "enabledByDefault": false,
+      "id": "DSO-CS-0138",
+      "language": "csharp",
+      "name": "Method is longer than a fixed number of lines",
+      "rationale": "Length is a rough sign that a method does several things. As a rule on its own it is noisy: a long method that is a flat list of\nsteps, a table or a generated body is no harder to read than a short one, and a fixed limit flags it anyway. On an existing\ncodebase it can report hundreds of methods at once and bury findings that point at real defects.\n",
+      "remediation": "Extract each distinct step into a named method, or move data into a table. Leave long but flat methods as they are. This rule is off\nby default; switch it on for a repository (or a shared profile) that wants a hard limit, and note that the cyclomatic complexity\nrule is a better measure of a method that is hard to follow.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.5.0",
+      "sources": [
+        {
+          "ruleId": "MA0051",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method has more lines than a fixed limit, whatever it does.",
+      "tags": [
+        "maintainability",
+        "style"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
       "id": "DSO-DEP-0001",
       "language": "any",
       "name": "Dependency has a known vulnerability",
@@ -5548,6 +5707,7 @@
     },
     {
       "effortMinutes": 60,
+      "enabledByDefault": true,
       "id": "DSO-SEC-0001",
       "language": "any",
       "name": "Secret committed to source control",

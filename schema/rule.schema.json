@@ -23,6 +23,11 @@
       "default": "registry",
       "description": "registry: the severity above is used. tool: each finding keeps the severity the tool or advisory gave it (a CVE is not always High), and the severity above is only a default for display. A repository's own override still wins."
     },
+    "enabledByDefault": {
+      "type": "boolean",
+      "default": true,
+      "description": "false: the rule is off until a repository (or a shared profile) switches it on, and its findings are not recorded meanwhile. For a rule that is true but rarely worth acting on everywhere, such as a style limit."
+    },
     "effortMinutes": { "type": "integer", "minimum": 1, "maximum": 480, "description": "Typical time to fix one occurrence." },
     "status": { "enum": ["active", "deprecated"] },
     "replacedBy": { "type": "string", "pattern": "^DSO-[A-Z]{2,4}-[0-9]{4}$", "description": "For a deprecated rule, the rule that supersedes it." },

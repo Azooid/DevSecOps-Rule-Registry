@@ -32,6 +32,21 @@ def check(*rule_dicts, version='0.1.0'):
     return r.problems([(os.path.join(r.RULES_DIR, 'csharp', f'{d.get("id", "x")}.yaml'), d) for d in rule_dicts], version)
 
 
+class EnabledByDefaultTests(unittest.TestCase):
+    def test_a_rule_is_on_by_default_and_the_bundle_says_so(self):
+        bundle = r.build_bundle([(os.path.join(r.RULES_DIR, 'csharp', 'DSO-CS-0900.yaml'), copy.deepcopy(GOOD))], '0.1.0')
+        self.assertTrue(bundle['rules'][0]['enabledByDefault'])
+
+    def test_a_rule_can_be_off_by_default(self):
+        off = rule(enabledByDefault=False)
+        self.assertEqual([], check(off))
+        bundle = r.build_bundle([(os.path.join(r.RULES_DIR, 'csharp', 'DSO-CS-0900.yaml'), off)], '0.1.0')
+        self.assertFalse(bundle['rules'][0]['enabledByDefault'])
+
+    def test_it_must_be_a_boolean(self):
+        self.assertNotEqual([], check(rule(enabledByDefault='no')))
+
+
 class ValidationTests(unittest.TestCase):
     def test_a_good_rule_is_valid(self):
         self.assertEqual([], check(GOOD))
