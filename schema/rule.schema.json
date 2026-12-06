@@ -18,6 +18,11 @@
       "description": "bug: likely wrong behaviour. code-smell: maintainability. vulnerability: exploitable weakness. hotspot: needs a human to decide. secret: credential in source. dependency: package with a known vulnerability."
     },
     "severity": { "enum": ["info", "low", "medium", "high", "critical"] },
+    "severityFrom": {
+      "enum": ["registry", "tool"],
+      "default": "registry",
+      "description": "registry: the severity above is used. tool: each finding keeps the severity the tool or advisory gave it (a CVE is not always High), and the severity above is only a default for display. A repository's own override still wins."
+    },
     "effortMinutes": { "type": "integer", "minimum": 1, "maximum": 480, "description": "Typical time to fix one occurrence." },
     "status": { "enum": ["active", "deprecated"] },
     "replacedBy": { "type": "string", "pattern": "^DSO-[A-Z]{2,4}-[0-9]{4}$", "description": "For a deprecated rule, the rule that supersedes it." },
@@ -39,7 +44,7 @@
         "additionalProperties": false,
         "required": ["tool", "ruleId"],
         "properties": {
-          "tool": { "enum": ["roslyn", "gitleaks", "nuget-audit"] },
+          "tool": { "enum": ["roslyn", "gitleaks", "nuget-audit", "trivy"] },
           "ruleId": { "type": "string", "minLength": 1, "maxLength": 100, "description": "The tool's own rule id, or * for every diagnostic of that tool." }
         }
       }

@@ -9,7 +9,9 @@ A *rule* here is a description plus a mapping, not analysis code. The tools (Ros
 ```
 rules/<area>/<id>.yaml     one rule per file; the file name is the rule id
 schema/rule.schema.json    the shape every rule must have
-tools/rules.py             validate the rules and build the release bundle
+aliases.yaml               SARIF tool names that are really a registry tool (for example the C# compiler's SARIF name is roslyn)
+bundle/rules.json          the release bundle, committed, with its .sha256; the platform embeds this file
+tools/rules.py             validate the rules, build the bundle, check it is current
 tools/test_rules.py        tests for the validator and the bundle
 VERSION                    registry version (semver)
 ```
@@ -22,6 +24,7 @@ name: Method does not use instance state
 language: csharp               # csharp | any
 type: code-smell               # bug | code-smell | vulnerability | hotspot | secret | dependency
 severity: low                  # info | low | medium | high | critical (the default; a profile may override it)
+severityFrom: registry         # registry (default) | tool: each finding keeps the severity its tool or advisory gave it
 effortMinutes: 5               # typical time to fix one occurrence
 status: active                 # active | deprecated (a deprecated rule names replacedBy)
 tags: [maintainability]
@@ -56,7 +59,10 @@ Make each rule useful on its own: say what is wrong, say why a person should car
 pip install -r requirements.txt     # PyYAML and jsonschema, both MIT
 python tools/rules.py validate
 python -m unittest discover -s tools -q
-python tools/rules.py bundle        # dist/rules-<version>.json and its .sha256
+python tools/rules.py bundle        # bundle/rules.json and its .sha256 (commit both)
+python tools/rules.py check         # fails if the committed bundle is out of date
 ```
 
-CI runs the same. To release: bump `VERSION`, merge, and tag `v<version>`. The bundle is deterministic (the same rules always give the same bytes), so its checksum identifies the version. The platform pins the tag through the submodule commit and verifies the bundle against its checksum.
+**Always regenerate and commit the bundle with your rule change**: CI fails when `bundle/rules.json` does not match the rules. To release: bump `VERSION`, merge, and tag `v<version>`. The bundle is deterministic (the same rules always give the same bytes), so its checksum identifies the version. The platform pins an exact commit through its submodule, embeds `bundle/rules.json`, and verifies its checksum when it loads it.
+
+`severityFrom: tool` is for rules whose findings are not all equally serious, such as a vulnerable dependency or a secret: each finding keeps the severity the scanner or advisory gave it, and a repository's own override still wins.

@@ -88,6 +88,63 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual([], check(rule(references=['https://example.com/x'])))
 
 
+class AliasTests(unittest.TestCase):
+    def test_the_real_aliases_are_valid(self):
+        self.assertEqual([], r.alias_problems(r.load_aliases()))
+
+    def test_an_alias_must_point_at_a_registry_tool(self):
+        self.assertTrue(any('not a registry tool' in f for f in r.alias_problems({'some-tool': 'made-up'})))
+
+    def test_an_alias_cannot_shadow_a_registry_tool(self):
+        self.assertTrue(any('already a registry tool name' in f for f in r.alias_problems({'roslyn': 'roslyn'})))
+
+    def test_an_alias_must_look_like_a_derived_tool_name(self):
+        for bad in ('Has Spaces', 'UPPER', '-lead', ''):
+            self.assertNotEqual([], r.alias_problems({bad: 'roslyn'}), bad)
+
+
+class SeverityFromTests(unittest.TestCase):
+    def test_severity_from_defaults_to_registry_in_the_bundle(self):
+        bundle = r.build_bundle([(os.path.join(r.RULES_DIR, 'csharp', 'DSO-CS-0900.yaml'), copy.deepcopy(GOOD))], '0.1.0')
+
+        self.assertEqual('registry', bundle['rules'][0]['severityFrom'])
+
+    def test_an_unknown_severity_from_is_rejected(self):
+        self.assertNotEqual([], check(rule(severityFrom='whatever')))
+        self.assertEqual([], check(rule(severityFrom='tool')))
+
+    def test_advisory_and_secret_rules_take_their_severity_from_the_tool(self):
+        bundle = r.build_bundle(r.load_rules(), r.read_version())
+        by_id = {x['id']: x for x in bundle['rules']}
+
+        self.assertEqual('tool', by_id['DSO-DEP-0001']['severityFrom'])
+        self.assertEqual('tool', by_id['DSO-SEC-0001']['severityFrom'])
+        self.assertEqual('registry', by_id['DSO-CS-0004']['severityFrom'])
+
+
+class CommittedBundleTests(unittest.TestCase):
+    def test_the_committed_bundle_is_what_the_rules_produce(self):
+        rules = r.load_rules()
+        expected = r.bundle_bytes(r.build_bundle(rules, r.read_version(), r.load_aliases()))
+
+        with open(r.BUNDLE_FILE, 'rb') as f:
+            self.assertEqual(expected, f.read(), 'run: python tools/rules.py bundle')
+
+    def test_the_checksum_file_matches_the_bundle(self):
+        import hashlib
+        with open(r.BUNDLE_FILE, 'rb') as f:
+            digest = hashlib.sha256(f.read()).hexdigest()
+        with open(r.BUNDLE_FILE + '.sha256', encoding='utf-8') as f:
+            self.assertEqual(f'{digest}  rules.json\n', f.read())
+
+    def test_the_bundle_carries_the_aliases_and_the_trivy_mapping(self):
+        with open(r.BUNDLE_FILE, encoding='utf-8') as f:
+            bundle = json.load(f)
+
+        self.assertEqual('roslyn', bundle['toolAliases']['microsoft-r-visual-c-compiler'])
+        self.assertEqual('DSO-DEP-0001', bundle['index']['trivy:*'])
+
+
 class BundleTests(unittest.TestCase):
     def test_the_bundle_is_deterministic_and_indexed(self):
         rules = r.load_rules()

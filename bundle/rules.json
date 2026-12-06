@@ -1,0 +1,486 @@
+{
+  "index": {
+    "gitleaks:*": "DSO-SEC-0001",
+    "nuget-audit:*": "DSO-DEP-0001",
+    "roslyn:CA1000": "DSO-CS-0002",
+    "roslyn:CA1051": "DSO-CS-0003",
+    "roslyn:CA1822": "DSO-CS-0001",
+    "roslyn:CA2100": "DSO-CS-0009",
+    "roslyn:CA2300": "DSO-CS-0011",
+    "roslyn:CA2301": "DSO-CS-0011",
+    "roslyn:CA2302": "DSO-CS-0011",
+    "roslyn:CA2305": "DSO-CS-0011",
+    "roslyn:CA2310": "DSO-CS-0011",
+    "roslyn:CA2311": "DSO-CS-0011",
+    "roslyn:CA2312": "DSO-CS-0011",
+    "roslyn:CA2315": "DSO-CS-0011",
+    "roslyn:CA2321": "DSO-CS-0011",
+    "roslyn:CA2322": "DSO-CS-0011",
+    "roslyn:CA5350": "DSO-CS-0010",
+    "roslyn:CA5351": "DSO-CS-0010",
+    "roslyn:CA5359": "DSO-CS-0012",
+    "roslyn:CS0168": "DSO-CS-0007",
+    "roslyn:CS0169": "DSO-CS-0008",
+    "roslyn:CS0219": "DSO-CS-0007",
+    "roslyn:CS0414": "DSO-CS-0008",
+    "roslyn:CS1591": "DSO-CS-0013",
+    "roslyn:CS8600": "DSO-CS-0005",
+    "roslyn:CS8601": "DSO-CS-0005",
+    "roslyn:CS8602": "DSO-CS-0004",
+    "roslyn:CS8603": "DSO-CS-0005",
+    "roslyn:CS8604": "DSO-CS-0005",
+    "roslyn:CS8618": "DSO-CS-0006",
+    "roslyn:CS8625": "DSO-CS-0005",
+    "trivy:*": "DSO-DEP-0001"
+  },
+  "registryVersion": "0.2.0",
+  "ruleCount": 15,
+  "rules": [
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0001",
+      "language": "csharp",
+      "name": "Method does not use instance state",
+      "rationale": "A method that ignores the object it belongs to hints at a dependency that does not exist. Marking it static says\nplainly that it needs no instance, lets callers use it without creating one, and avoids a needless implicit\nparameter on every call.\n",
+      "remediation": "Add the static modifier and update the callers to call it on the type. Leave it as an instance method if it overrides\nor implements a member, or if you expect it to start using instance state soon.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA1822",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "An instance method never touches instance members, so it could be static.",
+      "tags": [
+        "maintainability",
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "id": "DSO-CS-0002",
+      "language": "csharp",
+      "name": "Static member declared on a generic type",
+      "rationale": "Static members of Foo<T> belong to each closed type separately and are reached as Foo<int>.Create(), which is noisy\nand easy to get wrong. The type arguments cannot be inferred, so callers spell them out even when they do not matter.\n",
+      "remediation": "Move the member to a non-generic static class, or turn it into a generic method so the compiler can infer the type\nargument from its parameters. Keep it where it is only when each closed type genuinely needs its own copy of the state.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA1000",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A static member lives on a generic type, so every call must repeat the type arguments.",
+      "tags": [
+        "maintainability",
+        "design"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0003",
+      "language": "csharp",
+      "name": "Public or protected instance field",
+      "rationale": "A visible field is part of the type's public surface forever: it cannot validate a value, raise a change\nnotification, or be replaced by a computed value without breaking every caller and every compiled dependent.\n",
+      "remediation": "Make the field private and expose a property instead. Properties can be changed later to add validation or lazy\nloading without altering the calling code. Constants and static read-only values are a different case and are not\ncovered by this rule.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA1051",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A field is visible outside its class, so callers can change it without the class noticing.",
+      "tags": [
+        "maintainability",
+        "design",
+        "encapsulation"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0004",
+      "language": "csharp",
+      "name": "Possible null dereference",
+      "rationale": "The compiler's flow analysis has found a path on which the value is null when a member is accessed. Such crashes tend\nto appear only for unusual input, so they survive testing and show up in production.\n",
+      "remediation": "Check for null before the access, use the null-conditional operator when a missing value is acceptable, or change the\nsource so the value cannot be null. Do not silence the warning with the null-forgiving operator unless you can show\nfrom the surrounding code that the value is never null.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CS8602",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A value that can be null is used as if it were not, which fails with a NullReferenceException at runtime.",
+      "tags": [
+        "reliability",
+        "nullability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0005",
+      "language": "csharp",
+      "name": "Null used where a non-null value is required",
+      "rationale": "Nullable annotations are a contract between a method and its callers. When code breaks that contract, the failure\nmoves to whoever uses the value next, far from the mistake, and the annotation stops being trustworthy.\n",
+      "remediation": "Make the value non-null before it crosses the boundary (a default, a guard that throws, or an early return), or change\nthe declared type to the nullable form and handle null in the callers. Prefer fixing the source of the null to\nwidening the type.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CS8600",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8601",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8603",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8604",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS8625",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A null or possibly-null value is assigned, passed or returned where the declared type promises it is never null.",
+      "tags": [
+        "reliability",
+        "nullability"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "id": "DSO-CS-0006",
+      "language": "csharp",
+      "name": "Non-nullable member is not initialised",
+      "rationale": "The member starts out null although its type says otherwise, so the first caller to read it before it is assigned gets\na null the compiler had promised could not occur.\n",
+      "remediation": "Assign the member in every constructor, give it an initialiser, or mark it required so that creators must set it. If\nnull is a legitimate state, change the declared type to the nullable form.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CS8618",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A member declared as never null is left without a value when the constructor finishes.",
+      "tags": [
+        "reliability",
+        "nullability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "id": "DSO-CS-0007",
+      "language": "csharp",
+      "name": "Local variable is never used",
+      "rationale": "An unused variable is clutter that suggests the code does something it does not. It often marks a half-finished change\nor a result that should have been checked.\n",
+      "remediation": "Delete the variable. If the right-hand side has a side effect you need, keep the expression and drop only the\nassignment; if the result was meant to be used, use it.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CS0219",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0168",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A local variable is declared, or assigned a value, but the value is never read.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "id": "DSO-CS-0008",
+      "language": "csharp",
+      "name": "Private field is never used",
+      "rationale": "Fields that nothing reads are dead state. They cost memory, mislead readers about what the class depends on, and are\nusually left behind by a refactoring.\n",
+      "remediation": "Remove the field and any assignments to it. Keep it only if it is set through reflection or serialisation, and say so\nin a comment or suppress the finding with a reason.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CS0169",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CS0414",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A private field is never read, or is assigned but its value is never used.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0009",
+      "language": "csharp",
+      "name": "SQL command built from a string",
+      "rationale": "When data becomes part of the SQL text, a crafted value can change what the statement does: read other rows, alter or\ndelete data, or run commands the application was never meant to allow. SQL injection is one of the most exploited\nweaknesses in web applications.\n",
+      "references": [
+        "https://owasp.org/www-community/attacks/SQL_Injection"
+      ],
+      "remediation": "Keep the statement text fixed and pass every variable as a parameter on the command, or use an ORM or stored\nprocedure that parameterises for you. Identifiers such as table names cannot be parameters; choose them from a fixed\nlist in code, never from input.\n",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA2100",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A database command's text is assembled from values that may come from outside the program.",
+      "tags": [
+        "security",
+        "injection",
+        "sql"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 60,
+      "id": "DSO-CS-0010",
+      "language": "csharp",
+      "name": "Weak or broken cryptographic algorithm",
+      "rationale": "These algorithms have practical attacks: hashes can be forged through collisions and ciphertext can be recovered with\nmodest effort. Data protected with them offers much less protection than its authors expect.\n",
+      "remediation": "Use SHA-256 or stronger for hashing, AES with an authenticated mode such as GCM for encryption, and a purpose-built\npassword hash (PBKDF2, bcrypt, Argon2) for passwords. When the algorithm is only needed to interoperate with an\nexisting format or for a non-security checksum, document that and suppress the finding with a reason.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA5350",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA5351",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code uses a cryptographic algorithm that is no longer considered safe, such as MD5, SHA-1, DES or triple DES.",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 60,
+      "id": "DSO-CS-0011",
+      "language": "csharp",
+      "name": "Deserialisation of untrusted data into arbitrary types",
+      "rationale": "Formatters that let the payload choose the type to instantiate can be driven to build objects whose constructors or\nfinalisers have harmful effects. Attackers use this for remote code execution, so any data that crosses a trust\nboundary must not be deserialised this way.\n",
+      "references": [
+        "https://owasp.org/www-community/vulnerabilities/Insecure_Deserialization"
+      ],
+      "remediation": "Deserialise into a fixed, known type with a serialiser that does not honour type names in the payload, such as\nSystem.Text.Json with concrete types. If a polymorphic format is unavoidable, restrict the allowed types with an\nexplicit binder and never accept data from untrusted sources.\n",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA2300",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2301",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2302",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2305",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2310",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2311",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2312",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2315",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2321",
+          "tool": "roslyn"
+        },
+        {
+          "ruleId": "CA2322",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A serialiser is allowed to create whatever type the incoming data names, which can run attacker-chosen code.",
+      "tags": [
+        "security",
+        "deserialization"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-CS-0012",
+      "language": "csharp",
+      "name": "TLS certificate validation is switched off",
+      "rationale": "Certificate validation is what proves the server is the one you meant to talk to. With it disabled, anyone on the\nnetwork path can impersonate the server and read or change the traffic, and the connection still looks encrypted.\n",
+      "remediation": "Remove the callback that always returns true and let the platform validate certificates. If a private or self-signed\nauthority is needed, add that authority to the trust store or pin its certificate rather than trusting everything.\n",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CA5359",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "Code accepts every server certificate, so encrypted connections can be intercepted without detection.",
+      "tags": [
+        "security",
+        "tls",
+        "cryptography"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 5,
+      "id": "DSO-CS-0013",
+      "language": "csharp",
+      "name": "Public member has no documentation comment",
+      "rationale": "Consumers of a public API see only its signature in their editor. Without a comment they must read the source or guess\nat units, nullability, thread-safety and error behaviour.\n",
+      "remediation": "Add a summary comment saying what the member does and, where it is not obvious, what it returns, which exceptions it\nthrows and what its parameters mean. If the project is internal and documentation is not wanted, disable the rule for\nthat project.\n",
+      "severity": "info",
+      "severityFrom": "registry",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "CS1591",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A publicly visible type or member lacks an XML documentation comment.",
+      "tags": [
+        "documentation",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 30,
+      "id": "DSO-DEP-0001",
+      "language": "any",
+      "name": "Dependency has a known vulnerability",
+      "rationale": "Publicly known weaknesses in libraries are searched for and exploited quickly, and the project inherits them even when\nit never wrote the vulnerable code. Transitive dependencies are easy to overlook because nobody chose them.\n",
+      "references": [
+        "https://github.com/advisories"
+      ],
+      "remediation": "Upgrade to a version the advisory lists as fixed. For a transitive dependency, upgrade the package that brings it in,\nor add a direct reference to a fixed version. If no fix exists, check whether the vulnerable code path is reachable\nand record the decision as accepted risk with a reason. The actual severity of a finding comes from the advisory and\ncan differ from this rule's default.\n",
+      "severity": "high",
+      "severityFrom": "tool",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "*",
+          "tool": "nuget-audit"
+        },
+        {
+          "ruleId": "*",
+          "tool": "trivy"
+        }
+      ],
+      "status": "active",
+      "summary": "A package the project depends on, directly or through another package, has a published security advisory.",
+      "tags": [
+        "security",
+        "dependencies",
+        "supply-chain"
+      ],
+      "type": "dependency"
+    },
+    {
+      "effortMinutes": 60,
+      "id": "DSO-SEC-0001",
+      "language": "any",
+      "name": "Secret committed to source control",
+      "rationale": "Anything committed to a repository is readable by everyone who can read it, now and in all history, and is often\ncopied into forks, clones and build logs. Attackers scan public and leaked repositories for credentials continuously,\nso a committed secret should be treated as already compromised.\n",
+      "remediation": "Revoke or rotate the credential first, because removing it from the latest commit does not remove it from history.\nThen move it to a secret store or environment variable that is not committed, and if the history is shared consider\nrewriting it. Mark a finding as a false positive only after confirming the value is not a real credential.\n",
+      "severity": "high",
+      "severityFrom": "tool",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "*",
+          "tool": "gitleaks"
+        }
+      ],
+      "status": "active",
+      "summary": "A password, token, key or other credential appears in the repository.",
+      "tags": [
+        "security",
+        "secret",
+        "credentials"
+      ],
+      "type": "secret"
+    }
+  ],
+  "schemaVersion": 1,
+  "toolAliases": {
+    "microsoft-r-visual-c-compiler": "roslyn"
+  }
+}

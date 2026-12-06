@@ -3,6 +3,7 @@ name: Dependency has a known vulnerability
 language: any
 type: dependency
 severity: high
+severityFrom: tool
 effortMinutes: 30
 status: active
 tags: [security, dependencies, supply-chain]
@@ -17,6 +18,8 @@ remediation: |
   can differ from this rule's default.
 sources:
   - tool: nuget-audit
+    ruleId: "*"
+  - tool: trivy
     ruleId: "*"
 since: 0.1.0
 references:

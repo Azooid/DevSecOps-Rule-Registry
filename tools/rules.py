@@ -3,9 +3,11 @@
 Validate the rules and build the release bundle.
 
     python tools/rules.py validate
-    python tools/rules.py bundle            # writes dist/rules-<version>.json and a .sha256 next to it
+    python tools/rules.py bundle            # writes bundle/rules.json and bundle/rules.json.sha256
+    python tools/rules.py check             # fails when the committed bundle is not what the rules produce
 
 The bundle is deterministic: the same rules always give the same bytes, so its checksum identifies a registry version.
+It is committed, so the platform can take it straight from this repository without running anything.
 """
 import hashlib
 import json
@@ -20,6 +22,9 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 RULES_DIR = os.path.join(ROOT, 'rules')
 SCHEMA = os.path.join(ROOT, 'schema', 'rule.schema.json')
 VERSION_FILE = os.path.join(ROOT, 'VERSION')
+ALIASES_FILE = os.path.join(ROOT, 'aliases.yaml')
+BUNDLE_DIR = os.path.join(ROOT, 'bundle')
+BUNDLE_FILE = os.path.join(BUNDLE_DIR, 'rules.json')
 
 # Rule text is written from scratch. These names mark material we must not copy from; a mention in a rule's own words
 # is almost always a sign of pasted text, so it fails the check. Link to a tool by its rule id, not by its prose.
@@ -41,6 +46,31 @@ def load_rules():
             with open(path, encoding='utf-8') as f:
                 rules.append((path, yaml.safe_load(f)))
     return sorted(rules, key=lambda r: (r[1] or {}).get('id', ''))
+
+
+def load_aliases():
+    if not os.path.exists(ALIASES_FILE):
+        return {}
+    with open(ALIASES_FILE, encoding='utf-8') as f:
+        return yaml.safe_load(f) or {}
+
+
+def alias_problems(aliases):
+    """Each alias names a tool the schema knows, and is not itself a registry tool."""
+    with open(SCHEMA, encoding='utf-8') as f:
+        tools = json.load(f)['properties']['sources']['items']['properties']['tool']['enum']
+
+    found = []
+    if not isinstance(aliases, dict):
+        return ['aliases.yaml: not a mapping']
+    for alias, target in aliases.items():
+        if not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,40}', str(alias)):
+            found.append(f'aliases.yaml: "{alias}" must be lower-case letters, digits and hyphens, the way the platform derives a tool name')
+        if alias in tools:
+            found.append(f'aliases.yaml: "{alias}" is already a registry tool name; an alias must be a different name')
+        if target not in tools:
+            found.append(f'aliases.yaml: "{alias}" points at "{target}", which is not a registry tool ({", ".join(tools)})')
+    return found
 
 
 def read_version():
@@ -118,12 +148,14 @@ def problems(rules, registry_version):
     return found
 
 
-def build_bundle(rules, registry_version):
+def build_bundle(rules, registry_version, aliases=None):
     items = []
     index = {}
     for _, rule in sorted(rules, key=lambda r: r[1]['id']):
         item = {k: rule[k] for k in sorted(rule)}
-        items.append(item)
+        # The default is written out, so a consumer never has to know it.
+        item.setdefault('severityFrom', 'registry')
+        items.append(dict(sorted(item.items())))
         for source in rule['sources']:
             index[f'{source["tool"]}:{source["ruleId"]}'] = rule['id']
     return {
@@ -132,6 +164,7 @@ def build_bundle(rules, registry_version):
         'ruleCount': len(items),
         'rules': items,
         'index': dict(sorted(index.items())),
+        'toolAliases': dict(sorted((aliases or {}).items())),
     }
 
 
@@ -140,13 +173,14 @@ def bundle_bytes(bundle):
 
 
 def main(argv):
-    if len(argv) != 2 or argv[1] not in ('validate', 'bundle'):
+    if len(argv) != 2 or argv[1] not in ('validate', 'bundle', 'check'):
         print(__doc__)
         return 2
 
     version = read_version()
     rules = load_rules()
-    found = problems(rules, version)
+    aliases = load_aliases()
+    found = problems(rules, version) + alias_problems(aliases)
     if found:
         for line in found:
             print('FAIL', line)
@@ -157,16 +191,27 @@ def main(argv):
         print(f'{len(rules)} rule(s) valid (registry {version})')
         return 0
 
-    data = bundle_bytes(build_bundle(rules, version))
-    out = os.path.join(ROOT, 'dist')
-    os.makedirs(out, exist_ok=True)
-    name = f'rules-{version}.json'
-    with open(os.path.join(out, name), 'wb') as f:
-        f.write(data)
+    data = bundle_bytes(build_bundle(rules, version, aliases))
     digest = hashlib.sha256(data).hexdigest()
-    with open(os.path.join(out, name + '.sha256'), 'w', encoding='utf-8') as f:
-        f.write(f'{digest}  {name}\n')
-    print(f'wrote dist/{name} ({len(rules)} rules, sha256 {digest[:16]}…)')
+
+    if argv[1] == 'check':
+        try:
+            with open(BUNDLE_FILE, 'rb') as f:
+                committed = f.read()
+        except FileNotFoundError:
+            committed = b''
+        if committed != data:
+            print('FAIL bundle/rules.json is missing or out of date; run: python tools/rules.py bundle')
+            return 1
+        print(f'bundle/rules.json is up to date (sha256 {digest[:16]}…)')
+        return 0
+
+    os.makedirs(BUNDLE_DIR, exist_ok=True)
+    with open(BUNDLE_FILE, 'wb') as f:
+        f.write(data)
+    with open(BUNDLE_FILE + '.sha256', 'w', encoding='utf-8', newline='\n') as f:
+        f.write(f'{digest}  rules.json\n')
+    print(f'wrote bundle/rules.json ({len(rules)} rules, registry {version}, sha256 {digest[:16]}…)')
     return 0
 
 

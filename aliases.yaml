@@ -1,0 +1,7 @@
+# Names under which a SARIF log reports a tool, mapped to the registry's own tool name.
+#
+# The platform names a SARIF run after its driver (lower-case, punctuation turned into hyphens). When that is the same tool
+# the registry already describes by another name, list it here so its results resolve to the same rules.
+#
+#   <name as the platform derives it>: <registry tool>
+microsoft-r-visual-c-compiler: roslyn
