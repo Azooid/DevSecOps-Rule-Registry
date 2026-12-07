@@ -19,4 +19,15 @@ sources:
     ruleId: CA5350
   - tool: roslyn
     ruleId: CA5351
+security: {cwe: [CWE-327, CWE-328], owasp: ['A02:2021']}
+examples:
+  diagnostics: [CA5351]
+  bad: |
+    public static byte[] Fingerprint(byte[] data)
+    {
+        using var md5 = MD5.Create();
+        return md5.ComputeHash(data);
+    }
+  good: |
+    public static byte[] Fingerprint(byte[] data) => SHA256.HashData(data);
 since: 0.1.0

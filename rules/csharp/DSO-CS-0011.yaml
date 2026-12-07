@@ -36,6 +36,7 @@ sources:
     ruleId: CA2321
   - tool: roslyn
     ruleId: CA2322
+security: {cwe: [CWE-502], owasp: ['A08:2021']}
 since: 0.1.0
 references:
   - https://owasp.org/www-community/vulnerabilities/Insecure_Deserialization

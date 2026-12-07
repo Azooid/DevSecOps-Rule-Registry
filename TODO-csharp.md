@@ -13,8 +13,6 @@ Errors (`ERR_`, 1,653 of them) are out of scope: an error stops the build, so it
 Suggested groups to start with: unused or unassigned members, unreachable or redundant code, nullability, async misuse, XML documentation, obsolete use, pattern matching and switch coverage, struct and record design, `unsafe` and interop, attributes and metadata.
 
 - [ ] `CS0028` invalid main sig
-- [ ] `CS0078` lowercase ell suffix
-- [ ] `CS0109` new not required
 - [ ] `CS0197` by ref non agile field
 - [ ] `CS0251` negative array index
 - [ ] `CS0278` pattern is ambiguous
@@ -23,25 +21,20 @@ Suggested groups to start with: unused or unassigned members, unreachable or red
 - [ ] `CS0282` sequential on partial class
 - [ ] `CS0402` main cant be generic
 - [ ] `CS0419` ambiguous xmlreference
-- [ ] `CS0420` volatile by ref
 - [ ] `CS0435` same full name this ns agg
 - [ ] `CS0436` same full name this agg agg
 - [ ] `CS0437` same full name this agg ns
 - [ ] `CS0440` global alias defn
 - [ ] `CS0458` always null
-- [ ] `CS0464` cmp always false
 - [ ] `CS0465` finalize method
 - [ ] `CS0469` goto case should convert
 - [ ] `CS0473` explicit impl collision
 - [ ] `CS0626` extern method no implementation
 - [ ] `CS0628` protected in sealed
-- [ ] `CS0652` vacuous integral comp
 - [ ] `CS0657` attribute location on bad declaration
 - [ ] `CS0658` invalid attribute location
-- [ ] `CS0672` non obsolete overriding obsolete
 - [ ] `CS0684` co class without com import
 - [ ] `CS0728` assignment to lock or dispose
-- [ ] `CS0809` obsolete overriding non obsolete
 - [ ] `CS0811` debug full name too long
 - [ ] `CS0824` extern ctor no implementation
 - [ ] `CS1058` unreachable general catch
@@ -162,7 +155,6 @@ Suggested groups to start with: unused or unassigned members, unreachable or red
 - [ ] `CS8609` nullability mismatch in return type on override
 - [ ] `CS8624` nullability mismatch in argument for output
 - [ ] `CS8631` nullability mismatch in type parameter constraint
-- [ ] `CS8632` missing non null types context for annotation
 - [ ] `CS8633` nullability mismatch in constraints on implicit implementation
 - [ ] `CS8634` nullability mismatch in type parameter reference type constraint
 - [ ] `CS8643` nullability mismatch in explicitly implemented interface
@@ -213,7 +205,6 @@ Suggested groups to start with: unused or unassigned members, unreachable or red
 - [ ] `CS8971` interpolated string handler argument attribute ignored on lambda parameters
 - [ ] `CS8973` compile time checked overflow
 - [ ] `CS8974` meth grp to non del
-- [ ] `CS8981` lower case type name
 - [ ] `CS9016` use def violation property unsupported version
 - [ ] `CS9017` use def violation field unsupported version
 - [ ] `CS9018` use def violation property supported version
@@ -246,9 +237,7 @@ Suggested groups to start with: unused or unassigned members, unreachable or red
 - [ ] `CS9099` optional param value mismatch
 - [ ] `CS9100` params array in lambda only
 - [ ] `CS9107` captured primary constructor parameter passed to base
-- [ ] `CS9113` unread primary constructor parameter
 - [ ] `CS9123` address of in async
-- [ ] `CS9124` captured primary constructor parameter in field initializer
 - [ ] `CS9125` by val array size const required
 - [ ] `CS9154` interceptor signature mismatch
 - [ ] `CS9158` nullability mismatch in return type on interceptor

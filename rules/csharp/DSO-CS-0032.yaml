@@ -12,4 +12,25 @@ remediation: Resolve the full destination path and confirm it is inside the targ
   that are not.
 sources:
 - {tool: roslyn, ruleId: CA5389}
+security: {cwe: [CWE-22], owasp: ['A01:2021']}
+examples:
+  diagnostics: [CA5389]
+  bad: |
+    public static void Extract(ZipArchive archive, string target)
+    {
+        foreach (var entry in archive.Entries)
+        {
+            var path = Path.Combine(target, entry.FullName);
+            entry.ExtractToFile(path, true);
+        }
+    }
+  good: |
+    public static void Extract(ZipArchive archive, string target)
+    {
+        foreach (var entry in archive.Entries)
+        {
+            var path = Path.Combine(target, Path.GetFileName(entry.Name));
+            entry.ExtractToFile(path, true);
+        }
+    }
 since: 0.3.0

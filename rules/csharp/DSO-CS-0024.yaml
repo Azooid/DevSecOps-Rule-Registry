@@ -19,4 +19,17 @@ sources:
 - {tool: roslyn, ruleId: CA5386}
 - {tool: roslyn, ruleId: CA5397}
 - {tool: roslyn, ruleId: CA5398}
+security: {cwe: [CWE-326, CWE-757], owasp: ['A02:2021']}
+examples:
+  diagnostics: [CA5364]
+  bad: |
+    public static void Configure()
+    {
+        ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls11;
+    }
+  good: |
+    public static void Configure()
+    {
+        ServicePointManager.SecurityProtocol = SecurityProtocolType.SystemDefault;
+    }
 since: 0.3.0

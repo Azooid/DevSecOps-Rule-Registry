@@ -13,4 +13,5 @@ remediation: Leave the checks on. Where one field legitimately needs markup, val
 sources:
 - {tool: roslyn, ruleId: CA5363}
 - {tool: roslyn, ruleId: CA5365}
+security: {cwe: [CWE-20, CWE-79], owasp: ['A03:2021']}
 since: 0.3.0

@@ -13,4 +13,5 @@ remediation: Apply DefaultDllImportSearchPaths with a safe value such as the ass
 sources:
 - {tool: roslyn, ruleId: CA5392}
 - {tool: roslyn, ruleId: CA5393}
+security: {cwe: [CWE-427]}
 since: 0.3.0

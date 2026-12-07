@@ -16,4 +16,20 @@ sources:
 - {tool: roslyn, ruleId: CA5368}
 - {tool: roslyn, ruleId: CA5391}
 - {tool: roslyn, ruleId: CA5395}
+security: {cwe: [CWE-352], owasp: ['A01:2021']}
+examples:
+  diagnostics: [CA5391]
+  bad: |
+    public class ProfileController : Controller
+    {
+        [HttpPost]
+        public IActionResult Save(string name) => Ok(name);
+    }
+  good: |
+    public class ProfileController : Controller
+    {
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult Save(string name) => Ok(name);
+    }
 since: 0.3.0

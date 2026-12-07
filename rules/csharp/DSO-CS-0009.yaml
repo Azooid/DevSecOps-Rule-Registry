@@ -18,6 +18,22 @@ remediation: |
 sources:
   - tool: roslyn
     ruleId: CA2100
+security: {cwe: [CWE-89], owasp: ['A03:2021']}
+examples:
+  diagnostics: [CA2100]
+  bad: |
+    public static void Find(SqlConnection connection, string name)
+    {
+        using var command = new SqlCommand("select * from users where name = '" + name + "'", connection);
+        command.ExecuteReader();
+    }
+  good: |
+    public static void Find(SqlConnection connection, string name)
+    {
+        using var command = new SqlCommand("select * from users where name = @name", connection);
+        command.Parameters.AddWithValue("@name", name);
+        command.ExecuteReader();
+    }
 since: 0.1.0
 references:
   - https://owasp.org/www-community/attacks/SQL_Injection

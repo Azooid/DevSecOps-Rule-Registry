@@ -21,4 +21,5 @@ sources:
 - {tool: roslyn, ruleId: CA2356}
 - {tool: roslyn, ruleId: CA2361}
 - {tool: roslyn, ruleId: CA2362}
+security: {cwe: [CWE-502], owasp: ['A08:2021']}
 since: 0.3.0

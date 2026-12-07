@@ -10,9 +10,11 @@ A *rule* here is a description plus a mapping, not analysis code. Related diagno
 rules/<area>/<id>.yaml     one rule per file; the file name is the rule id
 schema/rule.schema.json    the shape every rule must have
 aliases.yaml               SARIF tool names that are really a registry tool (for example the C# compiler's SARIF name is roslyn)
-bundle/rules.json          the release bundle, committed, with its .sha256; the platform embeds this file
+bundle/<language>.json     the release bundles, one per rules/ folder (csharp.json, secrets.json, ...), committed, each with its .sha256; the platform embeds them
+bundle/all.json            a small index of the bundles above (file, rule count, sha256), with its own .sha256; the platform uses it to notice a missing or foreign bundle
 TODO-csharp.md            what is not mapped yet (compiler warnings, other analyzer packs) and what to verify
 tools/rules.py             validate the rules, build the bundle, check it is current
+tools/check_examples.py    builds the examples in the rules with the .NET analyzers and checks they fire (needs the .NET SDK)
 tools/test_rules.py        tests for the validator and the bundle
 VERSION                    registry version (semver)
 ```
@@ -41,6 +43,24 @@ since: 0.1.0                   # registry version that introduced it
 
 Ids are `DSO-<area>-<number>`: `CS` for C#, `SEC` for secrets, `DEP` for dependencies. A tool diagnostic maps to exactly one rule, so a finding always resolves to one place. `ruleId: "*"` means every diagnostic of that tool (used for Gitleaks and NuGet audit, whose rule ids are open-ended).
 
+## Links, security identifiers and examples
+
+Beyond the fields above, a rule can carry:
+
+```yaml
+security: {cwe: [CWE-89], owasp: ['A03:2021']}   # for a weakness: identifiers only (CWE entries, OWASP Top 10 2021)
+examples:                                        # optional; the harness below proves them
+  diagnostics: [CA2100]                          # the bad code must produce each of these, the good code none
+  bad: |
+    ...code with the problem...
+  good: |
+    ...the same thing done safely...
+```
+
+- **Links to the tool's own documentation are derived, not written.** `tools/rules.py` works out each source's package and documentation page from its id (`CA2100` is `.../quality-rules/ca2100`) and puts both beside the source in the bundle, plus up to six of the links in the rule's `references`, which the platform already shows as "Read more". Exceptions (a page not named after its id) go in `PAGE_NAMES`; a one-off can be set with `docs:` on a source. The CA links were checked against Microsoft's rule table.
+- **`python tools/check_examples.py`** builds every example with the .NET analyzers, the way a scan does (Recommended mode plus the security diagnostics the platform switches on, read from `JobPlanner.cs`), and fails if a bad example misses a diagnostic or a good one triggers it. `--list` shows which rules have no example; `--mode=All` helps tell "switched off in the scan" from "the example is wrong". It needs the .NET SDK and is not part of the unit tests.
+- Example code follows the same originality rule as the text.
+
 ## Writing rules: the originality rule
 
 **Rule text must be written from scratch.** Do not copy or paraphrase closely from another rule set, documentation or vendor. Some of those are not open source, and the platform must stay free of licence obligations. In particular nothing may come from SonarSource (SonarQube, SonarLint, SonarAnalyzer, RSPEC) or from Semgrep's rule registry.
@@ -61,10 +81,10 @@ Make each rule useful on its own: say what is wrong, say why a person should car
 pip install -r requirements.txt     # PyYAML and jsonschema, both MIT
 python tools/rules.py validate
 python -m unittest discover -s tools -q
-python tools/rules.py bundle        # bundle/rules.json and its .sha256 (commit both)
+python tools/rules.py bundle        # bundle/<language>.json and each .sha256 (commit them all)
 python tools/rules.py check         # fails if the committed bundle is out of date
 ```
 
-**Always regenerate and commit the bundle with your rule change**: CI fails when `bundle/rules.json` does not match the rules. To release: bump `VERSION`, merge, and tag `v<version>`. The bundle is deterministic (the same rules always give the same bytes), so its checksum identifies the version. The platform pins an exact commit through its submodule, embeds `bundle/rules.json`, and verifies its checksum when it loads it.
+**Always regenerate and commit the bundle with your rule change**: CI fails when a file in `bundle/` does not match the rules. To release: bump `VERSION`, merge, and tag `v<version>`. There is one bundle per folder under `rules/`, so a new language is a new folder (and so a new bundle) and does not touch the existing ones. Each bundle stands alone: its rules, its tool-to-rule index, and the SARIF aliases of the tools it uses. The bundles are deterministic (the same rules always give the same bytes), so its checksum identifies the version. The platform pins an exact commit through its submodule, embeds every `bundle/<language>.json`, and verifies each one's checksum when it loads them.
 
 `severityFrom: tool` is for rules whose findings are not all equally serious, such as a vulnerable dependency or a secret: each finding keeps the severity the scanner or advisory gave it, and a repository's own override still wins.

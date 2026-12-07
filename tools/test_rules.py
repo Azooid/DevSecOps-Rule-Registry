@@ -137,27 +137,118 @@ class SeverityFromTests(unittest.TestCase):
         self.assertEqual('registry', by_id['DSO-CS-0004']['severityFrom'])
 
 
+class EnrichmentTests(unittest.TestCase):
+    def test_a_microsoft_analyzer_diagnostic_gets_its_package_and_documentation_link(self):
+        package, docs = r.source_info('roslyn', 'CA2100')
+
+        self.assertEqual('Microsoft.CodeAnalysis.NetAnalyzers', package)
+        self.assertEqual('https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2100', docs)
+
+    def test_a_diagnostic_that_shares_a_page_links_to_that_page(self):
+        self.assertTrue(r.source_info('roslyn', 'CA1866')[1].endswith('/ca1865-ca1867'))
+
+    def test_a_compiler_warning_has_a_package_but_no_invented_link(self):
+        self.assertEqual(('C# compiler', None), r.source_info('roslyn', 'CS0162'))
+
+    def test_other_tools_and_unknown_ids_get_nothing(self):
+        self.assertEqual((None, None), r.source_info('gitleaks', '*'))
+        self.assertEqual((None, None), r.source_info('roslyn', 'XYZ1'))
+
+    def test_the_bundle_puts_the_package_and_link_beside_each_source_and_in_references(self):
+        bundle = r.build_bundle([(os.path.join(r.RULES_DIR, 'csharp', 'DSO-CS-0900.yaml'), rule(sources=[{'tool': 'roslyn', 'ruleId': 'CA2100'}]))], '0.1.0')
+        item = bundle['rules'][0]
+
+        self.assertEqual('Microsoft.CodeAnalysis.NetAnalyzers', item['sources'][0]['package'])
+        self.assertIn(item['sources'][0]['docs'], item['references'])
+
+    def test_a_rule_covering_many_diagnostics_does_not_list_them_all_as_references(self):
+        ids = [{'tool': 'roslyn', 'ruleId': f'CA{n}'} for n in range(5000, 5020)]
+        bundle = r.build_bundle([(os.path.join(r.RULES_DIR, 'csharp', 'DSO-CS-0900.yaml'), rule(sources=ids))], '0.1.0')
+        item = bundle['rules'][0]
+
+        self.assertEqual(r.MAX_DERIVED_LINKS, len(item['references']))
+        self.assertEqual(20, len(item['sources']))
+        self.assertTrue(all('docs' in x for x in item['sources']))
+
+    def test_security_identifiers_must_have_the_right_shape(self):
+        self.assertEqual([], check(rule(security={'cwe': ['CWE-89'], 'owasp': ['A03:2021']})))
+        self.assertNotEqual([], check(rule(security={'cwe': ['89']})))
+        self.assertNotEqual([], check(rule(security={'owasp': ['A03']})))
+        self.assertNotEqual([], check(rule(security={})))
+
+    def test_example_diagnostics_must_be_ones_the_rule_covers(self):
+        ok = {'diagnostics': ['CA9999'], 'bad': 'class A { void M() { } }  // no instance use', 'good': 'class A { static void M() { } }  // static'}
+        self.assertEqual([], check(rule(examples=ok)))
+        self.assertNotEqual([], check(rule(examples={**ok, 'diagnostics': ['CA1822']})))
+
+    def test_every_vulnerability_rule_says_which_weakness_it_is(self):
+        # DSO-CS-0036 is a code-access-security corner with no CWE or Top 10 entry that fits it well.
+        exempt = {'DSO-CS-0036'}
+        missing = [x['id'] for _, x in r.load_rules() if x['type'] == 'vulnerability' and 'security' not in x and x['id'] not in exempt]
+
+        self.assertEqual([], missing)
+
+    def test_every_example_in_the_registry_names_diagnostics_its_rule_covers(self):
+        for _, x in r.load_rules():
+            if 'examples' in x:
+                own = {s['ruleId'] for s in x['sources']}
+                self.assertTrue(set(x['examples']['diagnostics']) <= own, x['id'])
+
+
 class CommittedBundleTests(unittest.TestCase):
-    def test_the_committed_bundle_is_what_the_rules_produce(self):
-        rules = r.load_rules()
-        expected = r.bundle_bytes(r.build_bundle(rules, r.read_version(), r.load_aliases()))
+    def test_the_committed_bundles_are_what_the_rules_produce(self):
+        expected = r.expected_files(r.load_rules(), r.read_version(), r.load_aliases())
 
-        with open(r.BUNDLE_FILE, 'rb') as f:
-            self.assertEqual(expected, f.read(), 'run: python tools/rules.py bundle')
+        self.assertEqual(sorted(expected), sorted(os.listdir(r.BUNDLE_DIR)), 'run: python tools/rules.py bundle')
+        for name, data in expected.items():
+            with open(os.path.join(r.BUNDLE_DIR, name), 'rb') as f:
+                self.assertEqual(data, f.read(), f'{name}: run python tools/rules.py bundle')
 
-    def test_the_checksum_file_matches_the_bundle(self):
+    def test_each_checksum_file_matches_its_bundle(self):
         import hashlib
-        with open(r.BUNDLE_FILE, 'rb') as f:
-            digest = hashlib.sha256(f.read()).hexdigest()
-        with open(r.BUNDLE_FILE + '.sha256', encoding='utf-8') as f:
-            self.assertEqual(f'{digest}  rules.json\n', f.read())
+        for name in os.listdir(r.BUNDLE_DIR):
+            if not name.endswith('.json'):
+                continue
+            with open(os.path.join(r.BUNDLE_DIR, name), 'rb') as f:
+                digest = hashlib.sha256(f.read()).hexdigest()
+            with open(os.path.join(r.BUNDLE_DIR, name + '.sha256'), encoding='utf-8') as f:
+                self.assertEqual(f'{digest}  {name}\n', f.read())
 
-    def test_the_bundle_carries_the_aliases_and_the_trivy_mapping(self):
-        with open(r.BUNDLE_FILE, encoding='utf-8') as f:
-            bundle = json.load(f)
+    def test_there_is_one_bundle_per_rules_folder_and_no_rule_is_in_two(self):
+        folders = sorted(d for d in os.listdir(r.RULES_DIR) if os.path.isdir(os.path.join(r.RULES_DIR, d)))
+        bundles = {}
+        for name in folders:
+            with open(os.path.join(r.BUNDLE_DIR, name + '.json'), encoding='utf-8') as f:
+                bundles[name] = json.load(f)
 
-        self.assertEqual('roslyn', bundle['toolAliases']['microsoft-r-visual-c-compiler'])
-        self.assertEqual('DSO-DEP-0001', bundle['index']['trivy:*'])
+        self.assertTrue(all(b['language'] == n for n, b in bundles.items()))
+        ids = [x['id'] for b in bundles.values() for x in b['rules']]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(len(r.load_rules()), len(ids))
+        self.assertTrue(all(i.startswith('DSO-CS-') for i in (x['id'] for x in bundles['csharp']['rules'])))
+
+    def test_all_json_indexes_every_other_bundle_and_nothing_else(self):
+        import hashlib
+        with open(os.path.join(r.BUNDLE_DIR, 'all.json'), encoding='utf-8') as f:
+            index = json.load(f)
+
+        self.assertEqual({'schemaVersion', 'registryVersion', 'ruleCount', 'bundles'}, set(index))
+        self.assertEqual(sorted(b['file'] for b in index['bundles']), sorted(n for n in os.listdir(r.BUNDLE_DIR) if n.endswith('.json') and n != 'all.json'))
+        for entry in index['bundles']:
+            with open(os.path.join(r.BUNDLE_DIR, entry['file']), 'rb') as f:
+                data = f.read()
+            self.assertEqual(hashlib.sha256(data).hexdigest(), entry['sha256'])
+            self.assertEqual(json.loads(data)['ruleCount'], entry['ruleCount'])
+        self.assertEqual(len(r.load_rules()), index['ruleCount'])
+
+    def test_the_bundles_carry_the_aliases_and_the_trivy_mapping(self):
+        with open(os.path.join(r.BUNDLE_DIR, 'csharp.json'), encoding='utf-8') as f:
+            csharp = json.load(f)
+        with open(os.path.join(r.BUNDLE_DIR, 'dependencies.json'), encoding='utf-8') as f:
+            dependencies = json.load(f)
+
+        self.assertEqual('roslyn', csharp['toolAliases']['microsoft-r-visual-c-compiler'])
+        self.assertEqual('DSO-DEP-0001', dependencies['index']['trivy:*'])
 
 
 class BundleTests(unittest.TestCase):

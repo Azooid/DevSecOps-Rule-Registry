@@ -1,0 +1,18 @@
+id: DSO-CS-0142
+name: Primary constructor parameter is captured and also copied
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, correctness]
+summary: A primary constructor parameter is stored in a field and is also used directly in members, so there are two copies that can drift apart.
+rationale: |
+  The field and the parameter start equal, but a later change to one is not seen through the other, so members disagree about the
+  value.
+remediation: |
+  Use one of them everywhere: either the parameter only, with no field, or the field only, and read it from the initializer.
+sources:
+  - tool: roslyn
+    ruleId: CS9124
+since: 0.6.0

@@ -21,6 +21,7 @@ sources:
     ruleId: "*"
   - tool: trivy
     ruleId: "*"
+security: {cwe: [CWE-1104], owasp: ['A06:2021']}
 since: 0.1.0
 references:
   - https://github.com/advisories

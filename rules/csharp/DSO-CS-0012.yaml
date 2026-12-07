@@ -18,4 +18,14 @@ sources:
     ruleId: CA5359
   - tool: roslyn
     ruleId: MA0039
+security: {cwe: [CWE-295], owasp: ['A07:2021']}
+examples:
+  diagnostics: [CA5359]
+  bad: |
+    public static void TrustEveryone()
+    {
+        ServicePointManager.ServerCertificateValidationCallback += (sender, certificate, chain, errors) => true;
+    }
+  good: |
+    public static HttpClient Client() => new HttpClient();
 since: 0.1.0

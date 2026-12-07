@@ -13,4 +13,5 @@ remediation: Add override if replacing it was intended, new if hiding it was, or
 sources:
 - {tool: roslyn, ruleId: CS0108}
 - {tool: roslyn, ruleId: CS0114}
+- {tool: roslyn, ruleId: CS0109}
 since: 0.3.0

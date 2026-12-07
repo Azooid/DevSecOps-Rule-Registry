@@ -1,0 +1,18 @@
+id: DSO-CS-0141
+name: Primary constructor parameter is never used
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, dead-code]
+summary: A parameter of a primary constructor is not read anywhere in the type.
+rationale: |
+  It is a dependency or value that callers must supply for nothing, and it makes the constructor look like it needs more than it
+  does.
+remediation: |
+  Remove the parameter and update the callers. If it must stay because of a fixed signature, keep it and document why.
+sources:
+  - tool: roslyn
+    ruleId: CS9113
+since: 0.6.0

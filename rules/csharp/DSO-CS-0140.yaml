@@ -1,0 +1,18 @@
+id: DSO-CS-0140
+name: Nullable annotation used outside a nullable context
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [nullability, maintainability]
+summary: A type is annotated as nullable in code where nullable reference types are not enabled.
+rationale: |
+  The annotation has no effect there, so the compiler does not check the contract the annotation promises, and readers assume
+  protection that does not exist.
+remediation: |
+  Enable nullable reference types for the project or file, or remove the annotation. Enabling it project-wide gives the most value.
+sources:
+  - tool: roslyn
+    ruleId: CS8632
+since: 0.6.0

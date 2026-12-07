@@ -14,4 +14,5 @@ remediation: Do not modify the trust store from application code. Ship private a
 sources:
 - {tool: roslyn, ruleId: CA5380}
 - {tool: roslyn, ruleId: CA5381}
+security: {cwe: [CWE-295], owasp: ['A07:2021']}
 since: 0.3.0

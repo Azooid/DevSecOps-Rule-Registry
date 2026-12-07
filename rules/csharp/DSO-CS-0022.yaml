@@ -14,4 +14,23 @@ remediation: Load keys and certificates from a secret store or protected configu
 sources:
 - {tool: roslyn, ruleId: CA5390}
 - {tool: roslyn, ruleId: CA5403}
+security: {cwe: [CWE-798, CWE-321], owasp: ['A02:2021']}
+examples:
+  diagnostics: [CA5390]
+  bad: |
+    public static byte[] Protect(byte[] data)
+    {
+        using var aes = Aes.Create();
+        aes.Key = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 };
+        aes.GenerateIV();
+        return aes.CreateEncryptor().TransformFinalBlock(data, 0, data.Length);
+    }
+  good: |
+    public static byte[] Protect(byte[] data)
+    {
+        using var aes = Aes.Create();
+        aes.GenerateKey();
+        aes.GenerateIV();
+        return aes.CreateEncryptor().TransformFinalBlock(data, 0, data.Length);
+    }
 since: 0.3.0

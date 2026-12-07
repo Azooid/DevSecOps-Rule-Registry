@@ -1,0 +1,54 @@
+{
+  "index": {
+    "nuget-audit:*": "DSO-DEP-0001",
+    "trivy:*": "DSO-DEP-0001"
+  },
+  "language": "dependencies",
+  "registryVersion": "0.6.0",
+  "ruleCount": 1,
+  "rules": [
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
+      "id": "DSO-DEP-0001",
+      "language": "any",
+      "name": "Dependency has a known vulnerability",
+      "rationale": "Publicly known weaknesses in libraries are searched for and exploited quickly, and the project inherits them even when\nit never wrote the vulnerable code. Transitive dependencies are easy to overlook because nobody chose them.\n",
+      "references": [
+        "https://github.com/advisories"
+      ],
+      "remediation": "Upgrade to a version the advisory lists as fixed. For a transitive dependency, upgrade the package that brings it in,\nor add a direct reference to a fixed version. If no fix exists, check whether the vulnerable code path is reachable\nand record the decision as accepted risk with a reason. The actual severity of a finding comes from the advisory and\ncan differ from this rule's default.\n",
+      "security": {
+        "cwe": [
+          "CWE-1104"
+        ],
+        "owasp": [
+          "A06:2021"
+        ]
+      },
+      "severity": "high",
+      "severityFrom": "tool",
+      "since": "0.1.0",
+      "sources": [
+        {
+          "ruleId": "*",
+          "tool": "nuget-audit"
+        },
+        {
+          "ruleId": "*",
+          "tool": "trivy"
+        }
+      ],
+      "status": "active",
+      "summary": "A package the project depends on, directly or through another package, has a published security advisory.",
+      "tags": [
+        "security",
+        "dependencies",
+        "supply-chain"
+      ],
+      "type": "dependency"
+    }
+  ],
+  "schemaVersion": 1,
+  "toolAliases": {}
+}

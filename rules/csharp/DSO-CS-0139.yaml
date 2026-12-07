@@ -1,0 +1,17 @@
+id: DSO-CS-0139
+name: Integer literal ending in a lowercase l
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 1
+status: active
+tags: [style, readability]
+summary: A long literal is written with a lowercase l, which is easy to read as the digit 1.
+rationale: |
+  The literal 10l reads as one hundred and one. A misread number is a hard-to-find defect.
+remediation: |
+  Write the suffix in capitals: L.
+sources:
+  - tool: roslyn
+    ruleId: CS0078
+since: 0.6.0

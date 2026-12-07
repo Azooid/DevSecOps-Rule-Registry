@@ -16,4 +16,5 @@ sources:
     ruleId: MA0009
   - tool: roslyn
     ruleId: MA0023
+security: {cwe: [CWE-1333, CWE-400]}
 since: 0.4.0

@@ -15,4 +15,19 @@ sources:
 - {tool: roslyn, ruleId: CA5379}
 - {tool: roslyn, ruleId: CA5387}
 - {tool: roslyn, ruleId: CA5388}
+security: {cwe: [CWE-916, CWE-327], owasp: ['A02:2021']}
+examples:
+  diagnostics: [CA5387]
+  bad: |
+    public static byte[] Derive(string password, byte[] salt)
+    {
+        using var kdf = new Rfc2898DeriveBytes(password, salt, 1000, HashAlgorithmName.SHA256);
+        return kdf.GetBytes(32);
+    }
+  good: |
+    public static byte[] Derive(string password, byte[] salt)
+    {
+        using var kdf = new Rfc2898DeriveBytes(password, salt, 600000, HashAlgorithmName.SHA256);
+        return kdf.GetBytes(32);
+    }
 since: 0.3.0

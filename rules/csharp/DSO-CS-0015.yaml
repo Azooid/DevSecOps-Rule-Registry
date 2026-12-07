@@ -13,4 +13,5 @@ remediation: Log the full exception on the server and return a short, generic me
   quote.
 sources:
 - {tool: roslyn, ruleId: CA3004}
+security: {cwe: [CWE-209], owasp: ['A04:2021']}
 since: 0.3.0

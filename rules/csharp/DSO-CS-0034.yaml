@@ -12,4 +12,11 @@ remediation: Use RandomNumberGenerator for anything security-related. Keep Rando
   does not matter.
 sources:
 - {tool: roslyn, ruleId: CA5394}
+security: {cwe: [CWE-330, CWE-338], owasp: ['A02:2021']}
+examples:
+  diagnostics: [CA5394]
+  bad: |
+    public static int ResetCode() => new Random().Next(100000, 999999);
+  good: |
+    public static int ResetCode() => RandomNumberGenerator.GetInt32(100000, 999999);
 since: 0.3.0

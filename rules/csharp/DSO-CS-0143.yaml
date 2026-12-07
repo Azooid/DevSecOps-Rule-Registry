@@ -1,0 +1,18 @@
+id: DSO-CS-0143
+name: Volatile field passed by reference
+language: csharp
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [concurrency, reliability]
+summary: A field marked volatile is passed as a ref or out argument.
+rationale: |
+  The callee works through a plain reference, so the volatile guarantees are lost for that access, and the field can be read or
+  written with the wrong ordering across threads.
+remediation: |
+  Read the field into a local, pass the local, and write the result back, or use the Volatile or Interlocked helpers for the access.
+sources:
+  - tool: roslyn
+    ruleId: CS0420
+since: 0.6.0

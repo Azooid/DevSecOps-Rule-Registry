@@ -1,0 +1,25 @@
+{
+  "bundles": [
+    {
+      "file": "csharp.json",
+      "language": "csharp",
+      "ruleCount": 144,
+      "sha256": "3ee64075de38e57e30dbfdc3bf1bc4432fb5ce2c5deebd9c3e7030ea65ec3e28"
+    },
+    {
+      "file": "dependencies.json",
+      "language": "dependencies",
+      "ruleCount": 1,
+      "sha256": "e04209aec3720630eab96e4c7ead40c4b3c37b42313c63de6a98bce7bbc80787"
+    },
+    {
+      "file": "secrets.json",
+      "language": "secrets",
+      "ruleCount": 1,
+      "sha256": "15e538d08af4cf8fbc9087ceb39ff7ab3ec22983a74645c8efc910af04ca9992"
+    }
+  ],
+  "registryVersion": "0.6.0",
+  "ruleCount": 146,
+  "schemaVersion": 1
+}

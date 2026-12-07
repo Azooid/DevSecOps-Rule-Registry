@@ -13,4 +13,11 @@ remediation: Use RSA with at least a 2048-bit key (preferably 3072) or an ellipt
 sources:
 - {tool: roslyn, ruleId: CA5384}
 - {tool: roslyn, ruleId: CA5385}
+security: {cwe: [CWE-326], owasp: ['A02:2021']}
+examples:
+  diagnostics: [CA5385]
+  bad: |
+    public static RSACryptoServiceProvider NewKey() => new RSACryptoServiceProvider(1024);
+  good: |
+    public static RSACryptoServiceProvider NewKey() => new RSACryptoServiceProvider(3072);
 since: 0.3.0

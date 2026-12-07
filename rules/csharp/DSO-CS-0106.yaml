@@ -12,4 +12,6 @@ remediation: Switch to the replacement named in the obsolescence message, or pla
 sources:
 - {tool: roslyn, ruleId: CS0618}
 - {tool: roslyn, ruleId: CS0612}
+- {tool: roslyn, ruleId: CS0672}
+- {tool: roslyn, ruleId: CS0809}
 since: 0.3.0

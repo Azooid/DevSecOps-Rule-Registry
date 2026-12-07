@@ -1,0 +1,17 @@
+id: DSO-CS-0144
+name: Type name is only lowercase
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [style, naming]
+summary: A type is named with only lowercase letters, which the language keeps free for its own future keywords.
+rationale: |
+  The compiler team reserves such names, so a type called after a new keyword stops compiling when the language adds it.
+remediation: |
+  Rename the type with a capital first letter, following the usual naming convention for types.
+sources:
+  - tool: roslyn
+    ruleId: CS8981
+since: 0.6.0

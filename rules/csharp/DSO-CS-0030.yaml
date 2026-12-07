@@ -13,4 +13,5 @@ remediation: Keep every validation check on, and make any custom delegate perfor
 sources:
 - {tool: roslyn, ruleId: CA5404}
 - {tool: roslyn, ruleId: CA5405}
+security: {cwe: [CWE-287], owasp: ['A07:2021']}
 since: 0.3.0

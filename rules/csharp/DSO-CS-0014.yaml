@@ -24,4 +24,18 @@ sources:
 - {tool: roslyn, ruleId: CA3010}
 - {tool: roslyn, ruleId: CA3011}
 - {tool: roslyn, ruleId: CA3012}
+security: {cwe: [CWE-89, CWE-78, CWE-22, CWE-79, CWE-601, CWE-643], owasp: ['A03:2021', 'A01:2021']}
+examples:
+  diagnostics: [CA3006]
+  bad: |
+    public static void Run(HttpRequest request)
+    {
+        Process.Start(request.Query["file"].ToString());
+    }
+  good: |
+    public static void Run(HttpRequest request)
+    {
+        var report = request.Query["format"].ToString() == "pdf" ? "pdf-report" : "text-report";
+        Process.Start(report);
+    }
 since: 0.3.0

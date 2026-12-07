@@ -14,4 +14,5 @@ remediation: Leave revocation checking on (the default). If an environment truly
 sources:
 - {tool: roslyn, ruleId: CA5399}
 - {tool: roslyn, ruleId: CA5400}
+security: {cwe: [CWE-299], owasp: ['A07:2021']}
 since: 0.3.0
