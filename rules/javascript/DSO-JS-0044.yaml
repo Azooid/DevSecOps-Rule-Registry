@@ -1,0 +1,18 @@
+id: DSO-JS-0044
+name: Asynchronous code that can lose or race on data
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 20
+status: active
+tags: [async, correctness]
+summary: A promise executor is async, or a variable is updated across an await in a way that can overwrite another change.
+rationale: |
+  An async executor swallows its own errors, and a read before an await followed by a write after it can discard changes
+  made by another task in between.
+remediation: |
+  Return the promise instead of wrapping it, and read and write the shared value without an await between, or use a lock.
+sources:
+- {tool: eslint, ruleId: no-async-promise-executor}
+- {tool: eslint, ruleId: require-atomic-updates}
+since: 0.7.0

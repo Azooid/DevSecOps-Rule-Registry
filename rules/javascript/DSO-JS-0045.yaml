@@ -1,0 +1,16 @@
+id: DSO-JS-0045
+name: Direct use of an object builtin that can be shadowed
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [correctness]
+summary: The code calls a method such as hasOwnProperty on an object that may define its own version.
+rationale: |
+  An object built from untrusted keys can replace these methods and change what the check does.
+remediation: |
+  Use Object.hasOwn or call the method through Object.prototype.
+sources:
+- {tool: eslint, ruleId: no-prototype-builtins}
+since: 0.7.0

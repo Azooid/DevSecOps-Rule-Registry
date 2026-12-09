@@ -1,0 +1,17 @@
+id: DSO-JS-0070
+name: Import that is never used
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 2
+status: active
+tags: [dead-code, maintainability]
+summary: A name is imported and never referenced in the file.
+rationale: |
+  Unused imports add noise, slow the reader and keep a dependency in the module graph (and sometimes in the bundle) for no reason. They often mean code was removed or a name was changed and the import was forgotten.
+remediation: |
+  Delete the import. If it is there for its side effects, import the module without names and say so in a comment.
+sources:
+  - tool: jscpd-deadcode
+    ruleId: unused-import
+since: 0.7.0

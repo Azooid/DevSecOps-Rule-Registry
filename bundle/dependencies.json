@@ -4,7 +4,7 @@
     "trivy:*": "DSO-DEP-0001"
   },
   "language": "dependencies",
-  "registryVersion": "0.6.0",
+  "registryVersion": "0.7.0",
   "ruleCount": 1,
   "rules": [
     {

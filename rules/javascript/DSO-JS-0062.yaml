@@ -1,0 +1,18 @@
+id: DSO-JS-0062
+name: Type that is too broad to be useful
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [typescript, type-safety]
+summary: A type such as Function, Object, String or {} accepts nearly anything.
+rationale: |
+  These types describe almost every value, so the compiler cannot catch wrong arguments.
+remediation: |
+  Use a specific function signature, object shape, or the lowercase primitive type.
+sources:
+- {tool: eslint, ruleId: '@typescript-eslint/no-unsafe-function-type'}
+- {tool: eslint, ruleId: '@typescript-eslint/no-wrapper-object-types'}
+- {tool: eslint, ruleId: '@typescript-eslint/no-empty-object-type'}
+since: 0.7.0

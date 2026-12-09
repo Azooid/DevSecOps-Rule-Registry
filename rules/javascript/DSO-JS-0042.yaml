@@ -1,0 +1,18 @@
+id: DSO-JS-0042
+name: Function too complex or nested too deeply
+language: javascript
+type: code-smell
+severity: medium
+effortMinutes: 30
+status: active
+tags: [maintainability, complexity]
+summary: A function has too many branches, or blocks are nested too deeply, to be read and tested easily.
+rationale: |
+  Each branch is another path to understand and test. Deeply nested code is where defects hide and where changes go wrong.
+remediation: |
+  Split the function, return early to flatten nesting, and replace long condition chains with a lookup. Generated and
+  parser code may deserve an exception.
+sources:
+- {tool: eslint, ruleId: complexity}
+- {tool: eslint, ruleId: max-depth}
+since: 0.7.0

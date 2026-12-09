@@ -1,0 +1,21 @@
+id: DSO-JS-0004
+name: File opened with a path that is a variable
+language: javascript
+type: hotspot
+severity: medium
+effortMinutes: 20
+status: active
+tags: [security, path-traversal]
+summary: A file system call receives a path that is not a literal, so a crafted path can reach files it should not.
+rationale: |
+  Paths built from user input can contain parent-directory segments or absolute paths that point outside the intended
+  folder, exposing or overwriting other files. Many findings of this kind are harmless, which is why a person has to decide.
+remediation: |
+  Resolve the path against a fixed base directory and refuse the request if the result is not inside it, or map user
+  choices to a list of known files. Mark the finding as accepted when the value is fixed by the program itself.
+sources:
+- {tool: eslint, ruleId: security/detect-non-literal-fs-filename}
+security:
+  cwe: [CWE-22]
+  owasp: ['A01:2021']
+since: 0.7.0

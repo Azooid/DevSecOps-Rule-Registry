@@ -1,0 +1,16 @@
+id: DSO-JS-0060
+name: Explicit any weakens type checking
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [typescript, type-safety]
+summary: A value is typed as any, so the compiler stops checking everything that touches it.
+rationale: |
+  any spreads: a value of that type flows into other code and removes errors the compiler would otherwise catch.
+remediation: |
+  Use a specific type, a generic, or unknown plus a check. Keep any only at the boundary of untyped code and say why.
+sources:
+- {tool: eslint, ruleId: '@typescript-eslint/no-explicit-any'}
+since: 0.7.0

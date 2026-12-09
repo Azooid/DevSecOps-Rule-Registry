@@ -1,0 +1,16 @@
+id: DSO-JS-0040
+name: Boolean cast or call that does nothing
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 2
+status: active
+tags: [maintainability]
+summary: A value is cast to boolean where it is already used as one.
+rationale: |
+  The extra cast adds noise and suggests the author was unsure what the value was.
+remediation: |
+  Remove the cast and use the value as it is.
+sources:
+- {tool: eslint, ruleId: no-extra-boolean-cast}
+since: 0.7.0

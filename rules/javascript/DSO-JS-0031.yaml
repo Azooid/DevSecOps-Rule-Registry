@@ -1,0 +1,20 @@
+id: DSO-JS-0031
+name: Expression with no effect
+language: javascript
+type: bug
+severity: low
+effortMinutes: 5
+status: active
+tags: [correctness]
+summary: A statement computes a value and discards it, or assigns a value to itself.
+rationale: |
+  Statements with no effect usually mean a typo: a missing call, a comparison used as an assignment or the reverse.
+remediation: |
+  Find out what was intended and fix it, or delete the statement.
+sources:
+- {tool: eslint, ruleId: '@typescript-eslint/no-unused-expressions'}
+- {tool: eslint, ruleId: no-self-assign}
+- {tool: eslint, ruleId: no-self-compare}
+- {tool: eslint, ruleId: no-sequences}
+- {tool: eslint, ruleId: no-useless-catch}
+since: 0.7.0

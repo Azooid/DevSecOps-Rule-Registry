@@ -1,0 +1,22 @@
+id: DSO-JS-0005
+name: Regular expression open to catastrophic backtracking
+language: javascript
+type: vulnerability
+severity: medium
+effortMinutes: 30
+status: active
+tags: [security, performance, regex]
+summary: A regular expression can take exponential or quadratic time on crafted input and stall the process.
+rationale: |
+  JavaScript runs on one thread, so a single slow match blocks every other request. Patterns with nested repetition or
+  overlapping alternatives can be driven to run for minutes by a short string, which makes them an easy denial of service.
+remediation: |
+  Rewrite the pattern so each character can only be matched one way: remove nested quantifiers, make alternatives
+  exclusive, and anchor it. Limit the length of the input before matching, or use a linear-time engine for untrusted text.
+sources:
+- {tool: eslint, ruleId: security/detect-unsafe-regex}
+- {tool: eslint, ruleId: regexp/no-super-linear-backtracking}
+- {tool: eslint, ruleId: regexp/no-super-linear-move}
+security:
+  cwe: [CWE-1333]
+since: 0.7.0

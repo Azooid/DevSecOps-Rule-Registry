@@ -1,0 +1,20 @@
+id: DSO-JS-0063
+name: Legacy TypeScript construct
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [typescript, modernization]
+summary: The code uses namespaces, triple-slash references, require imports or other constructs that modules replace.
+rationale: |
+  These forms predate ES modules, work poorly with bundlers and tree shaking, and are discouraged by the language team.
+remediation: |
+  Use ES module import and export, and the module keyword in place of namespace where it is needed.
+sources:
+- {tool: eslint, ruleId: '@typescript-eslint/no-namespace'}
+- {tool: eslint, ruleId: '@typescript-eslint/triple-slash-reference'}
+- {tool: eslint, ruleId: '@typescript-eslint/no-require-imports'}
+- {tool: eslint, ruleId: '@typescript-eslint/prefer-namespace-keyword'}
+- {tool: eslint, ruleId: '@typescript-eslint/no-array-constructor'}
+since: 0.7.0

@@ -1,0 +1,20 @@
+id: DSO-DUP-0001
+name: Block of code duplicated elsewhere
+language: any
+type: code-smell
+severity: low
+effortMinutes: 30
+status: active
+tags: [maintainability, duplication]
+summary: A run of lines appears again, almost token for token, in another place in the repository.
+rationale: |
+  Copied code has to be changed in every copy, and the copies drift apart: one gets a fix, another keeps the bug.
+  Reviewers also have to read the same logic twice, and a defect found in one place is easily missed in the other.
+remediation: |
+  Move the shared logic into one function, class or module and call it from both places, parameterising what differs.
+  Leave it as it is when the copies are expected to evolve separately (two protocols that happen to look alike), or when the
+  repetition is declarative data or generated code, and accept the finding with that reason.
+sources:
+  - tool: jscpd
+    ruleId: duplicated-block
+since: 0.7.0

@@ -1,0 +1,19 @@
+id: DSO-CS-0146
+name: Parameter that is never used
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, dead-code]
+summary: A method takes a parameter that its body never reads.
+rationale: |
+  An unused parameter asks callers to compute and pass a value that is thrown away, and suggests the method does less than
+  its signature promises. In a private or internal method it is dead weight that nobody has noticed.
+remediation: |
+  Remove the parameter and update the callers. Keep it when the signature is fixed by an interface, an override, a delegate
+  type or a framework convention, and name it with a leading underscore or discard so the intent is clear.
+sources:
+  - tool: roslyn
+    ruleId: IDE0060
+since: 0.7.0

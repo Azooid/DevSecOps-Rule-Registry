@@ -1,0 +1,19 @@
+id: DSO-JS-0036
+name: Empty block or pattern
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [maintainability]
+summary: A block, destructuring pattern or character class is empty.
+rationale: |
+  An empty block is either unfinished work or a swallowed error. Empty character classes and patterns match nothing.
+remediation: |
+  Fill it in, or add a comment that says why nothing is needed.
+sources:
+- {tool: eslint, ruleId: no-empty}
+- {tool: eslint, ruleId: no-empty-pattern}
+- {tool: eslint, ruleId: no-empty-character-class}
+- {tool: eslint, ruleId: no-empty-static-block}
+since: 0.7.0

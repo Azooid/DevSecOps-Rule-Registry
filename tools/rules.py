@@ -31,7 +31,7 @@ INDEX_NAME = 'all'  # bundle/all.json lists the other bundles; no rules folder m
 FORBIDDEN_IN_TEXT = ('sonarsource', 'sonarqube', 'sonarlint', 'rspec', 'semgrep.dev', 'semgrep rules')
 
 # Area part of an id, per language.
-AREA = {'csharp': 'CS', 'any': None}
+AREA = {'csharp': 'CS', 'javascript': 'JS', 'any': None}
 
 TEXT_FIELDS = ('name', 'summary', 'rationale', 'remediation')
 
@@ -162,6 +162,7 @@ def problems(rules, registry_version):
 # a rule links to the page, and the bundle carries the package and the link beside each source.
 PACKAGES = [
     (r'CA\d{4}', 'Microsoft.CodeAnalysis.NetAnalyzers', 'https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/{lower}'),
+    (r'IDE\d{4}', 'Microsoft.CodeAnalysis.CSharp.CodeStyle', 'https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/{lower}'),
     (r'CS\d{4}', 'C# compiler', None),
     (r'SYSLIB\d{4}', '.NET SDK', 'https://learn.microsoft.com/dotnet/fundamentals/syslib-diagnostics/{lower}'),
     (r'RCS\d{4}', 'Roslynator.Analyzers', 'https://josefpihrt.github.io/docs/roslynator/analyzers/{id}'),

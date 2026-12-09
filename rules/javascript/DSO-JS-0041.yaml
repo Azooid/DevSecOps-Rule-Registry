@@ -1,0 +1,16 @@
+id: DSO-JS-0041
+name: Loose equality
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [maintainability, correctness]
+summary: The code compares with == or != where the types can differ and be converted silently.
+rationale: |
+  Type coercion makes comparisons such as 0 == '' or null == undefined succeed, which causes subtle bugs.
+remediation: |
+  Use === and !==, and convert explicitly when the types differ. Comparing with null using == is accepted.
+sources:
+- {tool: eslint, ruleId: eqeqeq}
+since: 0.7.0

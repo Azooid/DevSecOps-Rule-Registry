@@ -1,0 +1,21 @@
+id: DSO-JS-0006
+name: Secret or token compared in a way that leaks timing
+language: javascript
+type: hotspot
+severity: low
+effortMinutes: 20
+status: active
+tags: [security, cryptography]
+summary: A value that looks like a secret is compared with an ordinary equality operator.
+rationale: |
+  Normal comparison stops at the first difference, so how long it takes reveals how much of the guess was right. Given
+  enough attempts an attacker can recover a token or signature one character at a time.
+remediation: |
+  Compare secrets with crypto.timingSafeEqual on buffers of equal length, or compare hashes of both values. The finding
+  is a false positive when the compared value is not secret.
+sources:
+- {tool: eslint, ruleId: security/detect-possible-timing-attacks}
+security:
+  cwe: [CWE-208]
+  owasp: ['A02:2021']
+since: 0.7.0

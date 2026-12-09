@@ -1,0 +1,22 @@
+id: DSO-JS-0033
+name: Comparison or operator that is always wrong
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [correctness]
+summary: A comparison uses NaN or an invalid type name, compares with negative zero, or negates the wrong side.
+rationale: |
+  These expressions always give the same answer whatever the data is, so the check they are meant to perform never
+  happens.
+remediation: |
+  Use Number.isNaN for NaN, compare typeof against a valid type name, and add parentheses where negation applies to the
+  whole expression.
+sources:
+- {tool: eslint, ruleId: use-isnan}
+- {tool: eslint, ruleId: valid-typeof}
+- {tool: eslint, ruleId: no-compare-neg-zero}
+- {tool: eslint, ruleId: no-loss-of-precision}
+- {tool: eslint, ruleId: no-sparse-arrays}
+since: 0.7.0

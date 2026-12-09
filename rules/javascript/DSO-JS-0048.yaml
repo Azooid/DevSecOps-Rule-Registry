@@ -1,0 +1,16 @@
+id: DSO-JS-0048
+name: Assignment inside a return
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 2
+status: active
+tags: [maintainability]
+summary: A return statement also assigns a value.
+rationale: |
+  It reads like a comparison and is often a typo.
+remediation: |
+  Assign first, then return.
+sources:
+- {tool: eslint, ruleId: no-return-assign}
+since: 0.7.0

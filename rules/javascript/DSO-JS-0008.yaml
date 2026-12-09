@@ -1,0 +1,22 @@
+id: DSO-JS-0008
+name: Module or pattern chosen at run time from a variable
+language: javascript
+type: hotspot
+severity: low
+effortMinutes: 20
+status: active
+tags: [security, injection]
+summary: require or the RegExp constructor receives a value that is not a literal.
+rationale: |
+  A variable module path lets input decide which code is loaded, and a variable pattern lets input change what a
+  match means or make it slow. Both are legitimate at times, and risky when the value is not controlled by the program.
+remediation: |
+  Choose between known modules with a map or a switch, and escape any text that must become part of a pattern. Accept the
+  finding when the value is a constant or validated against a fixed list.
+sources:
+- {tool: eslint, ruleId: security/detect-non-literal-require}
+- {tool: eslint, ruleId: security/detect-non-literal-regexp}
+security:
+  cwe: [CWE-829]
+  owasp: ['A08:2021']
+since: 0.7.0

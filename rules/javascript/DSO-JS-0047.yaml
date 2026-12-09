@@ -1,0 +1,16 @@
+id: DSO-JS-0047
+name: Template placeholder in a plain string
+language: javascript
+type: bug
+severity: low
+effortMinutes: 2
+status: active
+tags: [correctness]
+summary: A normal string contains a ${...} placeholder, so the value is not substituted.
+rationale: |
+  The text was probably meant to be a template literal, and the user will see the placeholder.
+remediation: |
+  Use backticks, or remove the placeholder if it is meant literally.
+sources:
+- {tool: eslint, ruleId: no-template-curly-in-string}
+since: 0.7.0

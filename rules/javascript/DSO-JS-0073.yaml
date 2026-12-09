@@ -1,0 +1,17 @@
+id: DSO-JS-0073
+name: File that no other file imports
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [dead-code, maintainability]
+summary: A source file is not imported by anything and is not an entry point.
+rationale: |
+  An orphaned file is almost always left over from a move or a removed feature. It still costs reading, searching and maintenance, and it can be mistaken for the real implementation.
+remediation: |
+  Delete the file. If a tool loads it by convention (a script run by name, a framework route, a config file), accept the finding with that reason.
+sources:
+  - tool: jscpd-deadcode
+    ruleId: unused-file
+since: 0.7.0

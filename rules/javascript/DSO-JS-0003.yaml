@@ -1,0 +1,23 @@
+id: DSO-JS-0003
+name: Operating system command started from code
+language: javascript
+type: hotspot
+severity: medium
+effortMinutes: 30
+status: active
+tags: [security, injection]
+summary: The code starts a child process, which is dangerous when any part of the command comes from outside.
+rationale: |
+  Commands built by joining strings can be changed by input that contains shell characters, which lets an attacker run
+  other programs with the privileges of the service. Even with fixed text the child inherits the environment and runs
+  whatever is first on the search path.
+remediation: |
+  Prefer a library over a shell command. When a process is needed, use execFile or spawn with the program and its
+  arguments as separate values, never a single string, no shell option, and an allow-list for anything that varies.
+  Accept the finding once the arguments are shown to be constants or validated.
+sources:
+- {tool: eslint, ruleId: security/detect-child-process}
+security:
+  cwe: [CWE-78]
+  owasp: ['A03:2021']
+since: 0.7.0

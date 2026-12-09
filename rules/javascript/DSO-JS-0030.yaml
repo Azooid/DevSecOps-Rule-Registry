@@ -1,0 +1,21 @@
+id: DSO-JS-0030
+name: Unused variable, import, label or member
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [unused, maintainability]
+summary: Something is declared or assigned and never used.
+rationale: |
+  Unused names are clutter at best and, at worst, show that the code does not do what its author intended, such as a
+  computed value that was meant to be returned. They also pull unneeded modules into the bundle.
+remediation: |
+  Remove it. If the name is required by a signature, prefix it with an underscore and configure the rule to allow that.
+sources:
+- {tool: eslint, ruleId: '@typescript-eslint/no-unused-vars'}
+- {tool: eslint, ruleId: no-unused-labels}
+- {tool: eslint, ruleId: no-unused-private-class-members}
+- {tool: eslint, ruleId: no-useless-assignment}
+- {tool: eslint, ruleId: no-unassigned-vars}
+since: 0.7.0

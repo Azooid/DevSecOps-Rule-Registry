@@ -1,0 +1,16 @@
+id: DSO-JS-0049
+name: Label shares a name with a variable
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 2
+status: active
+tags: [maintainability]
+summary: A label uses the same name as a variable in scope.
+rationale: |
+  It makes the code harder to read and to search.
+remediation: |
+  Rename the label so it differs from every variable name.
+sources:
+- {tool: eslint, ruleId: no-label-var}
+since: 0.7.0

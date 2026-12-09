@@ -1,0 +1,18 @@
+id: DSO-JS-0020
+name: React hooks called where React cannot track them
+language: javascript
+type: bug
+severity: high
+effortMinutes: 20
+status: active
+tags: [react, correctness]
+summary: A hook is called inside a condition, a loop, a nested function or after an early return.
+rationale: |
+  React matches hook state by call order. If the order changes between renders, values end up attached to the wrong hook
+  and the component fails in ways that are hard to trace.
+remediation: |
+  Call hooks only at the top level of a component or custom hook, before any return. Move the condition inside the hook
+  or into a child component.
+sources:
+- {tool: eslint, ruleId: react-hooks/rules-of-hooks}
+since: 0.7.0

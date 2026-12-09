@@ -1,0 +1,20 @@
+id: DSO-JS-0038
+name: Pattern that is invalid or misleading
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [regex, correctness]
+summary: A regular expression contains a control character, bad backreference, misleading character class or similar mistake.
+rationale: |
+  These patterns match something different from what the author expects, or nothing at all.
+remediation: |
+  Rewrite the pattern, and test it with samples that should and should not match.
+sources:
+- {tool: eslint, ruleId: no-control-regex}
+- {tool: eslint, ruleId: no-invalid-regexp}
+- {tool: eslint, ruleId: no-misleading-character-class}
+- {tool: eslint, ruleId: no-useless-backreference}
+- {tool: eslint, ruleId: no-regex-spaces}
+since: 0.7.0

@@ -1,0 +1,19 @@
+id: DSO-JS-0039
+name: Escape, octal or whitespace that has no meaning
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [maintainability]
+summary: A string or pattern has an unnecessary escape, an octal literal, or unusual whitespace.
+rationale: |
+  Meaningless escapes hide typos, octal forms are legacy, and irregular whitespace is invisible in review.
+remediation: |
+  Remove the escape, use a hexadecimal or decimal form, and replace odd whitespace with a normal space.
+sources:
+- {tool: eslint, ruleId: no-useless-escape}
+- {tool: eslint, ruleId: no-octal}
+- {tool: eslint, ruleId: no-nonoctal-decimal-escape}
+- {tool: eslint, ruleId: no-irregular-whitespace}
+since: 0.7.0

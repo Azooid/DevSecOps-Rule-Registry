@@ -1,0 +1,20 @@
+id: DSO-JS-0012
+name: CSRF protection configured in the wrong order
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [security, csrf, express]
+summary: The CSRF middleware is registered before method-override, so a forged method can slip past it.
+rationale: |
+  When the middleware that checks tokens runs first, a later override can turn a harmless request into a state changing
+  one after the check has already passed.
+remediation: |
+  Register methodOverride before the CSRF middleware so the check sees the final method.
+sources:
+- {tool: eslint, ruleId: security/detect-no-csrf-before-method-override}
+security:
+  cwe: [CWE-352]
+  owasp: ['A01:2021']
+since: 0.7.0

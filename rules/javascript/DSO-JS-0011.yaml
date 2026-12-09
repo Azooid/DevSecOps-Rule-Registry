@@ -1,0 +1,21 @@
+id: DSO-JS-0011
+name: Hidden or look-alike characters in source
+language: javascript
+type: vulnerability
+severity: medium
+effortMinutes: 15
+status: active
+tags: [security, supply-chain]
+summary: The file holds bidirectional control characters or invisible characters that change how the code reads.
+rationale: |
+  Reordering and invisible characters let the text a reviewer sees differ from the text the compiler runs, which is a
+  known way to hide a change in plain sight. They have almost no legitimate use in source code.
+remediation: |
+  Delete the characters, or write them as escape sequences inside a string if they are really needed. Treat an
+  unexplained occurrence in a contribution as suspicious.
+sources:
+- {tool: eslint, ruleId: security/detect-bidi-characters}
+- {tool: eslint, ruleId: security/detect-invisible-characters}
+security:
+  cwe: [CWE-451]
+since: 0.7.0

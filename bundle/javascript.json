@@ -1,0 +1,1560 @@
+{
+  "index": {
+    "eslint:@typescript-eslint/ban-ts-comment": "DSO-JS-0061",
+    "eslint:@typescript-eslint/no-array-constructor": "DSO-JS-0063",
+    "eslint:@typescript-eslint/no-duplicate-enum-values": "DSO-JS-0064",
+    "eslint:@typescript-eslint/no-empty-object-type": "DSO-JS-0062",
+    "eslint:@typescript-eslint/no-explicit-any": "DSO-JS-0060",
+    "eslint:@typescript-eslint/no-extra-non-null-assertion": "DSO-JS-0061",
+    "eslint:@typescript-eslint/no-misused-new": "DSO-JS-0064",
+    "eslint:@typescript-eslint/no-namespace": "DSO-JS-0063",
+    "eslint:@typescript-eslint/no-non-null-asserted-optional-chain": "DSO-JS-0061",
+    "eslint:@typescript-eslint/no-require-imports": "DSO-JS-0063",
+    "eslint:@typescript-eslint/no-this-alias": "DSO-JS-0064",
+    "eslint:@typescript-eslint/no-unnecessary-type-constraint": "DSO-JS-0064",
+    "eslint:@typescript-eslint/no-unsafe-declaration-merging": "DSO-JS-0064",
+    "eslint:@typescript-eslint/no-unsafe-function-type": "DSO-JS-0062",
+    "eslint:@typescript-eslint/no-unused-expressions": "DSO-JS-0031",
+    "eslint:@typescript-eslint/no-unused-vars": "DSO-JS-0030",
+    "eslint:@typescript-eslint/no-wrapper-object-types": "DSO-JS-0062",
+    "eslint:@typescript-eslint/prefer-as-const": "DSO-JS-0061",
+    "eslint:@typescript-eslint/prefer-namespace-keyword": "DSO-JS-0063",
+    "eslint:@typescript-eslint/triple-slash-reference": "DSO-JS-0063",
+    "eslint:complexity": "DSO-JS-0042",
+    "eslint:eqeqeq": "DSO-JS-0041",
+    "eslint:for-direction": "DSO-JS-0032",
+    "eslint:max-depth": "DSO-JS-0042",
+    "eslint:no-async-promise-executor": "DSO-JS-0044",
+    "eslint:no-case-declarations": "DSO-JS-0037",
+    "eslint:no-compare-neg-zero": "DSO-JS-0033",
+    "eslint:no-cond-assign": "DSO-JS-0032",
+    "eslint:no-constant-binary-expression": "DSO-JS-0032",
+    "eslint:no-constant-condition": "DSO-JS-0032",
+    "eslint:no-control-regex": "DSO-JS-0038",
+    "eslint:no-debugger": "DSO-JS-0046",
+    "eslint:no-delete-var": "DSO-JS-0034",
+    "eslint:no-dupe-else-if": "DSO-JS-0032",
+    "eslint:no-duplicate-case": "DSO-JS-0032",
+    "eslint:no-empty": "DSO-JS-0036",
+    "eslint:no-empty-character-class": "DSO-JS-0036",
+    "eslint:no-empty-pattern": "DSO-JS-0036",
+    "eslint:no-empty-static-block": "DSO-JS-0036",
+    "eslint:no-eval": "DSO-JS-0001",
+    "eslint:no-ex-assign": "DSO-JS-0034",
+    "eslint:no-extra-boolean-cast": "DSO-JS-0040",
+    "eslint:no-fallthrough": "DSO-JS-0035",
+    "eslint:no-global-assign": "DSO-JS-0034",
+    "eslint:no-implied-eval": "DSO-JS-0001",
+    "eslint:no-invalid-regexp": "DSO-JS-0038",
+    "eslint:no-irregular-whitespace": "DSO-JS-0039",
+    "eslint:no-label-var": "DSO-JS-0049",
+    "eslint:no-loss-of-precision": "DSO-JS-0033",
+    "eslint:no-misleading-character-class": "DSO-JS-0038",
+    "eslint:no-new-func": "DSO-JS-0001",
+    "eslint:no-nonoctal-decimal-escape": "DSO-JS-0039",
+    "eslint:no-octal": "DSO-JS-0039",
+    "eslint:no-prototype-builtins": "DSO-JS-0045",
+    "eslint:no-regex-spaces": "DSO-JS-0038",
+    "eslint:no-return-assign": "DSO-JS-0048",
+    "eslint:no-self-assign": "DSO-JS-0031",
+    "eslint:no-self-compare": "DSO-JS-0031",
+    "eslint:no-sequences": "DSO-JS-0031",
+    "eslint:no-shadow-restricted-names": "DSO-JS-0034",
+    "eslint:no-sparse-arrays": "DSO-JS-0033",
+    "eslint:no-template-curly-in-string": "DSO-JS-0047",
+    "eslint:no-throw-literal": "DSO-JS-0043",
+    "eslint:no-unassigned-vars": "DSO-JS-0030",
+    "eslint:no-unexpected-multiline": "DSO-JS-0035",
+    "eslint:no-unmodified-loop-condition": "DSO-JS-0032",
+    "eslint:no-unreachable-loop": "DSO-JS-0032",
+    "eslint:no-unsafe-finally": "DSO-JS-0035",
+    "eslint:no-unsafe-optional-chaining": "DSO-JS-0035",
+    "eslint:no-unsanitized/method": "DSO-JS-0002",
+    "eslint:no-unsanitized/property": "DSO-JS-0002",
+    "eslint:no-unused-labels": "DSO-JS-0030",
+    "eslint:no-unused-private-class-members": "DSO-JS-0030",
+    "eslint:no-useless-assignment": "DSO-JS-0030",
+    "eslint:no-useless-backreference": "DSO-JS-0038",
+    "eslint:no-useless-catch": "DSO-JS-0031",
+    "eslint:no-useless-escape": "DSO-JS-0039",
+    "eslint:no-var": "DSO-JS-0050",
+    "eslint:prefer-const": "DSO-JS-0050",
+    "eslint:prefer-rest-params": "DSO-JS-0050",
+    "eslint:prefer-spread": "DSO-JS-0050",
+    "eslint:preserve-caught-error": "DSO-JS-0043",
+    "eslint:react-hooks/exhaustive-deps": "DSO-JS-0021",
+    "eslint:react-hooks/rules-of-hooks": "DSO-JS-0020",
+    "eslint:regexp/no-super-linear-backtracking": "DSO-JS-0005",
+    "eslint:regexp/no-super-linear-move": "DSO-JS-0005",
+    "eslint:require-atomic-updates": "DSO-JS-0044",
+    "eslint:require-yield": "DSO-JS-0035",
+    "eslint:security/detect-bidi-characters": "DSO-JS-0011",
+    "eslint:security/detect-buffer-noassert": "DSO-JS-0010",
+    "eslint:security/detect-child-process": "DSO-JS-0003",
+    "eslint:security/detect-disable-mustache-escape": "DSO-JS-0010",
+    "eslint:security/detect-eval-with-expression": "DSO-JS-0001",
+    "eslint:security/detect-invisible-characters": "DSO-JS-0011",
+    "eslint:security/detect-new-buffer": "DSO-JS-0010",
+    "eslint:security/detect-no-csrf-before-method-override": "DSO-JS-0012",
+    "eslint:security/detect-non-literal-fs-filename": "DSO-JS-0004",
+    "eslint:security/detect-non-literal-regexp": "DSO-JS-0008",
+    "eslint:security/detect-non-literal-require": "DSO-JS-0008",
+    "eslint:security/detect-object-injection": "DSO-JS-0009",
+    "eslint:security/detect-possible-timing-attacks": "DSO-JS-0006",
+    "eslint:security/detect-pseudoRandomBytes": "DSO-JS-0007",
+    "eslint:security/detect-unsafe-regex": "DSO-JS-0005",
+    "eslint:use-isnan": "DSO-JS-0033",
+    "eslint:valid-typeof": "DSO-JS-0033",
+    "jscpd-deadcode:unused-export": "DSO-JS-0072",
+    "jscpd-deadcode:unused-file": "DSO-JS-0073",
+    "jscpd-deadcode:unused-import": "DSO-JS-0070",
+    "jscpd-deadcode:unused-member": "DSO-JS-0071",
+    "jscpd-deadcode:unused-symbol": "DSO-JS-0071"
+  },
+  "language": "javascript",
+  "registryVersion": "0.7.0",
+  "ruleCount": 44,
+  "rules": [
+    {
+      "effortMinutes": 45,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0001",
+      "language": "javascript",
+      "name": "Code built from a string and executed",
+      "rationale": "If any part of the string can be influenced by a user, a file or a network response, whoever controls it controls the\nprogram. Evaluated strings also bypass static analysis, minification and content security policies, so they are hard to\nreview and to protect.\n",
+      "remediation": "Replace the evaluation with data and a lookup: parse JSON with JSON.parse, pick behaviour from a map of known\nfunctions, or pass a function instead of a string to setTimeout and setInterval. Keep dynamic evaluation only for a tool\nthat exists to run code, and then run it in an isolated context.\n",
+      "security": {
+        "cwe": [
+          "CWE-95"
+        ],
+        "owasp": [
+          "A03:2021"
+        ]
+      },
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-eval",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-implied-eval",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-new-func",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "security/detect-eval-with-expression",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "Text is turned into running code with eval, the Function constructor or a string passed to a timer.",
+      "tags": [
+        "security",
+        "injection"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0002",
+      "language": "javascript",
+      "name": "Unsanitised value written to an HTML or script sink",
+      "rationale": "Browsers parse these sinks as markup, so a value containing a script tag or an event handler attribute runs in the\npage with the user's session. This is the usual route to cross-site scripting, and it is easy to introduce when text from\na query string, a message or an API response is shown without encoding.\n",
+      "remediation": "Set textContent instead of innerHTML for plain text, build elements with the DOM API, or pass the value through a\nsanitiser that is built for the purpose before it reaches the sink. Where HTML really is intended, sanitise on the way in\nand keep the sanitised result in a type that cannot be mistaken for text.\n",
+      "security": {
+        "cwe": [
+          "CWE-79"
+        ],
+        "owasp": [
+          "A03:2021"
+        ]
+      },
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-unsanitized/method",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unsanitized/property",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A value that is not a constant is written into innerHTML, outerHTML, insertAdjacentHTML, document.write or a similar sink.",
+      "tags": [
+        "security",
+        "xss"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0003",
+      "language": "javascript",
+      "name": "Operating system command started from code",
+      "rationale": "Commands built by joining strings can be changed by input that contains shell characters, which lets an attacker run\nother programs with the privileges of the service. Even with fixed text the child inherits the environment and runs\nwhatever is first on the search path.\n",
+      "remediation": "Prefer a library over a shell command. When a process is needed, use execFile or spawn with the program and its\narguments as separate values, never a single string, no shell option, and an allow-list for anything that varies.\nAccept the finding once the arguments are shown to be constants or validated.\n",
+      "security": {
+        "cwe": [
+          "CWE-78"
+        ],
+        "owasp": [
+          "A03:2021"
+        ]
+      },
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-child-process",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code starts a child process, which is dangerous when any part of the command comes from outside.",
+      "tags": [
+        "security",
+        "injection"
+      ],
+      "type": "hotspot"
+    },
+    {
+      "effortMinutes": 20,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0004",
+      "language": "javascript",
+      "name": "File opened with a path that is a variable",
+      "rationale": "Paths built from user input can contain parent-directory segments or absolute paths that point outside the intended\nfolder, exposing or overwriting other files. Many findings of this kind are harmless, which is why a person has to decide.\n",
+      "remediation": "Resolve the path against a fixed base directory and refuse the request if the result is not inside it, or map user\nchoices to a list of known files. Mark the finding as accepted when the value is fixed by the program itself.\n",
+      "security": {
+        "cwe": [
+          "CWE-22"
+        ],
+        "owasp": [
+          "A01:2021"
+        ]
+      },
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A file system call receives a path that is not a literal, so a crafted path can reach files it should not.",
+      "tags": [
+        "security",
+        "path-traversal"
+      ],
+      "type": "hotspot"
+    },
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0005",
+      "language": "javascript",
+      "name": "Regular expression open to catastrophic backtracking",
+      "rationale": "JavaScript runs on one thread, so a single slow match blocks every other request. Patterns with nested repetition or\noverlapping alternatives can be driven to run for minutes by a short string, which makes them an easy denial of service.\n",
+      "remediation": "Rewrite the pattern so each character can only be matched one way: remove nested quantifiers, make alternatives\nexclusive, and anchor it. Limit the length of the input before matching, or use a linear-time engine for untrusted text.\n",
+      "security": {
+        "cwe": [
+          "CWE-1333"
+        ]
+      },
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-unsafe-regex",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "regexp/no-super-linear-backtracking",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "regexp/no-super-linear-move",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A regular expression can take exponential or quadratic time on crafted input and stall the process.",
+      "tags": [
+        "security",
+        "performance",
+        "regex"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0006",
+      "language": "javascript",
+      "name": "Secret or token compared in a way that leaks timing",
+      "rationale": "Normal comparison stops at the first difference, so how long it takes reveals how much of the guess was right. Given\nenough attempts an attacker can recover a token or signature one character at a time.\n",
+      "remediation": "Compare secrets with crypto.timingSafeEqual on buffers of equal length, or compare hashes of both values. The finding\nis a false positive when the compared value is not secret.\n",
+      "security": {
+        "cwe": [
+          "CWE-208"
+        ],
+        "owasp": [
+          "A02:2021"
+        ]
+      },
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-possible-timing-attacks",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A value that looks like a secret is compared with an ordinary equality operator.",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "type": "hotspot"
+    },
+    {
+      "effortMinutes": 15,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0007",
+      "language": "javascript",
+      "name": "Predictable random bytes",
+      "rationale": "Tokens, keys and identifiers generated with a predictable source can be guessed, which defeats the protection they\nare meant to give. The function is also deprecated.\n",
+      "remediation": "Use crypto.randomBytes, crypto.randomUUID or crypto.getRandomValues for anything security related.\n",
+      "security": {
+        "cwe": [
+          "CWE-338"
+        ],
+        "owasp": [
+          "A02:2021"
+        ]
+      },
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-pseudoRandomBytes",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code calls crypto.pseudoRandomBytes, which does not promise unpredictable output.",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 20,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0008",
+      "language": "javascript",
+      "name": "Module or pattern chosen at run time from a variable",
+      "rationale": "A variable module path lets input decide which code is loaded, and a variable pattern lets input change what a\nmatch means or make it slow. Both are legitimate at times, and risky when the value is not controlled by the program.\n",
+      "remediation": "Choose between known modules with a map or a switch, and escape any text that must become part of a pattern. Accept the\nfinding when the value is a constant or validated against a fixed list.\n",
+      "security": {
+        "cwe": [
+          "CWE-829"
+        ],
+        "owasp": [
+          "A08:2021"
+        ]
+      },
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-non-literal-require",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "security/detect-non-literal-regexp",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "require or the RegExp constructor receives a value that is not a literal.",
+      "tags": [
+        "security",
+        "injection"
+      ],
+      "type": "hotspot"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": false,
+      "id": "DSO-JS-0009",
+      "language": "javascript",
+      "name": "Object property chosen by a variable key",
+      "rationale": "Keys such as __proto__ or constructor reach the prototype chain, which lets crafted input change the behaviour of every\nobject. The check matches almost every bracket access, so most findings are noise and the rule is off until it is wanted.\n",
+      "remediation": "Use a Map for dynamic keys, create lookup objects with a null prototype, or check the key against an allow-list before\nusing it.\n",
+      "security": {
+        "cwe": [
+          "CWE-1321"
+        ],
+        "owasp": [
+          "A03:2021"
+        ]
+      },
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-object-injection",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "An object is read or written with a key held in a variable, which can reach inherited or special properties.",
+      "tags": [
+        "security",
+        "prototype-pollution"
+      ],
+      "type": "hotspot"
+    },
+    {
+      "effortMinutes": 15,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0010",
+      "language": "javascript",
+      "name": "Legacy buffer or template escaping setting",
+      "rationale": "The old Buffer constructor can expose uninitialised memory, the no-assert variants skip bounds checks, and disabling\nthe escape setting of a template engine removes its protection against injected markup.\n",
+      "remediation": "Use Buffer.from and Buffer.alloc, drop the no-assert argument, and leave template escaping on; mark only the content that\nis known to be safe.\n",
+      "security": {
+        "cwe": [
+          "CWE-665"
+        ]
+      },
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-new-buffer",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "security/detect-buffer-noassert",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "security/detect-disable-mustache-escape",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code uses an unsafe Buffer constructor or option, or turns off template escaping.",
+      "tags": [
+        "security",
+        "deprecated"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 15,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0011",
+      "language": "javascript",
+      "name": "Hidden or look-alike characters in source",
+      "rationale": "Reordering and invisible characters let the text a reviewer sees differ from the text the compiler runs, which is a\nknown way to hide a change in plain sight. They have almost no legitimate use in source code.\n",
+      "remediation": "Delete the characters, or write them as escape sequences inside a string if they are really needed. Treat an\nunexplained occurrence in a contribution as suspicious.\n",
+      "security": {
+        "cwe": [
+          "CWE-451"
+        ]
+      },
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-bidi-characters",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "security/detect-invisible-characters",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The file holds bidirectional control characters or invisible characters that change how the code reads.",
+      "tags": [
+        "security",
+        "supply-chain"
+      ],
+      "type": "vulnerability"
+    },
+    {
+      "effortMinutes": 15,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0012",
+      "language": "javascript",
+      "name": "CSRF protection configured in the wrong order",
+      "rationale": "When the middleware that checks tokens runs first, a later override can turn a harmless request into a state changing\none after the check has already passed.\n",
+      "remediation": "Register methodOverride before the CSRF middleware so the check sees the final method.\n",
+      "security": {
+        "cwe": [
+          "CWE-352"
+        ],
+        "owasp": [
+          "A01:2021"
+        ]
+      },
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "security/detect-no-csrf-before-method-override",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The CSRF middleware is registered before method-override, so a forged method can slip past it.",
+      "tags": [
+        "security",
+        "csrf",
+        "express"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 20,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0020",
+      "language": "javascript",
+      "name": "React hooks called where React cannot track them",
+      "rationale": "React matches hook state by call order. If the order changes between renders, values end up attached to the wrong hook\nand the component fails in ways that are hard to trace.\n",
+      "remediation": "Call hooks only at the top level of a component or custom hook, before any return. Move the condition inside the hook\nor into a child component.\n",
+      "severity": "high",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "react-hooks/rules-of-hooks",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A hook is called inside a condition, a loop, a nested function or after an early return.",
+      "tags": [
+        "react",
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 15,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0021",
+      "language": "javascript",
+      "name": "Hook dependency list is incomplete",
+      "rationale": "The function closes over the value from the render when it was created. If the value changes and is not listed, the\neffect keeps using the old one, which causes bugs that only appear after the second interaction.\n",
+      "remediation": "Add the missing values, or restructure so the effect does not need them: move functions inside it, use a functional\nstate update, or keep a ref for a value that must not trigger the effect.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "react-hooks/exhaustive-deps",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "An effect or memo uses a value that is missing from its dependency list, so it can run with stale data.",
+      "tags": [
+        "react",
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0030",
+      "language": "javascript",
+      "name": "Unused variable, import, label or member",
+      "rationale": "Unused names are clutter at best and, at worst, show that the code does not do what its author intended, such as a\ncomputed value that was meant to be returned. They also pull unneeded modules into the bundle.\n",
+      "remediation": "Remove it. If the name is required by a signature, prefix it with an underscore and configure the rule to allow that.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unused-labels",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unused-private-class-members",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-useless-assignment",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unassigned-vars",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "Something is declared or assigned and never used.",
+      "tags": [
+        "unused",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0031",
+      "language": "javascript",
+      "name": "Expression with no effect",
+      "rationale": "Statements with no effect usually mean a typo: a missing call, a comparison used as an assignment or the reverse.\n",
+      "remediation": "Find out what was intended and fix it, or delete the statement.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/no-unused-expressions",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-self-assign",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-self-compare",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-sequences",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-useless-catch",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A statement computes a value and discards it, or assigns a value to itself.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0032",
+      "language": "javascript",
+      "name": "Condition or loop that cannot behave as written",
+      "rationale": "Such code hides a mistake in the logic, such as a wrong operator, a missing update or a branch that can never run, and\ncan turn into an infinite loop or silently skipped work.\n",
+      "remediation": "Correct the condition or the loop update, or remove the dead branch. For a deliberate infinite loop, use an explicit\nbreak condition and a comment.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-constant-condition",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-constant-binary-expression",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unreachable-loop",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unmodified-loop-condition",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "for-direction",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-dupe-else-if",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-duplicate-case",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-cond-assign",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A condition is always true or false, a loop can never repeat, or a loop condition never changes.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0033",
+      "language": "javascript",
+      "name": "Comparison or operator that is always wrong",
+      "rationale": "These expressions always give the same answer whatever the data is, so the check they are meant to perform never\nhappens.\n",
+      "remediation": "Use Number.isNaN for NaN, compare typeof against a valid type name, and add parentheses where negation applies to the\nwhole expression.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "use-isnan",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "valid-typeof",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-compare-neg-zero",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-loss-of-precision",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-sparse-arrays",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A comparison uses NaN or an invalid type name, compares with negative zero, or negates the wrong side.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0034",
+      "language": "javascript",
+      "name": "Assignment to a name that must not be changed",
+      "rationale": "Overwriting these names changes behaviour elsewhere in surprising ways, and some forms are silently ignored in strict\nmode.\n",
+      "remediation": "Use a new local variable instead, and do not touch built-in names.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-ex-assign",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-global-assign",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-shadow-restricted-names",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-delete-var",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "Code reassigns an exception variable, a global, a restricted name or deletes a variable.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0035",
+      "language": "javascript",
+      "name": "Control flow that skips or leaks out of a block",
+      "rationale": "Unintended fall-through and early exits from finally swallow exceptions and run code that was not meant to run.\n",
+      "remediation": "End each case with break or return, say so in a comment when fall-through is intended, and keep control flow statements\nout of finally.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-fallthrough",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unsafe-finally",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unsafe-optional-chaining",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-unexpected-multiline",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "require-yield",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A case falls through into the next, a finally block exits early, or an optional chain is used where it can fail.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0036",
+      "language": "javascript",
+      "name": "Empty block or pattern",
+      "rationale": "An empty block is either unfinished work or a swallowed error. Empty character classes and patterns match nothing.\n",
+      "remediation": "Fill it in, or add a comment that says why nothing is needed.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-empty",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-empty-pattern",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-empty-character-class",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-empty-static-block",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A block, destructuring pattern or character class is empty.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0037",
+      "language": "javascript",
+      "name": "Declaration inside a case clause",
+      "rationale": "The declaration belongs to the whole switch, so reading it in another clause gives an uninitialised value.\n",
+      "remediation": "Wrap the clause body in braces.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-case-declarations",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A let, const, function or class is declared directly in a case clause, where it is visible to the other clauses.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0038",
+      "language": "javascript",
+      "name": "Pattern that is invalid or misleading",
+      "rationale": "These patterns match something different from what the author expects, or nothing at all.\n",
+      "remediation": "Rewrite the pattern, and test it with samples that should and should not match.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-control-regex",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-invalid-regexp",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-misleading-character-class",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-useless-backreference",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-regex-spaces",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A regular expression contains a control character, bad backreference, misleading character class or similar mistake.",
+      "tags": [
+        "regex",
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0039",
+      "language": "javascript",
+      "name": "Escape, octal or whitespace that has no meaning",
+      "rationale": "Meaningless escapes hide typos, octal forms are legacy, and irregular whitespace is invisible in review.\n",
+      "remediation": "Remove the escape, use a hexadecimal or decimal form, and replace odd whitespace with a normal space.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-useless-escape",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-octal",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-nonoctal-decimal-escape",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "no-irregular-whitespace",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A string or pattern has an unnecessary escape, an octal literal, or unusual whitespace.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0040",
+      "language": "javascript",
+      "name": "Boolean cast or call that does nothing",
+      "rationale": "The extra cast adds noise and suggests the author was unsure what the value was.\n",
+      "remediation": "Remove the cast and use the value as it is.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-extra-boolean-cast",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A value is cast to boolean where it is already used as one.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0041",
+      "language": "javascript",
+      "name": "Loose equality",
+      "rationale": "Type coercion makes comparisons such as 0 == '' or null == undefined succeed, which causes subtle bugs.\n",
+      "remediation": "Use === and !==, and convert explicitly when the types differ. Comparing with null using == is accepted.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "eqeqeq",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code compares with == or != where the types can differ and be converted silently.",
+      "tags": [
+        "maintainability",
+        "correctness"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0042",
+      "language": "javascript",
+      "name": "Function too complex or nested too deeply",
+      "rationale": "Each branch is another path to understand and test. Deeply nested code is where defects hide and where changes go wrong.\n",
+      "remediation": "Split the function, return early to flatten nesting, and replace long condition chains with a lookup. Generated and\nparser code may deserve an exception.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "complexity",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "max-depth",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A function has too many branches, or blocks are nested too deeply, to be read and tested easily.",
+      "tags": [
+        "maintainability",
+        "complexity"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0043",
+      "language": "javascript",
+      "name": "Value thrown or caught in a way that loses information",
+      "rationale": "Only Error objects carry a stack trace. Losing the cause makes a failure much harder to diagnose.\n",
+      "remediation": "Throw new Error with a message, and pass the caught error as the cause option when wrapping it.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-throw-literal",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "preserve-caught-error",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "Code throws something that is not an Error, or rethrows without keeping the original cause.",
+      "tags": [
+        "correctness",
+        "error-handling"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 20,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0044",
+      "language": "javascript",
+      "name": "Asynchronous code that can lose or race on data",
+      "rationale": "An async executor swallows its own errors, and a read before an await followed by a write after it can discard changes\nmade by another task in between.\n",
+      "remediation": "Return the promise instead of wrapping it, and read and write the shared value without an await between, or use a lock.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-async-promise-executor",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "require-atomic-updates",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A promise executor is async, or a variable is updated across an await in a way that can overwrite another change.",
+      "tags": [
+        "async",
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0045",
+      "language": "javascript",
+      "name": "Direct use of an object builtin that can be shadowed",
+      "rationale": "An object built from untrusted keys can replace these methods and change what the check does.\n",
+      "remediation": "Use Object.hasOwn or call the method through Object.prototype.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-prototype-builtins",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code calls a method such as hasOwnProperty on an object that may define its own version.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 1,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0046",
+      "language": "javascript",
+      "name": "Debugger statement left in",
+      "rationale": "It stops execution whenever developer tools are open and is never wanted in production code.\n",
+      "remediation": "Delete the statement, and use a breakpoint in the tools when debugging.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-debugger",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A debugger statement is committed.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0047",
+      "language": "javascript",
+      "name": "Template placeholder in a plain string",
+      "rationale": "The text was probably meant to be a template literal, and the user will see the placeholder.\n",
+      "remediation": "Use backticks, or remove the placeholder if it is meant literally.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-template-curly-in-string",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A normal string contains a ${...} placeholder, so the value is not substituted.",
+      "tags": [
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 2,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0048",
+      "language": "javascript",
+      "name": "Assignment inside a return",
+      "rationale": "It reads like a comparison and is often a typo.\n",
+      "remediation": "Assign first, then return.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-return-assign",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A return statement also assigns a value.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 2,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0049",
+      "language": "javascript",
+      "name": "Label shares a name with a variable",
+      "rationale": "It makes the code harder to read and to search.\n",
+      "remediation": "Rename the label so it differs from every variable name.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-label-var",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A label uses the same name as a variable in scope.",
+      "tags": [
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0050",
+      "language": "javascript",
+      "name": "Old-style declaration or argument handling",
+      "rationale": "var is function scoped and hoisted, which causes bugs that block scoped declarations avoid.\n",
+      "remediation": "Use const by default, let when the value changes, and rest and spread in place of arguments and apply.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "no-var",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "prefer-const",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "prefer-rest-params",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "prefer-spread",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code uses var, the arguments object or apply where let, const, rest parameters and spread are available.",
+      "tags": [
+        "maintainability",
+        "modernization"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0060",
+      "language": "javascript",
+      "name": "Explicit any weakens type checking",
+      "rationale": "any spreads: a value of that type flows into other code and removes errors the compiler would otherwise catch.\n",
+      "remediation": "Use a specific type, a generic, or unknown plus a check. Keep any only at the boundary of untyped code and say why.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/no-explicit-any",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A value is typed as any, so the compiler stops checking everything that touches it.",
+      "tags": [
+        "typescript",
+        "type-safety"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0061",
+      "language": "javascript",
+      "name": "Type assertion or directive that hides a problem",
+      "rationale": "Suppressions remove the compiler as a safety net and tend to stay after the reason for them has gone.\n",
+      "remediation": "Fix the underlying type error. When a suppression is unavoidable, use the expect-error form with a description.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/ban-ts-comment",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-non-null-asserted-optional-chain",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-extra-non-null-assertion",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/prefer-as-const",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A comment turns off type checking, or an assertion tells the compiler something that may not be true.",
+      "tags": [
+        "typescript",
+        "type-safety"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0062",
+      "language": "javascript",
+      "name": "Type that is too broad to be useful",
+      "rationale": "These types describe almost every value, so the compiler cannot catch wrong arguments.\n",
+      "remediation": "Use a specific function signature, object shape, or the lowercase primitive type.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/no-unsafe-function-type",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-wrapper-object-types",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-empty-object-type",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A type such as Function, Object, String or {} accepts nearly anything.",
+      "tags": [
+        "typescript",
+        "type-safety"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0063",
+      "language": "javascript",
+      "name": "Legacy TypeScript construct",
+      "rationale": "These forms predate ES modules, work poorly with bundlers and tree shaking, and are discouraged by the language team.\n",
+      "remediation": "Use ES module import and export, and the module keyword in place of namespace where it is needed.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/no-namespace",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/triple-slash-reference",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-require-imports",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/prefer-namespace-keyword",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-array-constructor",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "The code uses namespaces, triple-slash references, require imports or other constructs that modules replace.",
+      "tags": [
+        "typescript",
+        "modernization"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0064",
+      "language": "javascript",
+      "name": "Declaration that is invalid or merged unsafely",
+      "rationale": "These constructs compile but do not behave the way they look, and hide the real shape of the type.\n",
+      "remediation": "Use a separate name for the interface, a class constructor instead of a declared new, and unique enum values.\n",
+      "severity": "medium",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "@typescript-eslint/no-unsafe-declaration-merging",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-misused-new",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-duplicate-enum-values",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-this-alias",
+          "tool": "eslint"
+        },
+        {
+          "ruleId": "@typescript-eslint/no-unnecessary-type-constraint",
+          "tool": "eslint"
+        }
+      ],
+      "status": "active",
+      "summary": "A class and interface are merged, new is declared on an interface, an enum has duplicate values, or `this` is aliased.",
+      "tags": [
+        "typescript",
+        "correctness"
+      ],
+      "type": "bug"
+    },
+    {
+      "effortMinutes": 2,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0070",
+      "language": "javascript",
+      "name": "Import that is never used",
+      "rationale": "Unused imports add noise, slow the reader and keep a dependency in the module graph (and sometimes in the bundle) for no reason. They often mean code was removed or a name was changed and the import was forgotten.\n",
+      "remediation": "Delete the import. If it is there for its side effects, import the module without names and say so in a comment.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "unused-import",
+          "tool": "jscpd-deadcode"
+        }
+      ],
+      "status": "active",
+      "summary": "A name is imported and never referenced in the file.",
+      "tags": [
+        "dead-code",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0071",
+      "language": "javascript",
+      "name": "Function or variable that is never used",
+      "rationale": "Dead code still has to be read, tested and kept compiling, and it misleads people into thinking it is part of the behaviour. It tends to be left behind after a refactor.\n",
+      "remediation": "Delete it, since version control keeps the history. When it is reached in a way the analysis cannot see (reflection, a framework convention, a test hook), mark the finding as a false positive with that reason.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "unused-symbol",
+          "tool": "jscpd-deadcode"
+        },
+        {
+          "ruleId": "unused-member",
+          "tool": "jscpd-deadcode"
+        }
+      ],
+      "status": "active",
+      "summary": "A function, variable, class or member is declared in a file and nothing in that file uses it.",
+      "tags": [
+        "dead-code",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0072",
+      "language": "javascript",
+      "name": "Export that nothing imports",
+      "rationale": "Exports nobody uses widen the surface of a module and keep code alive that no longer has a caller. For an application they are dead code; for a library the public entry points are the exception.\n",
+      "remediation": "Remove the export, or the whole declaration if it is unused inside the module too. For a library, point the analysis at the entry file or accept the findings for the public API.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "unused-export",
+          "tool": "jscpd-deadcode"
+        }
+      ],
+      "status": "active",
+      "summary": "A function, class or value is exported from a module and no other file in the project imports it.",
+      "tags": [
+        "dead-code",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 10,
+      "enabledByDefault": true,
+      "id": "DSO-JS-0073",
+      "language": "javascript",
+      "name": "File that no other file imports",
+      "rationale": "An orphaned file is almost always left over from a move or a removed feature. It still costs reading, searching and maintenance, and it can be mistaken for the real implementation.\n",
+      "remediation": "Delete the file. If a tool loads it by convention (a script run by name, a framework route, a config file), accept the finding with that reason.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "unused-file",
+          "tool": "jscpd-deadcode"
+        }
+      ],
+      "status": "active",
+      "summary": "A source file is not imported by anything and is not an entry point.",
+      "tags": [
+        "dead-code",
+        "maintainability"
+      ],
+      "type": "code-smell"
+    }
+  ],
+  "schemaVersion": 1,
+  "toolAliases": {}
+}

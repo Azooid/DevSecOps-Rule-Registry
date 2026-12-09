@@ -1,0 +1,25 @@
+id: DSO-JS-0002
+name: Unsanitised value written to an HTML or script sink
+language: javascript
+type: vulnerability
+severity: high
+effortMinutes: 30
+status: active
+tags: [security, xss]
+summary: A value that is not a constant is written into innerHTML, outerHTML, insertAdjacentHTML, document.write or a similar
+  sink.
+rationale: |
+  Browsers parse these sinks as markup, so a value containing a script tag or an event handler attribute runs in the
+  page with the user's session. This is the usual route to cross-site scripting, and it is easy to introduce when text from
+  a query string, a message or an API response is shown without encoding.
+remediation: |
+  Set textContent instead of innerHTML for plain text, build elements with the DOM API, or pass the value through a
+  sanitiser that is built for the purpose before it reaches the sink. Where HTML really is intended, sanitise on the way in
+  and keep the sanitised result in a type that cannot be mistaken for text.
+sources:
+- {tool: eslint, ruleId: no-unsanitized/method}
+- {tool: eslint, ruleId: no-unsanitized/property}
+security:
+  cwe: [CWE-79]
+  owasp: ['A03:2021']
+since: 0.7.0

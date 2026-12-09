@@ -1,0 +1,16 @@
+id: DSO-JS-0037
+name: Declaration inside a case clause
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [maintainability]
+summary: A let, const, function or class is declared directly in a case clause, where it is visible to the other clauses.
+rationale: |
+  The declaration belongs to the whole switch, so reading it in another clause gives an uninitialised value.
+remediation: |
+  Wrap the clause body in braces.
+sources:
+- {tool: eslint, ruleId: no-case-declarations}
+since: 0.7.0

@@ -1,0 +1,26 @@
+id: DSO-JS-0001
+name: Code built from a string and executed
+language: javascript
+type: vulnerability
+severity: high
+effortMinutes: 45
+status: active
+tags: [security, injection]
+summary: Text is turned into running code with eval, the Function constructor or a string passed to a timer.
+rationale: |
+  If any part of the string can be influenced by a user, a file or a network response, whoever controls it controls the
+  program. Evaluated strings also bypass static analysis, minification and content security policies, so they are hard to
+  review and to protect.
+remediation: |
+  Replace the evaluation with data and a lookup: parse JSON with JSON.parse, pick behaviour from a map of known
+  functions, or pass a function instead of a string to setTimeout and setInterval. Keep dynamic evaluation only for a tool
+  that exists to run code, and then run it in an isolated context.
+sources:
+- {tool: eslint, ruleId: no-eval}
+- {tool: eslint, ruleId: no-implied-eval}
+- {tool: eslint, ruleId: no-new-func}
+- {tool: eslint, ruleId: security/detect-eval-with-expression}
+security:
+  cwe: [CWE-95]
+  owasp: ['A03:2021']
+since: 0.7.0

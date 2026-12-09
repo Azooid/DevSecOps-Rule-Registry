@@ -407,6 +407,10 @@
     "roslyn:CS8981": "DSO-CS-0144",
     "roslyn:CS9113": "DSO-CS-0141",
     "roslyn:CS9124": "DSO-CS-0142",
+    "roslyn:IDE0051": "DSO-CS-0145",
+    "roslyn:IDE0052": "DSO-CS-0145",
+    "roslyn:IDE0059": "DSO-CS-0147",
+    "roslyn:IDE0060": "DSO-CS-0146",
     "roslyn:IDISP001": "DSO-CS-0037",
     "roslyn:IDISP002": "DSO-CS-0037",
     "roslyn:IDISP003": "DSO-CS-0037",
@@ -570,8 +574,8 @@
     "roslyn:VSTHRD200": "DSO-CS-0118"
   },
   "language": "csharp",
-  "registryVersion": "0.6.0",
-  "ruleCount": 144,
+  "registryVersion": "0.7.0",
+  "ruleCount": 147,
   "rules": [
     {
       "effortMinutes": 5,
@@ -7803,6 +7807,103 @@
       "tags": [
         "style",
         "naming"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-CS-0145",
+      "language": "csharp",
+      "name": "Private member that nothing uses or reads",
+      "rationale": "A private member can only be reached from its own type, so when nothing in the type uses it, nothing ever will. It still\nhas to be read, compiled and kept in step with the rest, and a member that is written but never read usually means the\ncode that was meant to use the value was lost.\n",
+      "references": [
+        "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0051",
+        "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0052"
+      ],
+      "remediation": "Delete the member, or finish the code that was meant to use it. Keep it only when something the analysis cannot see\nreaches it, such as reflection, serialization, a framework convention or a test that uses internals, and say so in a\nsuppression that gives the reason.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "docs": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0051",
+          "package": "Microsoft.CodeAnalysis.CSharp.CodeStyle",
+          "ruleId": "IDE0051",
+          "tool": "roslyn"
+        },
+        {
+          "docs": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0052",
+          "package": "Microsoft.CodeAnalysis.CSharp.CodeStyle",
+          "ruleId": "IDE0052",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A private method, property, field or event is never used, or is only written and its value is never read.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 5,
+      "enabledByDefault": true,
+      "id": "DSO-CS-0146",
+      "language": "csharp",
+      "name": "Parameter that is never used",
+      "rationale": "An unused parameter asks callers to compute and pass a value that is thrown away, and suggests the method does less than\nits signature promises. In a private or internal method it is dead weight that nobody has noticed.\n",
+      "references": [
+        "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0060"
+      ],
+      "remediation": "Remove the parameter and update the callers. Keep it when the signature is fixed by an interface, an override, a delegate\ntype or a framework convention, and name it with a leading underscore or discard so the intent is clear.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "docs": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0060",
+          "package": "Microsoft.CodeAnalysis.CSharp.CodeStyle",
+          "ruleId": "IDE0060",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A method takes a parameter that its body never reads.",
+      "tags": [
+        "maintainability",
+        "dead-code"
+      ],
+      "type": "code-smell"
+    },
+    {
+      "effortMinutes": 3,
+      "enabledByDefault": true,
+      "id": "DSO-CS-0147",
+      "language": "csharp",
+      "name": "Value assigned and then overwritten or ignored",
+      "rationale": "The assignment does no work, and the computation behind it is wasted. It often points to a bug, such as a result that was\nmeant to be returned, checked or used in a condition, or to code left over from an earlier version of the logic.\n",
+      "references": [
+        "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0059"
+      ],
+      "remediation": "Use the value, or remove the assignment and keep only the part with a side effect, if any. When a call is made only for its\nside effect, discard the result with an underscore so the intent is visible.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "docs": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0059",
+          "package": "Microsoft.CodeAnalysis.CSharp.CodeStyle",
+          "ruleId": "IDE0059",
+          "tool": "roslyn"
+        }
+      ],
+      "status": "active",
+      "summary": "A value is assigned to a variable and the variable is overwritten or goes out of scope before the value is read.",
+      "tags": [
+        "maintainability",
+        "dead-code"
       ],
       "type": "code-smell"
     }

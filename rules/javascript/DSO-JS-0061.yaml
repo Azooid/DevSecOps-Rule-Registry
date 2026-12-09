@@ -1,0 +1,19 @@
+id: DSO-JS-0061
+name: Type assertion or directive that hides a problem
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 10
+status: active
+tags: [typescript, type-safety]
+summary: A comment turns off type checking, or an assertion tells the compiler something that may not be true.
+rationale: |
+  Suppressions remove the compiler as a safety net and tend to stay after the reason for them has gone.
+remediation: |
+  Fix the underlying type error. When a suppression is unavoidable, use the expect-error form with a description.
+sources:
+- {tool: eslint, ruleId: '@typescript-eslint/ban-ts-comment'}
+- {tool: eslint, ruleId: '@typescript-eslint/no-non-null-asserted-optional-chain'}
+- {tool: eslint, ruleId: '@typescript-eslint/no-extra-non-null-assertion'}
+- {tool: eslint, ruleId: '@typescript-eslint/prefer-as-const'}
+since: 0.7.0

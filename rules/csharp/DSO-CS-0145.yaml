@@ -1,0 +1,23 @@
+id: DSO-CS-0145
+name: Private member that nothing uses or reads
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [maintainability, dead-code]
+summary: A private method, property, field or event is never used, or is only written and its value is never read.
+rationale: |
+  A private member can only be reached from its own type, so when nothing in the type uses it, nothing ever will. It still
+  has to be read, compiled and kept in step with the rest, and a member that is written but never read usually means the
+  code that was meant to use the value was lost.
+remediation: |
+  Delete the member, or finish the code that was meant to use it. Keep it only when something the analysis cannot see
+  reaches it, such as reflection, serialization, a framework convention or a test that uses internals, and say so in a
+  suppression that gives the reason.
+sources:
+  - tool: roslyn
+    ruleId: IDE0051
+  - tool: roslyn
+    ruleId: IDE0052
+since: 0.7.0

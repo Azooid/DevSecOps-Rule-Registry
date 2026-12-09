@@ -1,0 +1,20 @@
+id: DSO-JS-0034
+name: Assignment to a name that must not be changed
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [correctness]
+summary: Code reassigns an exception variable, a global, a restricted name or deletes a variable.
+rationale: |
+  Overwriting these names changes behaviour elsewhere in surprising ways, and some forms are silently ignored in strict
+  mode.
+remediation: |
+  Use a new local variable instead, and do not touch built-in names.
+sources:
+- {tool: eslint, ruleId: no-ex-assign}
+- {tool: eslint, ruleId: no-global-assign}
+- {tool: eslint, ruleId: no-shadow-restricted-names}
+- {tool: eslint, ruleId: no-delete-var}
+since: 0.7.0

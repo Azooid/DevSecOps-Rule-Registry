@@ -1,0 +1,20 @@
+id: DSO-JS-0007
+name: Predictable random bytes
+language: javascript
+type: vulnerability
+severity: medium
+effortMinutes: 15
+status: active
+tags: [security, cryptography]
+summary: The code calls crypto.pseudoRandomBytes, which does not promise unpredictable output.
+rationale: |
+  Tokens, keys and identifiers generated with a predictable source can be guessed, which defeats the protection they
+  are meant to give. The function is also deprecated.
+remediation: |
+  Use crypto.randomBytes, crypto.randomUUID or crypto.getRandomValues for anything security related.
+sources:
+- {tool: eslint, ruleId: security/detect-pseudoRandomBytes}
+security:
+  cwe: [CWE-338]
+  owasp: ['A02:2021']
+since: 0.7.0

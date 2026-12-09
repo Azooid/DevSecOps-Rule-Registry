@@ -1,0 +1,22 @@
+id: DSO-JS-0009
+name: Object property chosen by a variable key
+language: javascript
+type: hotspot
+severity: low
+enabledByDefault: false
+effortMinutes: 10
+status: active
+tags: [security, prototype-pollution]
+summary: An object is read or written with a key held in a variable, which can reach inherited or special properties.
+rationale: |
+  Keys such as __proto__ or constructor reach the prototype chain, which lets crafted input change the behaviour of every
+  object. The check matches almost every bracket access, so most findings are noise and the rule is off until it is wanted.
+remediation: |
+  Use a Map for dynamic keys, create lookup objects with a null prototype, or check the key against an allow-list before
+  using it.
+sources:
+- {tool: eslint, ruleId: security/detect-object-injection}
+security:
+  cwe: [CWE-1321]
+  owasp: ['A03:2021']
+since: 0.7.0

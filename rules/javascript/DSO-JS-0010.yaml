@@ -1,0 +1,22 @@
+id: DSO-JS-0010
+name: Legacy buffer or template escaping setting
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 15
+status: active
+tags: [security, deprecated]
+summary: The code uses an unsafe Buffer constructor or option, or turns off template escaping.
+rationale: |
+  The old Buffer constructor can expose uninitialised memory, the no-assert variants skip bounds checks, and disabling
+  the escape setting of a template engine removes its protection against injected markup.
+remediation: |
+  Use Buffer.from and Buffer.alloc, drop the no-assert argument, and leave template escaping on; mark only the content that
+  is known to be safe.
+sources:
+- {tool: eslint, ruleId: security/detect-new-buffer}
+- {tool: eslint, ruleId: security/detect-buffer-noassert}
+- {tool: eslint, ruleId: security/detect-disable-mustache-escape}
+security:
+  cwe: [CWE-665]
+since: 0.7.0

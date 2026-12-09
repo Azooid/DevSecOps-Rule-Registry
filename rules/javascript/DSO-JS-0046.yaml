@@ -1,0 +1,16 @@
+id: DSO-JS-0046
+name: Debugger statement left in
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 1
+status: active
+tags: [maintainability]
+summary: A debugger statement is committed.
+rationale: |
+  It stops execution whenever developer tools are open and is never wanted in production code.
+remediation: |
+  Delete the statement, and use a breakpoint in the tools when debugging.
+sources:
+- {tool: eslint, ruleId: no-debugger}
+since: 0.7.0

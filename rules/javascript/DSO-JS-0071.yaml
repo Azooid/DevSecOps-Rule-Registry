@@ -1,0 +1,19 @@
+id: DSO-JS-0071
+name: Function or variable that is never used
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [dead-code, maintainability]
+summary: A function, variable, class or member is declared in a file and nothing in that file uses it.
+rationale: |
+  Dead code still has to be read, tested and kept compiling, and it misleads people into thinking it is part of the behaviour. It tends to be left behind after a refactor.
+remediation: |
+  Delete it, since version control keeps the history. When it is reached in a way the analysis cannot see (reflection, a framework convention, a test hook), mark the finding as a false positive with that reason.
+sources:
+  - tool: jscpd-deadcode
+    ruleId: unused-symbol
+  - tool: jscpd-deadcode
+    ruleId: unused-member
+since: 0.7.0

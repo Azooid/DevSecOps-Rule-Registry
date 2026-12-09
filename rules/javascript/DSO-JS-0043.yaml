@@ -1,0 +1,17 @@
+id: DSO-JS-0043
+name: Value thrown or caught in a way that loses information
+language: javascript
+type: bug
+severity: low
+effortMinutes: 5
+status: active
+tags: [correctness, error-handling]
+summary: Code throws something that is not an Error, or rethrows without keeping the original cause.
+rationale: |
+  Only Error objects carry a stack trace. Losing the cause makes a failure much harder to diagnose.
+remediation: |
+  Throw new Error with a message, and pass the caught error as the cause option when wrapping it.
+sources:
+- {tool: eslint, ruleId: no-throw-literal}
+- {tool: eslint, ruleId: preserve-caught-error}
+since: 0.7.0

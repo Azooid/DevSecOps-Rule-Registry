@@ -1,0 +1,18 @@
+id: DSO-JS-0021
+name: Hook dependency list is incomplete
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 15
+status: active
+tags: [react, correctness]
+summary: An effect or memo uses a value that is missing from its dependency list, so it can run with stale data.
+rationale: |
+  The function closes over the value from the render when it was created. If the value changes and is not listed, the
+  effect keeps using the old one, which causes bugs that only appear after the second interaction.
+remediation: |
+  Add the missing values, or restructure so the effect does not need them: move functions inside it, use a functional
+  state update, or keep a ref for a value that must not trigger the effect.
+sources:
+- {tool: eslint, ruleId: react-hooks/exhaustive-deps}
+since: 0.7.0

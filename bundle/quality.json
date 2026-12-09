@@ -1,0 +1,37 @@
+{
+  "index": {
+    "jscpd:duplicated-block": "DSO-DUP-0001"
+  },
+  "language": "quality",
+  "registryVersion": "0.7.0",
+  "ruleCount": 1,
+  "rules": [
+    {
+      "effortMinutes": 30,
+      "enabledByDefault": true,
+      "id": "DSO-DUP-0001",
+      "language": "any",
+      "name": "Block of code duplicated elsewhere",
+      "rationale": "Copied code has to be changed in every copy, and the copies drift apart: one gets a fix, another keeps the bug.\nReviewers also have to read the same logic twice, and a defect found in one place is easily missed in the other.\n",
+      "remediation": "Move the shared logic into one function, class or module and call it from both places, parameterising what differs.\nLeave it as it is when the copies are expected to evolve separately (two protocols that happen to look alike), or when the\nrepetition is declarative data or generated code, and accept the finding with that reason.\n",
+      "severity": "low",
+      "severityFrom": "registry",
+      "since": "0.7.0",
+      "sources": [
+        {
+          "ruleId": "duplicated-block",
+          "tool": "jscpd"
+        }
+      ],
+      "status": "active",
+      "summary": "A run of lines appears again, almost token for token, in another place in the repository.",
+      "tags": [
+        "maintainability",
+        "duplication"
+      ],
+      "type": "code-smell"
+    }
+  ],
+  "schemaVersion": 1,
+  "toolAliases": {}
+}

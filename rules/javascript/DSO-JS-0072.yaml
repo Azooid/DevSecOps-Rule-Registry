@@ -1,0 +1,17 @@
+id: DSO-JS-0072
+name: Export that nothing imports
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 5
+status: active
+tags: [dead-code, maintainability]
+summary: A function, class or value is exported from a module and no other file in the project imports it.
+rationale: |
+  Exports nobody uses widen the surface of a module and keep code alive that no longer has a caller. For an application they are dead code; for a library the public entry points are the exception.
+remediation: |
+  Remove the export, or the whole declaration if it is unused inside the module too. For a library, point the analysis at the entry file or accept the findings for the public API.
+sources:
+  - tool: jscpd-deadcode
+    ruleId: unused-export
+since: 0.7.0

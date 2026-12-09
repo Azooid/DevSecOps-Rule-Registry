@@ -1,0 +1,19 @@
+id: DSO-JS-0050
+name: Old-style declaration or argument handling
+language: javascript
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [maintainability, modernization]
+summary: The code uses var, the arguments object or apply where let, const, rest parameters and spread are available.
+rationale: |
+  var is function scoped and hoisted, which causes bugs that block scoped declarations avoid.
+remediation: |
+  Use const by default, let when the value changes, and rest and spread in place of arguments and apply.
+sources:
+- {tool: eslint, ruleId: no-var}
+- {tool: eslint, ruleId: prefer-const}
+- {tool: eslint, ruleId: prefer-rest-params}
+- {tool: eslint, ruleId: prefer-spread}
+since: 0.7.0

@@ -1,0 +1,21 @@
+id: DSO-JS-0035
+name: Control flow that skips or leaks out of a block
+language: javascript
+type: bug
+severity: medium
+effortMinutes: 10
+status: active
+tags: [correctness]
+summary: A case falls through into the next, a finally block exits early, or an optional chain is used where it can fail.
+rationale: |
+  Unintended fall-through and early exits from finally swallow exceptions and run code that was not meant to run.
+remediation: |
+  End each case with break or return, say so in a comment when fall-through is intended, and keep control flow statements
+  out of finally.
+sources:
+- {tool: eslint, ruleId: no-fallthrough}
+- {tool: eslint, ruleId: no-unsafe-finally}
+- {tool: eslint, ruleId: no-unsafe-optional-chaining}
+- {tool: eslint, ruleId: no-unexpected-multiline}
+- {tool: eslint, ruleId: require-yield}
+since: 0.7.0

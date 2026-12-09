@@ -1,0 +1,19 @@
+id: DSO-CS-0147
+name: Value assigned and then overwritten or ignored
+language: csharp
+type: code-smell
+severity: low
+effortMinutes: 3
+status: active
+tags: [maintainability, dead-code]
+summary: A value is assigned to a variable and the variable is overwritten or goes out of scope before the value is read.
+rationale: |
+  The assignment does no work, and the computation behind it is wasted. It often points to a bug, such as a result that was
+  meant to be returned, checked or used in a condition, or to code left over from an earlier version of the logic.
+remediation: |
+  Use the value, or remove the assignment and keep only the part with a side effect, if any. When a call is made only for its
+  side effect, discard the result with an underscore so the intent is visible.
+sources:
+  - tool: roslyn
+    ruleId: IDE0059
+since: 0.7.0
